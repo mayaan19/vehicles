@@ -1,0 +1,143 @@
+{
+ "slug": "fixie_single_speed_bicycle",
+ "reference": "Cinelli MASH Histogram 2012, size L, workshop build",
+ "why": "The inventory names no brand. This track frame has a fully published geometry table and a near-orthographic side photograph under an open licence.",
+ "images": 1,
+ "rigTested": true,
+ "visualReview": "Overlaid on the side photograph by both axle centres. Frame, fork, wheels, stem, bars, saddle and crankset register to within a few millimetres.",
+ "sources": [
+  {
+   "title": "Cinelli Mash Histogram 2012, by CityCycle Shop / Workshop (Moscow)",
+   "url": "https://commons.wikimedia.org/wiki/File:Cinelli_Mash_Histogram_2012.jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "right side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Bike Insights, Cinelli MASH Histogram geometry",
+   "url": "https://bikeinsights.com/bikes/5c587aa05ba66300179f63fe-cinelli-mash-histogram?version=2011&build=base",
+   "licence": "Text only",
+   "angles": [
+    "geometry table"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Wiggle, Histogram 2012 frame listing",
+   "url": "https://www.wiggle.ru/cinelli-рама-mash-histogram-2012",
+   "licence": "Text only",
+   "angles": [
+    "geometry table",
+    "tube set"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "BikeRadar, Cinelli 2012 first look",
+   "url": "https://www.bikeradar.com/news/cinelli-2012-road-bikes-first-look",
+   "licence": "Text only",
+   "angles": [
+    "frame design notes"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "published": [
+  {
+   "label": "Front centre",
+   "published": "580 mm",
+   "value": 580,
+   "tol": 2,
+   "measure": {
+    "type": "planar",
+    "a": "crank",
+    "b": "wheel_front"
+   }
+  },
+  {
+   "label": "Bottom bracket drop",
+   "published": "51 mm",
+   "value": 51,
+   "tol": 1,
+   "measure": {
+    "type": "dy",
+    "a": "wheel_rear",
+    "b": "crank"
+   }
+  },
+  {
+   "label": "Chainstay, minimum axle position",
+   "published": "388 mm",
+   "value": 388,
+   "tol": 14,
+   "measure": {
+    "type": "planar",
+    "a": "crank",
+    "b": "wheel_rear"
+   }
+  },
+  {
+   "label": "Head angle",
+   "published": "75°",
+   "value": 75,
+   "tol": 0.3,
+   "unit": "°",
+   "measure": {
+    "type": "axisAngle",
+    "a": "steer"
+   }
+  },
+  {
+   "label": "Head tube length",
+   "published": "135 mm",
+   "value": 135,
+   "tol": 2,
+   "measure": {
+    "type": "axial",
+    "axis": "steer",
+    "match": "^head_tube$"
+   }
+  },
+  {
+   "label": "Tyre diameter, ISO 622 + 2 x 23",
+   "published": "700 x 23C",
+   "value": 668,
+   "tol": 4,
+   "measure": {
+    "type": "diameter",
+    "match": "^tyre_front$"
+   }
+  }
+ ],
+ "assumptions": [
+  "The axle sits 398 mm from the bottom bracket, 10 mm behind the published minimum. That matches the photograph and is where a 96-link chain closes.",
+  "Only one photograph of this build was found. The left side, front, rear and top are modelled from the published dimensions and standard part sizes.",
+  "The rear cog is hidden in the photograph. 17 teeth is inferred from the chain line.",
+  "The fade pattern is redrawn and the lettering is original. The maker's marks are not reproduced."
+ ],
+ "unavailable": [
+  "Left side",
+  "Front",
+  "Rear",
+  "Top",
+  "Underside",
+  "Close-up details"
+ ],
+ "match": {
+  "image": "fixie_single_speed_bicycle.jpg",
+  "width": 1560,
+  "height": 1040,
+  "rear": [
+   397.5,
+   700
+  ],
+  "front": [
+   1149,
+   694
+  ],
+  "credit": "CityCycle Shop / Workshop, CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cinelli_Mash_Histogram_2012.jpg"
+ }
+}

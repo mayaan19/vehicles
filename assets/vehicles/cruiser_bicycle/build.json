@@ -1,0 +1,43 @@
+{
+ "slug": "cruiser_bicycle",
+ "validator": {
+  "errors": 0,
+  "warnings": 0,
+  "messages": []
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 1986940,
+   "errors": 0,
+   "triangles": 369338,
+   "uniqueTriangles": 288170,
+   "vertices": 190050,
+   "primitives": 281,
+   "materials": 24,
+   "textures": 10
+  },
+  {
+   "level": 1,
+   "bytes": 1067136,
+   "errors": 0,
+   "triangles": 131964,
+   "uniqueTriangles": 93888,
+   "vertices": 75514,
+   "primitives": 281,
+   "materials": 24,
+   "textures": 10
+  },
+  {
+   "level": 2,
+   "bytes": 557596,
+   "errors": 0,
+   "triangles": 52632,
+   "uniqueTriangles": 27723,
+   "vertices": 31732,
+   "primitives": 281,
+   "materials": 24,
+   "textures": 10
+  }
+ ]
+}

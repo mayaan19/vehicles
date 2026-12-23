@@ -1,0 +1,97 @@
+{
+ "pass": true,
+ "rows": [
+  {
+   "label": "Chainstay",
+   "published": "13.2 in",
+   "value": 335.3,
+   "unit": "mm",
+   "model": 335.2,
+   "deviation": -0.1,
+   "tolerance": 3,
+   "pass": true
+  },
+  {
+   "label": "Bottom bracket height",
+   "published": "11.65 in",
+   "value": 295.9,
+   "unit": "mm",
+   "model": 296,
+   "deviation": 0.1,
+   "tolerance": 3,
+   "pass": true
+  },
+  {
+   "label": "Head angle",
+   "published": "75°",
+   "value": 75,
+   "unit": "°",
+   "model": 75,
+   "deviation": 0,
+   "tolerance": 0.3,
+   "pass": true
+  },
+  {
+   "label": "Fork offset",
+   "published": "26 mm",
+   "value": 26,
+   "unit": "mm",
+   "model": 26.5,
+   "deviation": 0.5,
+   "tolerance": 2,
+   "pass": true
+  },
+  {
+   "label": "Crank length",
+   "published": "170 mm",
+   "value": 170,
+   "unit": "mm",
+   "model": 170,
+   "deviation": 0,
+   "tolerance": 1,
+   "pass": true
+  },
+  {
+   "label": "Bar width",
+   "published": "29.5 in",
+   "value": 749.3,
+   "unit": "mm",
+   "model": 754.6,
+   "deviation": 5.3,
+   "tolerance": 6,
+   "pass": true
+  },
+  {
+   "label": "Head tube length",
+   "published": "127 mm",
+   "value": 127,
+   "unit": "mm",
+   "model": 127,
+   "deviation": 0,
+   "tolerance": 2,
+   "pass": true
+  }
+ ],
+ "tech": [
+  {
+   "label": "Tyres rest on the ground plane",
+   "pass": true,
+   "detail": "lowest point 0.1 mm"
+  },
+  {
+   "label": "Centred left to right",
+   "pass": true,
+   "detail": "0 mm off centre"
+  },
+  {
+   "label": "Every mesh is named",
+   "pass": true,
+   "detail": "148 meshes"
+  },
+  {
+   "label": "No Khronos validator errors at any detail level",
+   "pass": true,
+   "detail": "3 files"
+  }
+ ]
+}

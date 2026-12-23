@@ -1,0 +1,28 @@
+{
+  "slug": "cruiser_bicycle",
+  "reference": "Felt \"Zero Sen\" beach cruiser",
+  "why": "The inventory names no brand. This bike was chosen because seven photographs of the same machine exist under an open licence, covering every distinctive part.",
+  "images": 7,
+  "rigTested": true,
+  "visualReview": "Rendered through a camera solved from the side photograph and overlaid on it. Tank, stays, fenders, chain guard, saddle and headlamp line up. The bars differ because the real bike leans on its stand with the wheel turned.",
+  "sources": [
+    { "title": "Felt Beachcruiser ZERO SEN 01, side view, by Huhu Uet", "url": "https://commons.wikimedia.org/wiki/File:FELT_Beachcruiser_ZERO_SEN_01.jpg", "licence": "CC BY-SA 3.0", "angles": ["right side"], "confidence": "high" },
+    { "title": "Felt Beachcruiser ZERO SEN 02 to 07, by Huhu Uet", "url": "https://commons.wikimedia.org/wiki/Category:Cruiser_bicycles", "licence": "CC BY-SA 3.0", "angles": ["bars from above", "headlamp", "front wheel, left", "front hub", "rear wheel and chain guard", "rear hub and jewel light"], "confidence": "high" },
+    { "title": "Felt Thick Brick 24 x 3 tyre listing", "url": "https://www.amazon.com/Felt-Black-Thick-Brick-Cruiser/dp/B00BTIMTJ2", "licence": "Text only", "angles": ["tyre size"], "confidence": "medium" }
+  ],
+  "published": [
+    { "label": "Wheelbase, from photo", "published": "photo", "value": 1211, "tol": 10, "measure": { "type": "dz", "a": "wheel_front", "b": "wheel_rear" } },
+    { "label": "Bottom bracket height, from photo", "published": "photo", "value": 278, "tol": 10, "measure": { "type": "height", "a": "crank" } },
+    { "label": "Tyre diameter, ISO 507 + 2 x 3 in", "published": "24 x 3.0", "value": 659.4, "tol": 10, "measure": { "type": "diameter", "match": "^tyre_front$" } },
+    { "label": "Head angle, from photo", "published": "photo", "value": 70.4, "tol": 1, "unit": "°", "measure": { "type": "axisAngle", "a": "steer" } },
+    { "label": "Tyre width", "published": "3.0 in", "value": 76.2, "tol": 3, "measure": { "type": "size", "match": "^tyre_rear$", "k": 0 } }
+  ],
+  "assumptions": [
+    "Felt published no geometry table that could be found. Frame points come from the side photograph and carry about 10 mm of uncertainty.",
+    "Bar height and sweep are estimated from the overhead photograph.",
+    "The left side of the front drum brake is only partly visible, so its back plate is a plausible design.",
+    "The chain-guard artwork and lettering are original. The rising-sun graphic and maker's marks on the real bike are not reproduced.",
+    "Chain and fasteners are shown clean. The photographed bike is rusty."
+  ],
+  "unavailable": ["Straight front and rear views", "Underside", "Saddle from above"]
+}

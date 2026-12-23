@@ -1,0 +1,244 @@
+{
+ "views": [
+  {
+   "id": "tank",
+   "label": "Tank and head",
+   "eye": [
+    -0.9,
+    0.96,
+    0.76
+   ],
+   "target": [
+    0,
+    0.74,
+    0.33
+   ],
+   "fov": 30
+  },
+  {
+   "id": "lamp",
+   "label": "Headlamp",
+   "eye": [
+    -0.3,
+    0.86,
+    0.9
+   ],
+   "target": [
+    0,
+    0.735,
+    0.47
+   ],
+   "fov": 26
+  },
+  {
+   "id": "guard",
+   "label": "Chain guard",
+   "eye": [
+    -1.15,
+    0.42,
+    -0.12
+   ],
+   "target": [
+    -0.04,
+    0.33,
+    -0.19
+   ],
+   "fov": 30
+  },
+  {
+   "id": "fhub",
+   "label": "Front hub",
+   "eye": [
+    -0.56,
+    0.47,
+    0.9
+   ],
+   "target": [
+    0,
+    0.33,
+    0.605
+   ],
+   "fov": 26
+  },
+  {
+   "id": "jewel",
+   "label": "Rear hub",
+   "eye": [
+    0.56,
+    0.48,
+    -0.9
+   ],
+   "target": [
+    0.06,
+    0.335,
+    -0.59
+   ],
+   "fov": 26
+  },
+  {
+   "id": "rider",
+   "label": "Rider",
+   "eye": [
+    0,
+    1.48,
+    -0.33
+   ],
+   "target": [
+    0,
+    0.85,
+    0.42
+   ],
+   "fov": 52
+  }
+ ],
+ "slug": "cruiser_bicycle",
+ "name": "Cruiser Bicycle",
+ "category": "BICYCLE",
+ "index": 2,
+ "dimensions": {
+  "length": 1.863,
+  "width": 0.728,
+  "height": 0.978,
+  "wheelbase": 1.211
+ },
+ "mass": 17.5,
+ "rig": {
+  "type": "bicycle",
+  "wheels": [
+   {
+    "node": "wheel_front",
+    "radius": 0.326,
+    "driven": false
+   },
+   {
+    "node": "wheel_rear",
+    "radius": 0.326,
+    "driven": true
+   }
+  ],
+  "steer": {
+   "node": "steer",
+   "limit": 55
+  },
+  "crank": {
+   "node": "crank",
+   "ratio": 2.2105,
+   "pedals": [
+    "pedal_L",
+    "pedal_R"
+   ],
+   "coaster": true
+  },
+  "chain": {
+   "node": "chain",
+   "teeth": 42
+  },
+  "joints": [
+   {
+    "id": "stand",
+    "label": "Kickstand",
+    "node": "kickstand",
+    "axis": [
+     -1,
+     0,
+     0
+    ],
+    "kind": "rotate",
+    "min": 0,
+    "max": 82,
+    "unit": "°"
+   },
+   {
+    "id": "brake",
+    "label": "Front brake lever",
+    "node": "brake_lever",
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "kind": "rotate",
+    "min": 0,
+    "max": 16,
+    "unit": "°"
+   }
+  ]
+ },
+ "physics": {
+  "com": [
+   0,
+   0.5,
+   -0.05
+  ],
+  "colliders": [
+   {
+    "shape": "cylinder",
+    "node": "wheel_front",
+    "radius": 0.326,
+    "width": 0.076
+   },
+   {
+    "shape": "cylinder",
+    "node": "wheel_rear",
+    "radius": 0.326,
+    "width": 0.076
+   },
+   {
+    "shape": "capsule",
+    "a": [
+     0,
+     0.28,
+     -0.07
+    ],
+    "b": [
+     0,
+     0.74,
+     0.38
+    ],
+    "radius": 0.04
+   },
+   {
+    "shape": "capsule",
+    "a": [
+     0,
+     0.65,
+     -0.2
+    ],
+    "b": [
+     0,
+     0.75,
+     0.38
+    ],
+    "radius": 0.05
+   },
+   {
+    "shape": "capsule",
+    "a": [
+     0,
+     0.28,
+     -0.07
+    ],
+    "b": [
+     0,
+     0.86,
+     -0.27
+    ],
+    "radius": 0.06
+   },
+   {
+    "shape": "capsule",
+    "a": [
+     -0.36,
+     0.95,
+     0.28
+    ],
+    "b": [
+     0.36,
+     0.95,
+     0.28
+    ],
+    "radius": 0.02
+   }
+  ]
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "pass": true,
+ "rows": [
+  {
+   "label": "Wheelbase",
+   "published": "1014 mm",
+   "value": 1014,
+   "unit": "mm",
+   "model": 1014,
+   "deviation": 0,
+   "tolerance": 2,
+   "pass": true
+  },
+  {
+   "label": "Chainstay",
+   "published": "420 mm",
+   "value": 420,
+   "unit": "mm",
+   "model": 420,
+   "deviation": 0,
+   "tolerance": 1,
+   "pass": true
+  },
+  {
+   "label": "Bottom bracket drop",
+   "published": "72 mm",
+   "value": 72,
+   "unit": "mm",
+   "model": 72,
+   "deviation": 0,
+   "tolerance": 1,
+   "pass": true
+  },
+  {
+   "label": "Head angle",
+   "published": "73°",
+   "value": 73,
+   "unit": "°",
+   "model": 73,
+   "deviation": 0,
+   "tolerance": 0.3,
+   "pass": true
+  },
+  {
+   "label": "Front centre",
+   "published": "604.5 mm",
+   "value": 604.5,
+   "unit": "mm",
+   "model": 604.5,
+   "deviation": 0,
+   "tolerance": 2,
+   "pass": true
+  },
+  {
+   "label": "Tyre diameter",
+   "published": "672 mm",
+   "value": 672,
+   "unit": "mm",
+   "model": 672,
+   "deviation": 0,
+   "tolerance": 4,
+   "pass": true
+  },
+  {
+   "label": "Crank length",
+   "published": "170 mm",
+   "value": 170,
+   "unit": "mm",
+   "model": 170,
+   "deviation": 0,
+   "tolerance": 1,
+   "pass": true
+  },
+  {
+   "label": "Front rotor",
+   "published": "160 mm",
+   "value": 160,
+   "unit": "mm",
+   "model": 160,
+   "deviation": 0,
+   "tolerance": 1,
+   "pass": true
+  }
+ ],
+ "tech": [
+  {
+   "label": "Tyres rest on the ground plane",
+   "pass": true,
+   "detail": "lowest point 0.0 mm"
+  },
+  {
+   "label": "Centred left to right",
+   "pass": true,
+   "detail": "0 mm off centre"
+  },
+  {
+   "label": "Every mesh is named",
+   "pass": true,
+   "detail": "224 meshes"
+  },
+  {
+   "label": "No Khronos validator errors at any detail level",
+   "pass": true,
+   "detail": "3 files"
+  }
+ ]
+}

@@ -1,0 +1,4905 @@
+{
+ "total": 202,
+ "complete": 5,
+ "next": "Azimut Luxury Motor Yacht",
+ "vehicles": [
+  {
+   "n": 1,
+   "category": "BICYCLE",
+   "name": "BMX Freestyle Bicycle",
+   "slug": "bmx_freestyle_bicycle",
+   "state": "complete",
+   "reference": "WeThePeople Crysis 20.5 in, matt black",
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "done",
+    "references": 12,
+    "modelling": "done",
+    "exterior": "done",
+    "interior": "not applicable",
+    "engine": "not applicable",
+    "material": "done",
+    "rigging": "done",
+    "animation": "done",
+    "export": "done",
+    "qa": "done"
+   }
+  },
+  {
+   "n": 2,
+   "category": "BICYCLE",
+   "name": "Cruiser Bicycle",
+   "slug": "cruiser_bicycle",
+   "state": "complete",
+   "reference": "Felt \"Zero Sen\" beach cruiser",
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "done",
+    "references": 7,
+    "modelling": "done",
+    "exterior": "done",
+    "interior": "not applicable",
+    "engine": "not applicable",
+    "material": "done",
+    "rigging": "done",
+    "animation": "done",
+    "export": "done",
+    "qa": "done"
+   }
+  },
+  {
+   "n": 3,
+   "category": "BICYCLE",
+   "name": "Fixie Single-Speed Bicycle",
+   "slug": "fixie_single_speed_bicycle",
+   "state": "complete",
+   "reference": "Cinelli MASH Histogram 2012, size L, workshop build",
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "done",
+    "references": 1,
+    "modelling": "done",
+    "exterior": "done",
+    "interior": "not applicable",
+    "engine": "not applicable",
+    "material": "done",
+    "rigging": "done",
+    "animation": "done",
+    "export": "done",
+    "qa": "done"
+   }
+  },
+  {
+   "n": 4,
+   "category": "BICYCLE",
+   "name": "Mountain Bicycle",
+   "slug": "mountain_bicycle",
+   "state": "complete",
+   "reference": "Cube Stereo 150 C:62 29, 16 in frame, Action Team build",
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "done",
+    "references": 1,
+    "modelling": "done",
+    "exterior": "done",
+    "interior": "not applicable",
+    "engine": "not applicable",
+    "material": "done",
+    "rigging": "done",
+    "animation": "done",
+    "export": "done",
+    "qa": "done"
+   }
+  },
+  {
+   "n": 5,
+   "category": "BICYCLE",
+   "name": "Triathlon Road Bicycle",
+   "slug": "triathlon_road_bicycle",
+   "state": "complete",
+   "reference": "Canyon Speedmax CFR (2020/21), size M",
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "done",
+    "references": 1,
+    "modelling": "done",
+    "exterior": "done",
+    "interior": "not applicable",
+    "engine": "not applicable",
+    "material": "done",
+    "rigging": "done",
+    "animation": "done",
+    "export": "done",
+    "qa": "done"
+   }
+  },
+  {
+   "n": 6,
+   "category": "BOAT",
+   "name": "Azimut Luxury Motor Yacht",
+   "slug": "azimut_luxury_motor_yacht",
+   "state": "queued",
+   "reference": null,
+   "planned": "Azimut 60 Flybridge",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 7,
+   "category": "BOAT",
+   "name": "Cabin Cruiser Boat",
+   "slug": "cabin_cruiser_boat",
+   "state": "queued",
+   "reference": null,
+   "planned": "Bayliner 285 Cruiser",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 8,
+   "category": "BOAT",
+   "name": "Rigid Inflatable Dinghy",
+   "slug": "rigid_inflatable_dinghy",
+   "state": "queued",
+   "reference": null,
+   "planned": "Zodiac Pro Open 550",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 9,
+   "category": "BOAT",
+   "name": "Sunseeker Predator 62 Speedboat",
+   "slug": "sunseeker_predator_62_speedboat",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 10,
+   "category": "BOAT",
+   "name": "Beneteau Oceanis Sailing Yacht",
+   "slug": "beneteau_oceanis_sailing_yacht",
+   "state": "queued",
+   "reference": null,
+   "planned": "Beneteau Oceanis 40.1",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 11,
+   "category": "BOAT",
+   "name": "Formula 350 Sport Speedboat",
+   "slug": "formula_350_sport_speedboat",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 12,
+   "category": "BOAT",
+   "name": "Sea Ray Sundancer Cabin Cruiser",
+   "slug": "sea_ray_sundancer_cabin_cruiser",
+   "state": "queued",
+   "reference": null,
+   "planned": "Sea Ray Sundancer 320",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 13,
+   "category": "BOAT",
+   "name": "Yamaha WaveRunner Jet Ski",
+   "slug": "yamaha_waverunner_jet_ski",
+   "state": "queued",
+   "reference": null,
+   "planned": "Yamaha WaveRunner FX Cruiser SVHO",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 14,
+   "category": "BUS",
+   "name": "Ford E-Series Shuttle Bus",
+   "slug": "ford_e_series_shuttle_bus",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 15,
+   "category": "BUS",
+   "name": "Gillig Phantom Transit Bus",
+   "slug": "gillig_phantom_transit_bus",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 16,
+   "category": "BUS",
+   "name": "New Flyer Xcelsior Transit Bus",
+   "slug": "new_flyer_xcelsior_transit_bus",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 17,
+   "category": "BUS",
+   "name": "Setra S 431 DT Coach",
+   "slug": "setra_s_431_dt_coach",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 18,
+   "category": "BUS",
+   "name": "Thomas Saf-T-Liner School Bus",
+   "slug": "thomas_saf_t_liner_school_bus",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 19,
+   "category": "CAR",
+   "name": "Aston Martin DB5",
+   "slug": "aston_martin_db5",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 20,
+   "category": "CAR",
+   "name": "Aston Martin Vanquish",
+   "slug": "aston_martin_vanquish",
+   "state": "queued",
+   "reference": null,
+   "planned": "V12 Vanquish, first generation (2001-2007)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 21,
+   "category": "CAR",
+   "name": "Audi TT Coupe",
+   "slug": "audi_tt_coupe",
+   "state": "queued",
+   "reference": null,
+   "planned": "TT 8N, first generation (1998-2006)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 22,
+   "category": "CAR",
+   "name": "BMW 5 Series E34",
+   "slug": "bmw_5_series_e34",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 23,
+   "category": "CAR",
+   "name": "BMW 5 Series",
+   "slug": "bmw_5_series",
+   "state": "queued",
+   "reference": null,
+   "planned": "F10 saloon (2010-2016)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 24,
+   "category": "CAR",
+   "name": "BMW 7 Series",
+   "slug": "bmw_7_series",
+   "state": "queued",
+   "reference": null,
+   "planned": "E38 (1994-2001)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 25,
+   "category": "CAR",
+   "name": "BMW M6 Coupe",
+   "slug": "bmw_m6_coupe",
+   "state": "queued",
+   "reference": null,
+   "planned": "E63 M6 (2005-2010)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 26,
+   "category": "CAR",
+   "name": "Bugatti Veyron 16.4 Super Sport",
+   "slug": "bugatti_veyron_16_4_super_sport",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 27,
+   "category": "CAR",
+   "name": "Cadillac DTS Sedan",
+   "slug": "cadillac_dts_sedan",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 28,
+   "category": "CAR",
+   "name": "Chevrolet Bel Air 1955 Lowrider",
+   "slug": "chevrolet_bel_air_1955_lowrider",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 29,
+   "category": "CAR",
+   "name": "Chevrolet Bel Air 1957",
+   "slug": "chevrolet_bel_air_1957",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 30,
+   "category": "CAR",
+   "name": "Chevrolet Camaro SS",
+   "slug": "chevrolet_camaro_ss",
+   "state": "queued",
+   "reference": null,
+   "planned": "Fifth generation (2010-2015)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 31,
+   "category": "CAR",
+   "name": "Chevrolet Camaro Z28",
+   "slug": "chevrolet_camaro_z28",
+   "state": "queued",
+   "reference": null,
+   "planned": "1969 Camaro Z/28",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 32,
+   "category": "CAR",
+   "name": "Chevrolet Caprice Classic 1975",
+   "slug": "chevrolet_caprice_classic_1975",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 33,
+   "category": "CAR",
+   "name": "Chevrolet Cobalt SS",
+   "slug": "chevrolet_cobalt_ss",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 34,
+   "category": "CAR",
+   "name": "Chevrolet Corvette C3",
+   "slug": "chevrolet_corvette_c3",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 35,
+   "category": "CAR",
+   "name": "Chevrolet Corvette C4",
+   "slug": "chevrolet_corvette_c4",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 36,
+   "category": "CAR",
+   "name": "Chevrolet Impala 1959 Lowrider",
+   "slug": "chevrolet_impala_1959_lowrider",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 37,
+   "category": "CAR",
+   "name": "Chevrolet Impala Sedan",
+   "slug": "chevrolet_impala_sedan",
+   "state": "queued",
+   "reference": null,
+   "planned": "Ninth generation (2006-2013)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 38,
+   "category": "CAR",
+   "name": "Chevrolet Monte Carlo",
+   "slug": "chevrolet_monte_carlo",
+   "state": "queued",
+   "reference": null,
+   "planned": "Monte Carlo SS, fourth generation (1983-1988)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 39,
+   "category": "CAR",
+   "name": "Chrysler Turbine Car 1963",
+   "slug": "chrysler_turbine_car_1963",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 40,
+   "category": "CAR",
+   "name": "Dodge Charger",
+   "slug": "dodge_charger",
+   "state": "queued",
+   "reference": null,
+   "planned": "1969 Charger R/T",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 41,
+   "category": "CAR",
+   "name": "Dodge Charger SRT8",
+   "slug": "dodge_charger_srt8",
+   "state": "queued",
+   "reference": null,
+   "planned": "LX Charger SRT8 (2006-2010)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 42,
+   "category": "CAR",
+   "name": "Dodge Viper SRT-10 Coupe",
+   "slug": "dodge_viper_srt_10_coupe",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 43,
+   "category": "CAR",
+   "name": "Dodge Viper SRT-10",
+   "slug": "dodge_viper_srt_10",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 44,
+   "category": "CAR",
+   "name": "Ferrari 458 Italia",
+   "slug": "ferrari_458_italia",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 45,
+   "category": "CAR",
+   "name": "Ferrari F50",
+   "slug": "ferrari_f50",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 46,
+   "category": "CAR",
+   "name": "Ford Crown Victoria",
+   "slug": "ford_crown_victoria",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 47,
+   "category": "CAR",
+   "name": "Ford Crown Victoria Sedan",
+   "slug": "ford_crown_victoria_sedan",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 48,
+   "category": "CAR",
+   "name": "Ford Crown Victoria Taxi",
+   "slug": "ford_crown_victoria_taxi",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 49,
+   "category": "CAR",
+   "name": "Ford Falcon Sedan",
+   "slug": "ford_falcon_sedan",
+   "state": "queued",
+   "reference": null,
+   "planned": "Australian Falcon FG (2008-2014)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 50,
+   "category": "CAR",
+   "name": "Ford Flex SUV Coupe",
+   "slug": "ford_flex_suv_coupe",
+   "state": "queued",
+   "reference": null,
+   "planned": "Ford Flex, the five-door production car",
+   "flag": {
+    "kind": "conflict",
+    "text": "The production Flex was only built with five doors. Decide between the real car and a fictional coupe."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 51,
+   "category": "CAR",
+   "name": "Ford Focus RS",
+   "slug": "ford_focus_rs",
+   "state": "queued",
+   "reference": null,
+   "planned": "Mk3 (2016-2018)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 52,
+   "category": "CAR",
+   "name": "Ford LTD Crown Victoria 1979",
+   "slug": "ford_ltd_crown_victoria_1979",
+   "state": "queued",
+   "reference": null,
+   "planned": "1979 Ford LTD Landau sedan",
+   "flag": {
+    "kind": "conflict",
+    "text": "The LTD Crown Victoria name started with model year 1980. The top 1979 trim was the LTD Landau. Decide which trim is meant."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 53,
+   "category": "CAR",
+   "name": "Ford Model A Hot Rod",
+   "slug": "ford_model_a_hot_rod",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 54,
+   "category": "CAR",
+   "name": "Ford Mustang Boss 302 1970",
+   "slug": "ford_mustang_boss_302_1970",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 55,
+   "category": "CAR",
+   "name": "Ford Mustang GT 2010",
+   "slug": "ford_mustang_gt_2010",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 56,
+   "category": "CAR",
+   "name": "Ford Thunderbird 1955 Convertible",
+   "slug": "ford_thunderbird_1955_convertible",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 57,
+   "category": "CAR",
+   "name": "Holden Commodore",
+   "slug": "holden_commodore",
+   "state": "queued",
+   "reference": null,
+   "planned": "VE (2006-2013)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 58,
+   "category": "CAR",
+   "name": "Honda Civic",
+   "slug": "honda_civic",
+   "state": "queued",
+   "reference": null,
+   "planned": "Eighth-generation sedan (2006-2011)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 59,
+   "category": "CAR",
+   "name": "Honda Civic Type R EK9",
+   "slug": "honda_civic_type_r_ek9",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 60,
+   "category": "CAR",
+   "name": "Hyundai Genesis Coupe",
+   "slug": "hyundai_genesis_coupe",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 61,
+   "category": "CAR",
+   "name": "Infiniti G35 Coupe",
+   "slug": "infiniti_g35_coupe",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 62,
+   "category": "CAR",
+   "name": "Jaguar XJ Sedan",
+   "slug": "jaguar_xj_sedan",
+   "state": "queued",
+   "reference": null,
+   "planned": "X351 (2010-2019)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 63,
+   "category": "CAR",
+   "name": "Koenigsegg CCX Supercar",
+   "slug": "koenigsegg_ccx_supercar",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 64,
+   "category": "CAR",
+   "name": "Lamborghini Aventador LP 700-4",
+   "slug": "lamborghini_aventador_lp_700_4",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 65,
+   "category": "CAR",
+   "name": "Lamborghini Gallardo",
+   "slug": "lamborghini_gallardo",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 66,
+   "category": "CAR",
+   "name": "Lamborghini Murcielago LP640",
+   "slug": "lamborghini_murcielago_lp640",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 67,
+   "category": "CAR",
+   "name": "Lexus LFA Supercar",
+   "slug": "lexus_lfa_supercar",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 68,
+   "category": "CAR",
+   "name": "Lexus LS Sedan",
+   "slug": "lexus_ls_sedan",
+   "state": "queued",
+   "reference": null,
+   "planned": "LS 460 (2006-2017)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 69,
+   "category": "CAR",
+   "name": "Lincoln Town Car Stretch Limousine",
+   "slug": "lincoln_town_car_stretch_limousine",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 70,
+   "category": "CAR",
+   "name": "Maserati GranTurismo",
+   "slug": "maserati_granturismo",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 71,
+   "category": "CAR",
+   "name": "Mazda MX-5 Miata NA",
+   "slug": "mazda_mx_5_miata_na",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 72,
+   "category": "CAR",
+   "name": "Mercedes-Benz S-Class",
+   "slug": "mercedes_benz_s_class",
+   "state": "queued",
+   "reference": null,
+   "planned": "W221 (2005-2013)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 73,
+   "category": "CAR",
+   "name": "Mitsubishi Lancer Evolution X",
+   "slug": "mitsubishi_lancer_evolution_x",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 74,
+   "category": "CAR",
+   "name": "Mitsubishi Lancer",
+   "slug": "mitsubishi_lancer",
+   "state": "queued",
+   "reference": null,
+   "planned": "Tenth generation (2007-2017)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 75,
+   "category": "CAR",
+   "name": "Porsche 911 Carrera 997",
+   "slug": "porsche_911_carrera_997",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 76,
+   "category": "CAR",
+   "name": "Porsche 911 Carrera Cabriolet",
+   "slug": "porsche_911_carrera_cabriolet",
+   "state": "queued",
+   "reference": null,
+   "planned": "997 Carrera Cabriolet (2005-2012)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 77,
+   "category": "CAR",
+   "name": "Shelby GT500 Mustang",
+   "slug": "shelby_gt500_mustang",
+   "state": "queued",
+   "reference": null,
+   "planned": "S197 Shelby GT500 (2007-2009)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 78,
+   "category": "CAR",
+   "name": "Tesla Roadster",
+   "slug": "tesla_roadster",
+   "state": "queued",
+   "reference": null,
+   "planned": "First generation (2008-2012)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 79,
+   "category": "CAR",
+   "name": "Toyota Celica",
+   "slug": "toyota_celica",
+   "state": "queued",
+   "reference": null,
+   "planned": "T230, seventh generation (1999-2006)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 80,
+   "category": "CAR",
+   "name": "Toyota Corolla AE86 Sedan",
+   "slug": "toyota_corolla_ae86_sedan",
+   "state": "queued",
+   "reference": null,
+   "planned": "Corolla Levin AE86 two-door coupe",
+   "flag": {
+    "kind": "conflict",
+    "text": "The AE86 was sold as a two-door coupe and a three-door liftback, never as a four-door sedan. Decide on a body style."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 81,
+   "category": "CAR",
+   "name": "Toyota Prius Hybrid",
+   "slug": "toyota_prius_hybrid",
+   "state": "queued",
+   "reference": null,
+   "planned": "Third generation, XW30 (2009-2015)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 82,
+   "category": "CAR",
+   "name": "Volkswagen Dune Buggy",
+   "slug": "volkswagen_dune_buggy",
+   "state": "queued",
+   "reference": null,
+   "planned": "Meyers Manx",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 83,
+   "category": "CAR",
+   "name": "Volkswagen Golf",
+   "slug": "volkswagen_golf",
+   "state": "queued",
+   "reference": null,
+   "planned": "Mk5 GTI (2004-2009)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 84,
+   "category": "CAR",
+   "name": "Volkswagen Rail Buggy",
+   "slug": "volkswagen_rail_buggy",
+   "state": "queued",
+   "reference": null,
+   "planned": "Tube-frame sandrail with a 1600 cc air-cooled Volkswagen engine",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 85,
+   "category": "CAR",
+   "name": "Yamaha Raptor 700 Quad ATV",
+   "slug": "yamaha_raptor_700_quad_atv",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 86,
+   "category": "EMERGENCY",
+   "name": "Bell 412 Police Helicopter",
+   "slug": "bell_412_police_helicopter",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 87,
+   "category": "EMERGENCY",
+   "name": "Ford Crown Victoria Police Interceptor",
+   "slug": "ford_crown_victoria_police_interceptor",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 88,
+   "category": "EMERGENCY",
+   "name": "Ford Crown Victoria Police Interceptor (Older)",
+   "slug": "ford_crown_victoria_police_interceptor_older",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 89,
+   "category": "EMERGENCY",
+   "name": "Ford E-Series Ambulance",
+   "slug": "ford_e_series_ambulance",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 90,
+   "category": "EMERGENCY",
+   "name": "Ford E-Series Police Van",
+   "slug": "ford_e_series_police_van",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 91,
+   "category": "EMERGENCY",
+   "name": "Ford E-Series Prisoner Transport Van",
+   "slug": "ford_e_series_prisoner_transport_van",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 92,
+   "category": "EMERGENCY",
+   "name": "Ford F-550 Riot Control Truck",
+   "slug": "ford_f_550_riot_control_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 93,
+   "category": "EMERGENCY",
+   "name": "Ford Taurus Police Sedan",
+   "slug": "ford_taurus_police_sedan",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 94,
+   "category": "EMERGENCY",
+   "name": "Harley-Davidson Police Motorcycle",
+   "slug": "harley_davidson_police_motorcycle",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 95,
+   "category": "EMERGENCY",
+   "name": "Lenco BearCat Armored Truck",
+   "slug": "lenco_bearcat_armored_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 96,
+   "category": "EMERGENCY",
+   "name": "Pierce Arrow XT Fire Truck",
+   "slug": "pierce_arrow_xt_fire_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 97,
+   "category": "HELICOPTER",
+   "name": "Bell 206 JetRanger Helicopter",
+   "slug": "bell_206_jetranger_helicopter",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 98,
+   "category": "HELICOPTER",
+   "name": "Bell 412 Helicopter",
+   "slug": "bell_412_helicopter",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 99,
+   "category": "HELICOPTER",
+   "name": "Boeing AH-64 Apache Attack Helicopter",
+   "slug": "boeing_ah_64_apache_attack_helicopter",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 100,
+   "category": "HELICOPTER",
+   "name": "MD Helicopters MD 500",
+   "slug": "md_helicopters_md_500",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 101,
+   "category": "HELICOPTER",
+   "name": "Sikorsky S-64 Skycrane",
+   "slug": "sikorsky_s_64_skycrane",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 102,
+   "category": "HELICOPTER",
+   "name": "Sikorsky S-70 Black Hawk Helicopter",
+   "slug": "sikorsky_s_70_black_hawk_helicopter",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 103,
+   "category": "INDUSTRIAL",
+   "name": "Concrete Mixer Truck",
+   "slug": "concrete_mixer_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "Mack Granite with a McNeilus rear-discharge mixer",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 104,
+   "category": "INDUSTRIAL",
+   "name": "Construction Dump Truck",
+   "slug": "construction_dump_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "Kenworth T800 dump truck",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 105,
+   "category": "INDUSTRIAL",
+   "name": "Caterpillar 773B Dump Truck",
+   "slug": "caterpillar_773b_dump_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 106,
+   "category": "INDUSTRIAL",
+   "name": "Caterpillar D9 Bulldozer",
+   "slug": "caterpillar_d9_bulldozer",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 107,
+   "category": "INDUSTRIAL",
+   "name": "Club Car DS Golf Cart",
+   "slug": "club_car_ds_golf_cart",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 108,
+   "category": "INDUSTRIAL",
+   "name": "Concrete Road Saw Cutter",
+   "slug": "concrete_road_saw_cutter",
+   "state": "queued",
+   "reference": null,
+   "planned": "Husqvarna FS 5000 D",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 109,
+   "category": "INDUSTRIAL",
+   "name": "Elgin Street Sweeper",
+   "slug": "elgin_street_sweeper",
+   "state": "queued",
+   "reference": null,
+   "planned": "Elgin Pelican",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 110,
+   "category": "INDUSTRIAL",
+   "name": "Front-End Loader Truck",
+   "slug": "front_end_loader_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "Caterpillar 950 GC wheel loader",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 111,
+   "category": "INDUSTRIAL",
+   "name": "John Deere Ride-On Mower",
+   "slug": "john_deere_ride_on_mower",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 112,
+   "category": "INDUSTRIAL",
+   "name": "Kalmar Container Handler",
+   "slug": "kalmar_container_handler",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 113,
+   "category": "INDUSTRIAL",
+   "name": "Kalmar Ottawa Terminal Tractor",
+   "slug": "kalmar_ottawa_terminal_tractor",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 114,
+   "category": "INDUSTRIAL",
+   "name": "Massey Ferguson Tractor",
+   "slug": "massey_ferguson_tractor",
+   "state": "queued",
+   "reference": null,
+   "planned": "Massey Ferguson 135",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 115,
+   "category": "INDUSTRIAL",
+   "name": "Toyota Forklift Truck",
+   "slug": "toyota_forklift_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "Toyota 8FGCU25",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 116,
+   "category": "INDUSTRIAL",
+   "name": "TUG 660 Aircraft Tug",
+   "slug": "tug_660_aircraft_tug",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 117,
+   "category": "INDUSTRIAL",
+   "name": "Vintage Steam Traction Engine",
+   "slug": "vintage_steam_traction_engine",
+   "state": "queued",
+   "reference": null,
+   "planned": "Case 65 hp steam traction engine",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 118,
+   "category": "MILITARY",
+   "name": "AM General M998 Humvee",
+   "slug": "am_general_m998_humvee",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 119,
+   "category": "MILITARY",
+   "name": "M1 Abrams Main Battle Tank",
+   "slug": "m1_abrams_main_battle_tank",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 120,
+   "category": "MOTORCYCLE",
+   "name": "Custom Chopper Motorcycle",
+   "slug": "custom_chopper_motorcycle",
+   "state": "queued",
+   "reference": null,
+   "planned": "Rigid-frame chopper with a Harley-Davidson Shovelhead engine",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 121,
+   "category": "MOTORCYCLE",
+   "name": "Ducati 1199 Panigale Sportbike",
+   "slug": "ducati_1199_panigale_sportbike",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 122,
+   "category": "MOTORCYCLE",
+   "name": "Ducati Monster Naked Bike",
+   "slug": "ducati_monster_naked_bike",
+   "state": "queued",
+   "reference": null,
+   "planned": "Monster 1200 S",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 123,
+   "category": "MOTORCYCLE",
+   "name": "Ducati Panigale R Carbon Sportbike",
+   "slug": "ducati_panigale_r_carbon_sportbike",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 124,
+   "category": "MOTORCYCLE",
+   "name": "Harley-Davidson Breakout Cruiser",
+   "slug": "harley_davidson_breakout_cruiser",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 125,
+   "category": "MOTORCYCLE",
+   "name": "Harley-Davidson Electra Glide Bagger",
+   "slug": "harley_davidson_electra_glide_bagger",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 126,
+   "category": "MOTORCYCLE",
+   "name": "Honda CB750 Naked Bike",
+   "slug": "honda_cb750_naked_bike",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 127,
+   "category": "MOTORCYCLE",
+   "name": "Honda CBR1000RR Sportbike",
+   "slug": "honda_cbr1000rr_sportbike",
+   "state": "queued",
+   "reference": null,
+   "planned": "SC59 (2008-2016)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 128,
+   "category": "MOTORCYCLE",
+   "name": "Honda CRF450X Dirt Bike",
+   "slug": "honda_crf450x_dirt_bike",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 129,
+   "category": "MOTORCYCLE",
+   "name": "Yamaha VMAX 1200",
+   "slug": "yamaha_vmax_1200",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 130,
+   "category": "MOTORCYCLE",
+   "name": "Yamaha VMAX 1700",
+   "slug": "yamaha_vmax_1700",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 131,
+   "category": "MOTORCYCLE",
+   "name": "Yamaha YZF-R1 Sportbike",
+   "slug": "yamaha_yzf_r1_sportbike",
+   "state": "queued",
+   "reference": null,
+   "planned": "2015-2019 model",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not applicable",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 132,
+   "category": "PICKUP",
+   "name": "Chevrolet Caprice Wagon 1975",
+   "slug": "chevrolet_caprice_wagon_1975",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": {
+    "kind": "note",
+    "text": "Listed under PICKUP, but it is a station wagon. It will be modelled as the wagon."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 133,
+   "category": "PICKUP",
+   "name": "Ford F-100 Pickup 1972",
+   "slug": "ford_f_100_pickup_1972",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 134,
+   "category": "PICKUP",
+   "name": "Ford F-150 Pickup 2015",
+   "slug": "ford_f_150_pickup_2015",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 135,
+   "category": "PICKUP",
+   "name": "Ford F-150 Pickup",
+   "slug": "ford_f_150_pickup",
+   "state": "queued",
+   "reference": null,
+   "planned": "Twelfth generation (2009-2014)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 136,
+   "category": "PICKUP",
+   "name": "Ford F-150 SVT Raptor",
+   "slug": "ford_f_150_svt_raptor",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 137,
+   "category": "PICKUP",
+   "name": "Ford F-250 Super Duty Pickup",
+   "slug": "ford_f_250_super_duty_pickup",
+   "state": "queued",
+   "reference": null,
+   "planned": "Third generation (2011-2016)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 138,
+   "category": "PICKUP",
+   "name": "Jeep J10 Pickup",
+   "slug": "jeep_j10_pickup",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 139,
+   "category": "PICKUP",
+   "name": "Rat Rod Pickup Truck",
+   "slug": "rat_rod_pickup_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "Chopped 1930s Ford Model A pickup",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 140,
+   "category": "PLANE",
+   "name": "Boeing 747-400 Jumbo Jet",
+   "slug": "boeing_747_400_jumbo_jet",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 141,
+   "category": "PLANE",
+   "name": "Bombardier Challenger 600 Business Jet",
+   "slug": "bombardier_challenger_600_business_jet",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 142,
+   "category": "PLANE",
+   "name": "Bombardier Learjet 60",
+   "slug": "bombardier_learjet_60",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 143,
+   "category": "PLANE",
+   "name": "Cessna 172 Skyhawk",
+   "slug": "cessna_172_skyhawk",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 144,
+   "category": "PLANE",
+   "name": "Cessna 421 Golden Eagle",
+   "slug": "cessna_421_golden_eagle",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 145,
+   "category": "PLANE",
+   "name": "Extra 300L Stunt Plane",
+   "slug": "extra_300l_stunt_plane",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 146,
+   "category": "PLANE",
+   "name": "Grumman Ag Cat Crop Duster",
+   "slug": "grumman_ag_cat_crop_duster",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 147,
+   "category": "PLANE",
+   "name": "Gulfstream G650 Business Jet",
+   "slug": "gulfstream_g650_business_jet",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 148,
+   "category": "PLANE",
+   "name": "Lockheed C-130 Hercules",
+   "slug": "lockheed_c_130_hercules",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 149,
+   "category": "PLANE",
+   "name": "McDonnell Douglas F-18 Hornet",
+   "slug": "mcdonnell_douglas_f_18_hornet",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 150,
+   "category": "PLANE",
+   "name": "Motor Glider Aircraft",
+   "slug": "motor_glider_aircraft",
+   "state": "queued",
+   "reference": null,
+   "planned": "Grob G 109B",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 151,
+   "category": "SUV",
+   "name": "BMW X5",
+   "slug": "bmw_x5",
+   "state": "queued",
+   "reference": null,
+   "planned": "E70 (2006-2013)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 152,
+   "category": "SUV",
+   "name": "Cadillac Escalade",
+   "slug": "cadillac_escalade",
+   "state": "queued",
+   "reference": null,
+   "planned": "Third generation (2007-2014)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 153,
+   "category": "SUV",
+   "name": "Chevrolet Suburban",
+   "slug": "chevrolet_suburban",
+   "state": "queued",
+   "reference": null,
+   "planned": "GMT900 (2007-2014)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 154,
+   "category": "SUV",
+   "name": "Chevrolet Tahoe",
+   "slug": "chevrolet_tahoe",
+   "state": "queued",
+   "reference": null,
+   "planned": "GMT900 (2007-2014)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 155,
+   "category": "SUV",
+   "name": "Honda CR-V",
+   "slug": "honda_cr_v",
+   "state": "queued",
+   "reference": null,
+   "planned": "Third generation (2007-2011)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 156,
+   "category": "SUV",
+   "name": "Jeep Commander",
+   "slug": "jeep_commander",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 157,
+   "category": "SUV",
+   "name": "Jeep Grand Cherokee SRT",
+   "slug": "jeep_grand_cherokee_srt",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 158,
+   "category": "SUV",
+   "name": "Jeep Grand Cherokee WJ",
+   "slug": "jeep_grand_cherokee_wj",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 159,
+   "category": "SUV",
+   "name": "Jeep Grand Cherokee XJ",
+   "slug": "jeep_grand_cherokee_xj",
+   "state": "queued",
+   "reference": null,
+   "planned": "Jeep Cherokee XJ (1984-2001)",
+   "flag": {
+    "kind": "conflict",
+    "text": "XJ is the chassis code of the Jeep Cherokee (1984-2001). The Grand Cherokee codes are ZJ, WJ and WK. Decide which vehicle is meant."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 160,
+   "category": "SUV",
+   "name": "Jeep Grand Wagoneer",
+   "slug": "jeep_grand_wagoneer",
+   "state": "queued",
+   "reference": null,
+   "planned": "SJ Grand Wagoneer (1984-1991)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 161,
+   "category": "SUV",
+   "name": "Jeep Wrangler 2015",
+   "slug": "jeep_wrangler_2015",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 162,
+   "category": "SUV",
+   "name": "Jeep Wrangler JK",
+   "slug": "jeep_wrangler_jk",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 163,
+   "category": "SUV",
+   "name": "Land Rover Discovery",
+   "slug": "land_rover_discovery",
+   "state": "queued",
+   "reference": null,
+   "planned": "Discovery 4 (2009-2016)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 164,
+   "category": "SUV",
+   "name": "Land Rover Range Rover",
+   "slug": "land_rover_range_rover",
+   "state": "queued",
+   "reference": null,
+   "planned": "L322 (2002-2012)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 165,
+   "category": "SUV",
+   "name": "Lexus LX 570",
+   "slug": "lexus_lx_570",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 166,
+   "category": "SUV",
+   "name": "Mercedes-Benz GL-Class",
+   "slug": "mercedes_benz_gl_class",
+   "state": "queued",
+   "reference": null,
+   "planned": "X164 (2006-2012)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 167,
+   "category": "SUV",
+   "name": "Porsche Cayenne",
+   "slug": "porsche_cayenne",
+   "state": "queued",
+   "reference": null,
+   "planned": "First generation (2002-2010)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 168,
+   "category": "SUV",
+   "name": "Subaru Legacy Sedan",
+   "slug": "subaru_legacy_sedan",
+   "state": "queued",
+   "reference": null,
+   "planned": "Fifth generation (2009-2014)",
+   "flag": {
+    "kind": "note",
+    "text": "Listed under SUV, but it is a sedan. It will be modelled as the sedan."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 169,
+   "category": "SUV",
+   "name": "Suzuki Vitara",
+   "slug": "suzuki_vitara",
+   "state": "queued",
+   "reference": null,
+   "planned": "First generation (1988-1998)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 170,
+   "category": "SUV",
+   "name": "Toyota RAV4",
+   "slug": "toyota_rav4",
+   "state": "queued",
+   "reference": null,
+   "planned": "Third generation (2005-2012)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 171,
+   "category": "SUV",
+   "name": "Volvo V70 XC Wagon",
+   "slug": "volvo_v70_xc_wagon",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": {
+    "kind": "note",
+    "text": "Listed under SUV, but it is a raised estate car. It will be modelled as named."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 172,
+   "category": "SUV",
+   "name": "Winnebago Journey Motorhome",
+   "slug": "winnebago_journey_motorhome",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 173,
+   "category": "TRUCK",
+   "name": "Flatbed Utility Truck",
+   "slug": "flatbed_utility_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "Ford F-550 flatbed",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 174,
+   "category": "TRUCK",
+   "name": "Freightliner Box Truck",
+   "slug": "freightliner_box_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 175,
+   "category": "TRUCK",
+   "name": "Freightliner Cascadia Semi Truck",
+   "slug": "freightliner_cascadia_semi_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 176,
+   "category": "TRUCK",
+   "name": "Freightliner Semi Truck",
+   "slug": "freightliner_semi_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 177,
+   "category": "TRUCK",
+   "name": "Garbage Truck",
+   "slug": "garbage_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "Mack LR refuse truck",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 178,
+   "category": "TRUCK",
+   "name": "International Box Truck",
+   "slug": "international_box_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 179,
+   "category": "TRUCK",
+   "name": "Isuzu NPR Box Truck",
+   "slug": "isuzu_npr_box_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 180,
+   "category": "TRUCK",
+   "name": "Ladder Fire Truck",
+   "slug": "ladder_fire_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "Seagrave Marauder II aerial ladder",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 181,
+   "category": "TRUCK",
+   "name": "Mitsubishi Fuso Box Truck",
+   "slug": "mitsubishi_fuso_box_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 182,
+   "category": "TRUCK",
+   "name": "Oshkosh M939 Military Truck",
+   "slug": "oshkosh_m939_military_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "AM General M939 5-ton truck",
+   "flag": {
+    "kind": "conflict",
+    "text": "The M939 series was built by AM General and later BMY, not Oshkosh. Decide between the M939 and an Oshkosh model such as the MTVR."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 183,
+   "category": "TRUCK",
+   "name": "Peterbilt 379 Semi Truck",
+   "slug": "peterbilt_379_semi_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 184,
+   "category": "TRUCK",
+   "name": "Scrap Hauling Truck",
+   "slug": "scrap_hauling_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "1970s Chevrolet C60 stake-bed",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 185,
+   "category": "TRUCK",
+   "name": "Taco Food Truck",
+   "slug": "taco_food_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "Grumman Olson step-van food truck",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 186,
+   "category": "TRUCK",
+   "name": "Tipper Dump Truck",
+   "slug": "tipper_dump_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "MAN TGS 8x4 tipper",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 187,
+   "category": "TRUCK",
+   "name": "Tow Truck",
+   "slug": "tow_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "Ford F-450 with a Century wrecker body",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 188,
+   "category": "TRUCK",
+   "name": "Utility Service Truck",
+   "slug": "utility_service_truck",
+   "state": "queued",
+   "reference": null,
+   "planned": "Ford F-550 with an Altec bucket body",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 189,
+   "category": "VAN",
+   "name": "Chevrolet Express Van",
+   "slug": "chevrolet_express_van",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 190,
+   "category": "VAN",
+   "name": "Ford Econoline Cargo Van",
+   "slug": "ford_econoline_cargo_van",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 191,
+   "category": "VAN",
+   "name": "Ford Econoline Gang Van",
+   "slug": "ford_econoline_gang_van",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 192,
+   "category": "VAN",
+   "name": "Ford Econoline Passenger Van",
+   "slug": "ford_econoline_passenger_van",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 193,
+   "category": "VAN",
+   "name": "Ford E-Series Box Van",
+   "slug": "ford_e_series_box_van",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 194,
+   "category": "VAN",
+   "name": "Ford Transit Van",
+   "slug": "ford_transit_van",
+   "state": "queued",
+   "reference": null,
+   "planned": "Fourth generation (2013 on)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 195,
+   "category": "VAN",
+   "name": "Full-Size Cargo Van",
+   "slug": "full_size_cargo_van",
+   "state": "queued",
+   "reference": null,
+   "planned": "GMC Savana 2500 (2003 on)",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 196,
+   "category": "VAN",
+   "name": "Renault Master Van",
+   "slug": "renault_master_van",
+   "state": "queued",
+   "reference": null,
+   "planned": "Third generation (2010-2024)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 197,
+   "category": "VAN",
+   "name": "Step Van Box Van",
+   "slug": "step_van_box_van",
+   "state": "queued",
+   "reference": null,
+   "planned": "Grumman Olson Kurbmaster",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 198,
+   "category": "VAN",
+   "name": "Toyota Sienna Minivan",
+   "slug": "toyota_sienna_minivan",
+   "state": "queued",
+   "reference": null,
+   "planned": "Third generation (2010-2020)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 199,
+   "category": "VAN",
+   "name": "Volkswagen LT Van",
+   "slug": "volkswagen_lt_van",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 200,
+   "category": "VAN",
+   "name": "Volkswagen Transporter Van",
+   "slug": "volkswagen_transporter_van",
+   "state": "queued",
+   "reference": null,
+   "planned": "T4 (1990-2003)",
+   "flag": {
+    "kind": "choose",
+    "text": "Several generations or sizes carry this name. One has to be chosen before research starts."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 201,
+   "category": "VAN",
+   "name": "Volkswagen Type 2 Surf Van",
+   "slug": "volkswagen_type_2_surf_van",
+   "state": "queued",
+   "reference": null,
+   "planned": null,
+   "flag": null,
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  },
+  {
+   "n": 202,
+   "category": "VAN",
+   "name": "Winnebago Motorhome",
+   "slug": "winnebago_motorhome",
+   "state": "queued",
+   "reference": null,
+   "planned": "1970s Winnebago Brave",
+   "flag": {
+    "kind": "choose",
+    "text": "No make or model is given. A specific real vehicle has to be chosen as the reference."
+   },
+   "status": {
+    "research": "not started",
+    "references": 0,
+    "modelling": "not started",
+    "exterior": "not started",
+    "interior": "not started",
+    "engine": "not started",
+    "material": "not started",
+    "rigging": "not started",
+    "animation": "not started",
+    "export": "not started",
+    "qa": "not started"
+   }
+  }
+ ]
+}

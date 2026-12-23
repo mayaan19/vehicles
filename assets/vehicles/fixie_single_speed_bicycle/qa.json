@@ -1,0 +1,87 @@
+{
+ "pass": true,
+ "rows": [
+  {
+   "label": "Front centre",
+   "published": "580 mm",
+   "value": 580,
+   "unit": "mm",
+   "model": 580,
+   "deviation": 0,
+   "tolerance": 2,
+   "pass": true
+  },
+  {
+   "label": "Bottom bracket drop",
+   "published": "51 mm",
+   "value": 51,
+   "unit": "mm",
+   "model": 51,
+   "deviation": 0,
+   "tolerance": 1,
+   "pass": true
+  },
+  {
+   "label": "Chainstay, minimum axle position",
+   "published": "388 mm",
+   "value": 388,
+   "unit": "mm",
+   "model": 398.2,
+   "deviation": 10.2,
+   "tolerance": 14,
+   "pass": true
+  },
+  {
+   "label": "Head angle",
+   "published": "75°",
+   "value": 75,
+   "unit": "°",
+   "model": 75,
+   "deviation": 0,
+   "tolerance": 0.3,
+   "pass": true
+  },
+  {
+   "label": "Head tube length",
+   "published": "135 mm",
+   "value": 135,
+   "unit": "mm",
+   "model": 135,
+   "deviation": 0,
+   "tolerance": 2,
+   "pass": true
+  },
+  {
+   "label": "Tyre diameter, ISO 622 + 2 x 23",
+   "published": "700 x 23C",
+   "value": 668,
+   "unit": "mm",
+   "model": 669.9,
+   "deviation": 1.9,
+   "tolerance": 4,
+   "pass": true
+  }
+ ],
+ "tech": [
+  {
+   "label": "Tyres rest on the ground plane",
+   "pass": true,
+   "detail": "lowest point 0.0 mm"
+  },
+  {
+   "label": "Centred left to right",
+   "pass": true,
+   "detail": "0 mm off centre"
+  },
+  {
+   "label": "Every mesh is named",
+   "pass": true,
+   "detail": "181 meshes"
+  },
+  {
+   "label": "No Khronos validator errors at any detail level",
+   "pass": true,
+   "detail": "3 files"
+  }
+ ]
+}

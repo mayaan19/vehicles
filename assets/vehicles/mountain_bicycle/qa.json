@@ -1,0 +1,107 @@
+{
+ "pass": true,
+ "rows": [
+  {
+   "label": "Wheelbase",
+   "published": "1167 mm",
+   "value": 1167,
+   "unit": "mm",
+   "model": 1167,
+   "deviation": 0,
+   "tolerance": 3,
+   "pass": true
+  },
+  {
+   "label": "Chainstay",
+   "published": "435 mm",
+   "value": 435,
+   "unit": "mm",
+   "model": 435,
+   "deviation": 0,
+   "tolerance": 2,
+   "pass": true
+  },
+  {
+   "label": "Bottom bracket drop",
+   "published": "34 mm",
+   "value": 34,
+   "unit": "mm",
+   "model": 34,
+   "deviation": 0,
+   "tolerance": 1,
+   "pass": true
+  },
+  {
+   "label": "Head angle",
+   "published": "66°",
+   "value": 66,
+   "unit": "°",
+   "model": 66,
+   "deviation": 0,
+   "tolerance": 0.3,
+   "pass": true
+  },
+  {
+   "label": "Fork rake",
+   "published": "51 mm",
+   "value": 51,
+   "unit": "mm",
+   "model": 51,
+   "deviation": 0,
+   "tolerance": 2,
+   "pass": true
+  },
+  {
+   "label": "Fork travel",
+   "published": "160 mm",
+   "value": 160,
+   "unit": "mm",
+   "model": 160,
+   "deviation": 0,
+   "tolerance": 1,
+   "pass": true
+  },
+  {
+   "label": "Shock stroke at 150 mm travel",
+   "published": "55 mm",
+   "value": 55,
+   "unit": "mm",
+   "model": 55.7,
+   "deviation": 0.7,
+   "tolerance": 2,
+   "pass": true
+  },
+  {
+   "label": "Bar width",
+   "published": "780 mm",
+   "value": 780,
+   "unit": "mm",
+   "model": 784.5,
+   "deviation": 4.5,
+   "tolerance": 6,
+   "pass": true
+  }
+ ],
+ "tech": [
+  {
+   "label": "Tyres rest on the ground plane",
+   "pass": true,
+   "detail": "lowest point -0.8 mm"
+  },
+  {
+   "label": "Centred left to right",
+   "pass": true,
+   "detail": "0 mm off centre"
+  },
+  {
+   "label": "Every mesh is named",
+   "pass": true,
+   "detail": "241 meshes"
+  },
+  {
+   "label": "No Khronos validator errors at any detail level",
+   "pass": true,
+   "detail": "3 files"
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "views": [
+  {
+   "id": "stem",
+   "label": "Stem and bars",
+   "eye": [
+    -0.43,
+    0.9,
+    0.82
+   ],
+   "target": [
+    0,
+    0.74,
+    0.33
+   ],
+   "fov": 26
+  },
+  {
+   "id": "drive",
+   "label": "Drivetrain",
+   "eye": [
+    -0.9,
+    0.42,
+    0.06
+   ],
+   "target": [
+    -0.03,
+    0.285,
+    -0.19
+   ],
+   "fov": 26
+  },
+  {
+   "id": "seat",
+   "label": "Seat",
+   "eye": [
+    -0.52,
+    0.86,
+    -0.56
+   ],
+   "target": [
+    0,
+    0.61,
+    -0.23
+   ],
+   "fov": 26
+  },
+  {
+   "id": "fronthub",
+   "label": "Front hub",
+   "eye": [
+    -0.52,
+    0.42,
+    0.83
+   ],
+   "target": [
+    0,
+    0.27,
+    0.44
+   ],
+   "fov": 26
+  },
+  {
+   "id": "rider",
+   "label": "Rider",
+   "eye": [
+    0,
+    1.33,
+    -0.26
+   ],
+   "target": [
+    0,
+    0.78,
+    0.33
+   ],
+   "fov": 52
+  }
+ ],
+ "slug": "bmx_freestyle_bicycle",
+ "name": "BMX Freestyle Bicycle",
+ "category": "BICYCLE",
+ "index": 1,
+ "dimensions": {
+  "length": 1.409,
+  "width": 0.749,
+  "height": 0.974,
+  "wheelbase": 0.893
+ },
+ "mass": 12.12,
+ "rig": {
+  "type": "bicycle",
+  "wheels": [
+   {
+    "node": "wheel_front",
+    "radius": 0.258,
+    "driven": false
+   },
+   {
+    "node": "wheel_rear",
+    "radius": 0.258,
+    "driven": true
+   }
+  ],
+  "steer": {
+   "node": "steer",
+   "limit": 75
+  },
+  "crank": {
+   "node": "crank",
+   "ratio": 2.7778,
+   "pedals": [
+    "pedal_L",
+    "pedal_R"
+   ]
+  },
+  "chain": {
+   "node": "chain",
+   "teeth": 25
+  }
+ },
+ "physics": {
+  "com": [
+   0,
+   0.47,
+   -0.02
+  ],
+  "colliders": [
+   {
+    "shape": "cylinder",
+    "node": "wheel_front",
+    "radius": 0.258,
+    "width": 0.057
+   },
+   {
+    "shape": "cylinder",
+    "node": "wheel_rear",
+    "radius": 0.258,
+    "width": 0.057
+   },
+   {
+    "shape": "capsule",
+    "a": [
+     0,
+     0.3,
+     -0.11
+    ],
+    "b": [
+     0,
+     0.6,
+     0.33
+    ],
+    "radius": 0.03
+   },
+   {
+    "shape": "capsule",
+    "a": [
+     0,
+     0.3,
+     -0.11
+    ],
+    "b": [
+     0,
+     0.64,
+     -0.22
+    ],
+    "radius": 0.05
+   },
+   {
+    "shape": "capsule",
+    "a": [
+     -0.37,
+     0.95,
+     0.28
+    ],
+    "b": [
+     0.37,
+     0.95,
+     0.28
+    ],
+    "radius": 0.02
+   }
+  ]
+ }
+}

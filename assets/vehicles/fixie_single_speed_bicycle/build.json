@@ -1,0 +1,43 @@
+{
+ "slug": "fixie_single_speed_bicycle",
+ "validator": {
+  "errors": 0,
+  "warnings": 0,
+  "messages": []
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 1825108,
+   "errors": 0,
+   "triangles": 348500,
+   "uniqueTriangles": 281572,
+   "vertices": 182117,
+   "primitives": 229,
+   "materials": 21,
+   "textures": 10
+  },
+  {
+   "level": 1,
+   "bytes": 940840,
+   "errors": 0,
+   "triangles": 119589,
+   "uniqueTriangles": 88193,
+   "vertices": 68695,
+   "primitives": 229,
+   "materials": 21,
+   "textures": 10
+  },
+  {
+   "level": 2,
+   "bytes": 499376,
+   "errors": 0,
+   "triangles": 46745,
+   "uniqueTriangles": 26206,
+   "vertices": 29500,
+   "primitives": 229,
+   "materials": 21,
+   "textures": 10
+  }
+ ]
+}

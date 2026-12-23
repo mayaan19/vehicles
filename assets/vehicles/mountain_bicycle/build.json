@@ -1,0 +1,49 @@
+{
+ "slug": "mountain_bicycle",
+ "validator": {
+  "errors": 0,
+  "warnings": 5,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/0/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/4/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/9/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/14/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/15/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3155992,
+   "errors": 0,
+   "triangles": 519078,
+   "uniqueTriangles": 459462,
+   "vertices": 337876,
+   "primitives": 298,
+   "materials": 34,
+   "textures": 10
+  },
+  {
+   "level": 1,
+   "bytes": 1822996,
+   "errors": 0,
+   "triangles": 207722,
+   "uniqueTriangles": 171434,
+   "vertices": 171034,
+   "primitives": 298,
+   "materials": 34,
+   "textures": 10
+  },
+  {
+   "level": 2,
+   "bytes": 1169380,
+   "errors": 0,
+   "triangles": 96894,
+   "uniqueTriangles": 77076,
+   "vertices": 107705,
+   "primitives": 298,
+   "materials": 34,
+   "textures": 10
+  }
+ ]
+}

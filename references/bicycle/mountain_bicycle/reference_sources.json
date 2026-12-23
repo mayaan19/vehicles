@@ -1,0 +1,58 @@
+{
+ "vehicle": "Mountain Bicycle",
+ "reference": "Cube Stereo 150 C:62 29, 16 in frame, Action Team build",
+ "sources": [
+  {
+   "title": "Cube Stereo 150, by Cubebikes",
+   "url": "https://commons.wikimedia.org/wiki/File:Cube_Stereo_150.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "right side, nine full-resolution crops"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Vital MTB, Stereo 150 C:62 Race 29 (2020)",
+   "url": "https://www.vitalmtb.com/product/guide/Bikes,3/Cube/Stereo-150-C-62-Race-29,28386",
+   "licence": "Text only",
+   "angles": [
+    "geometry table",
+    "component list"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "MBR, Stereo 150 C:62 SL 29 review",
+   "url": "https://www.mbr.co.uk/reviews/29er-full-suspension-bikes/cube-stereo-150",
+   "licence": "Text only",
+   "angles": [
+    "measured angles",
+    "suspension travel"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Emigos Bike Shop, frame dimensions",
+   "url": "https://www.emigosbikeshop.com/product/cube-bikes-stereo-150-c62-race-29-400438-1.htm",
+   "licence": "Text only",
+   "angles": [
+    "geometry table"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "unavailable": [
+  "Left side",
+  "Front",
+  "Rear",
+  "Top",
+  "Underside"
+ ],
+ "assumptions": [
+  "The main pivot is hidden behind the chainring. Its position was solved so that the four-bar gives the published travel on the published shock stroke.",
+  "Only the right side was photographed. The left side, front, rear, top and underside follow published dimensions and standard part sizes.",
+  "Tooth counts of 28 and 21 are measured from pitch radii in the photograph.",
+  "The rear derailleur holds one gear. Shifting across the cassette is not animated.",
+  "The water bottle is left out. Rider name, sponsor marks and maker's marks are replaced by original lettering."
+ ]
+}

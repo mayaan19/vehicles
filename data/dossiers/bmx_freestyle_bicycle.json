@@ -1,0 +1,29 @@
+{
+  "slug": "bmx_freestyle_bicycle",
+  "reference": "WeThePeople Crysis 20.5 in, matt black",
+  "why": "The inventory names no brand. The Crysis was chosen because its maker publishes a full geometry table and twelve photographs of the same bike.",
+  "images": 12,
+  "rigTested": true,
+  "visualReview": "Overlaid on the factory side view and compared with eleven detail photographs.",
+  "sources": [
+    { "title": "WeThePeople, Crysis product page", "url": "https://wethepeoplebmx.de/bikes/crysis", "licence": "Manufacturer copyright. Viewed for research, not redistributed.", "angles": ["right side", "front three-quarter", "rear three-quarter", "stem", "stem top", "bars", "fork and front tyre", "front dropout", "rear triangle", "drivetrain and pedal", "rear hub", "seat"], "confidence": "high" },
+    { "title": "SkateHut, Crysis 20.5 in specification", "url": "https://www.skatehut.co.uk/wethepeople-crysis-20-5-complete-bmx-matte-black.htm", "licence": "Text only", "angles": ["geometry table"], "confidence": "high" },
+    { "title": "Dan's Comp, Crysis specification", "url": "https://www.danscomp.com/we-the-people-crysis-bmx-bike-20.5-toptube-matte-black-1001120121-23/p1216399", "licence": "Text only", "angles": ["component list"], "confidence": "medium" }
+  ],
+  "published": [
+    { "label": "Chainstay", "published": "13.2 in", "value": 335.3, "tol": 3, "measure": { "type": "planar", "a": "crank", "b": "wheel_rear" } },
+    { "label": "Bottom bracket height", "published": "11.65 in", "value": 295.9, "tol": 3, "measure": { "type": "height", "a": "crank" } },
+    { "label": "Head angle", "published": "75°", "value": 75, "tol": 0.3, "unit": "°", "measure": { "type": "axisAngle", "a": "steer" } },
+    { "label": "Fork offset", "published": "26 mm", "value": 26, "tol": 2, "measure": { "type": "axisOffset", "axis": "steer", "b": "wheel_front" } },
+    { "label": "Crank length", "published": "170 mm", "value": 170, "tol": 1, "measure": { "type": "planar", "a": "crank", "b": "pedal_R" } },
+    { "label": "Bar width", "published": "29.5 in", "value": 749.3, "tol": 6, "measure": { "type": "size", "match": "^handlebar$", "k": 0 } },
+    { "label": "Head tube length", "published": "127 mm", "value": 127, "tol": 2, "measure": { "type": "axial", "axis": "steer", "match": "^head_tube$" } }
+  ],
+  "assumptions": [
+    "Tube diameters are scaled from the side photograph. The maker does not publish them.",
+    "Seat height and tilt follow the photograph. Both are adjustable on the real bike.",
+    "The bottom bracket interior and the hub internals are not modelled.",
+    "Frame lettering is original artwork in the factory positions. The maker's trademarks are not reproduced."
+  ],
+  "unavailable": ["Underside", "Top view", "Straight front and rear views"]
+}

@@ -1,0 +1,57 @@
+{
+ "vehicle": "Fixie Single-Speed Bicycle",
+ "reference": "Cinelli MASH Histogram 2012, size L, workshop build",
+ "sources": [
+  {
+   "title": "Cinelli Mash Histogram 2012, by CityCycle Shop / Workshop (Moscow)",
+   "url": "https://commons.wikimedia.org/wiki/File:Cinelli_Mash_Histogram_2012.jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "right side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Bike Insights, Cinelli MASH Histogram geometry",
+   "url": "https://bikeinsights.com/bikes/5c587aa05ba66300179f63fe-cinelli-mash-histogram?version=2011&build=base",
+   "licence": "Text only",
+   "angles": [
+    "geometry table"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Wiggle, Histogram 2012 frame listing",
+   "url": "https://www.wiggle.ru/cinelli-рама-mash-histogram-2012",
+   "licence": "Text only",
+   "angles": [
+    "geometry table",
+    "tube set"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "BikeRadar, Cinelli 2012 first look",
+   "url": "https://www.bikeradar.com/news/cinelli-2012-road-bikes-first-look",
+   "licence": "Text only",
+   "angles": [
+    "frame design notes"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "unavailable": [
+  "Left side",
+  "Front",
+  "Rear",
+  "Top",
+  "Underside",
+  "Close-up details"
+ ],
+ "assumptions": [
+  "The axle sits 398 mm from the bottom bracket, 10 mm behind the published minimum. That matches the photograph and is where a 96-link chain closes.",
+  "Only one photograph of this build was found. The left side, front, rear and top are modelled from the published dimensions and standard part sizes.",
+  "The rear cog is hidden in the photograph. 17 teeth is inferred from the chain line.",
+  "The fade pattern is redrawn and the lettering is original. The maker's marks are not reproduced."
+ ]
+}

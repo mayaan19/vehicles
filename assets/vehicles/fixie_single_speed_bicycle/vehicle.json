@@ -1,0 +1,230 @@
+{
+ "views": [
+  {
+   "id": "cockpit",
+   "label": "Bars and stem",
+   "eye": [
+    -0.56,
+    1.13,
+    0.9
+   ],
+   "target": [
+    0,
+    0.85,
+    0.37
+   ],
+   "fov": 30
+  },
+  {
+   "id": "drive",
+   "label": "Drivetrain",
+   "eye": [
+    -1,
+    0.42,
+    -0.06
+   ],
+   "target": [
+    -0.04,
+    0.31,
+    -0.17
+   ],
+   "fov": 30
+  },
+  {
+   "id": "brake",
+   "label": "Front brake",
+   "eye": [
+    -0.3,
+    0.76,
+    0.82
+   ],
+   "target": [
+    0,
+    0.65,
+    0.38
+   ],
+   "fov": 26
+  },
+  {
+   "id": "trackend",
+   "label": "Track end",
+   "eye": [
+    -0.52,
+    0.52,
+    -0.76
+   ],
+   "target": [
+    -0.03,
+    0.34,
+    -0.47
+   ],
+   "fov": 24
+  },
+  {
+   "id": "saddle",
+   "label": "Saddle",
+   "eye": [
+    -0.52,
+    1.23,
+    -0.7
+   ],
+   "target": [
+    0,
+    0.96,
+    -0.27
+   ],
+   "fov": 28
+  },
+  {
+   "id": "rider",
+   "label": "Rider",
+   "eye": [
+    0,
+    1.56,
+    -0.28
+   ],
+   "target": [
+    0,
+    0.85,
+    0.43
+   ],
+   "fov": 52
+  }
+ ],
+ "slug": "fixie_single_speed_bicycle",
+ "name": "Fixie Single-Speed Bicycle",
+ "category": "BICYCLE",
+ "index": 3,
+ "dimensions": {
+  "length": 1.643,
+  "width": 0.45,
+  "height": 1.03,
+  "wheelbase": 0.9727
+ },
+ "mass": 8.6,
+ "rig": {
+  "type": "bicycle",
+  "wheels": [
+   {
+    "node": "wheel_front",
+    "radius": 0.335,
+    "driven": false
+   },
+   {
+    "node": "wheel_rear",
+    "radius": 0.335,
+    "driven": true
+   }
+  ],
+  "steer": {
+   "node": "steer",
+   "limit": 65
+  },
+  "crank": {
+   "node": "crank",
+   "ratio": 2.8235,
+   "pedals": [
+    "pedal_L",
+    "pedal_R"
+   ],
+   "fixed": true
+  },
+  "chain": {
+   "node": "chain",
+   "teeth": 48
+  },
+  "joints": [
+   {
+    "id": "brake",
+    "label": "Front brake lever",
+    "node": "brake_lever",
+    "axis": [
+     0,
+     -1,
+     0
+    ],
+    "kind": "rotate",
+    "min": 0,
+    "max": 12,
+    "unit": "°"
+   }
+  ]
+ },
+ "physics": {
+  "com": [
+   0,
+   0.53,
+   -0.02
+  ],
+  "colliders": [
+   {
+    "shape": "cylinder",
+    "node": "wheel_front",
+    "radius": 0.335,
+    "width": 0.025
+   },
+   {
+    "shape": "cylinder",
+    "node": "wheel_rear",
+    "radius": 0.335,
+    "width": 0.025
+   },
+   {
+    "shape": "capsule",
+    "a": [
+     0,
+     0.28,
+     -0.09
+    ],
+    "b": [
+     0,
+     0.71,
+     0.35
+    ],
+    "radius": 0.032
+   },
+   {
+    "shape": "capsule",
+    "a": [
+     0,
+     0.81,
+     -0.23
+    ],
+    "b": [
+     0,
+     0.78,
+     0.33
+    ],
+    "radius": 0.02
+   },
+   {
+    "shape": "capsule",
+    "a": [
+     0,
+     0.28,
+     -0.09
+    ],
+    "b": [
+     0,
+     0.96,
+     -0.27
+    ],
+    "radius": 0.03
+   },
+   {
+    "shape": "capsule",
+    "a": [
+     -0.21,
+     0.87,
+     0.41
+    ],
+    "b": [
+     0.21,
+     0.87,
+     0.41
+    ],
+    "radius": 0.016
+   }
+  ]
+ }
+}

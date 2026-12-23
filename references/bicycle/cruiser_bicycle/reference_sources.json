@@ -1,0 +1,50 @@
+{
+ "vehicle": "Cruiser Bicycle",
+ "reference": "Felt \"Zero Sen\" beach cruiser",
+ "sources": [
+  {
+   "title": "Felt Beachcruiser ZERO SEN 01, side view, by Huhu Uet",
+   "url": "https://commons.wikimedia.org/wiki/File:FELT_Beachcruiser_ZERO_SEN_01.jpg",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "right side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Felt Beachcruiser ZERO SEN 02 to 07, by Huhu Uet",
+   "url": "https://commons.wikimedia.org/wiki/Category:Cruiser_bicycles",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "bars from above",
+    "headlamp",
+    "front wheel, left",
+    "front hub",
+    "rear wheel and chain guard",
+    "rear hub and jewel light"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Felt Thick Brick 24 x 3 tyre listing",
+   "url": "https://www.amazon.com/Felt-Black-Thick-Brick-Cruiser/dp/B00BTIMTJ2",
+   "licence": "Text only",
+   "angles": [
+    "tyre size"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "unavailable": [
+  "Straight front and rear views",
+  "Underside",
+  "Saddle from above"
+ ],
+ "assumptions": [
+  "Felt published no geometry table that could be found. Frame points come from the side photograph and carry about 10 mm of uncertainty.",
+  "Bar height and sweep are estimated from the overhead photograph.",
+  "The left side of the front drum brake is only partly visible, so its back plate is a plausible design.",
+  "The chain-guard artwork and lettering are original. The rising-sun graphic and maker's marks on the real bike are not reproduced.",
+  "Chain and fasteners are shown clean. The photographed bike is rusty."
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "vehicle": "BMX Freestyle Bicycle",
+ "reference": "WeThePeople Crysis 20.5 in, matt black",
+ "sources": [
+  {
+   "title": "WeThePeople, Crysis product page",
+   "url": "https://wethepeoplebmx.de/bikes/crysis",
+   "licence": "Manufacturer copyright. Viewed for research, not redistributed.",
+   "angles": [
+    "right side",
+    "front three-quarter",
+    "rear three-quarter",
+    "stem",
+    "stem top",
+    "bars",
+    "fork and front tyre",
+    "front dropout",
+    "rear triangle",
+    "drivetrain and pedal",
+    "rear hub",
+    "seat"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "SkateHut, Crysis 20.5 in specification",
+   "url": "https://www.skatehut.co.uk/wethepeople-crysis-20-5-complete-bmx-matte-black.htm",
+   "licence": "Text only",
+   "angles": [
+    "geometry table"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Dan's Comp, Crysis specification",
+   "url": "https://www.danscomp.com/we-the-people-crysis-bmx-bike-20.5-toptube-matte-black-1001120121-23/p1216399",
+   "licence": "Text only",
+   "angles": [
+    "component list"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "unavailable": [
+  "Underside",
+  "Top view",
+  "Straight front and rear views"
+ ],
+ "assumptions": [
+  "Tube diameters are scaled from the side photograph. The maker does not publish them.",
+  "Seat height and tilt follow the photograph. Both are adjustable on the real bike.",
+  "The bottom bracket interior and the hub internals are not modelled.",
+  "Frame lettering is original artwork in the factory positions. The maker's trademarks are not reproduced."
+ ]
+}
