@@ -1,0 +1,115 @@
+{
+ "pass": true,
+ "rows": [
+  {
+   "label": "Hull length",
+   "published": "11.99 m",
+   "value": 11990,
+   "unit": "mm",
+   "model": 11990,
+   "deviation": 0,
+   "tolerance": 25,
+   "pass": true
+  },
+  {
+   "label": "Length overall",
+   "published": "12.87 m",
+   "value": 12870,
+   "unit": "mm",
+   "model": 12855,
+   "deviation": -15,
+   "tolerance": 30,
+   "pass": true
+  },
+  {
+   "label": "Beam",
+   "published": "4.18 m",
+   "value": 4180,
+   "unit": "mm",
+   "model": 4163.4,
+   "deviation": -16.6,
+   "tolerance": 30,
+   "pass": true
+  },
+  {
+   "label": "Draft, deep keel",
+   "published": "2.17 m",
+   "value": 2170,
+   "unit": "mm",
+   "model": 2168.4,
+   "deviation": -1.6,
+   "tolerance": 15,
+   "pass": true
+  },
+  {
+   "label": "Air draft with aerial",
+   "published": "18.33 m",
+   "value": 18330,
+   "unit": "mm",
+   "model": 18321,
+   "deviation": -9,
+   "tolerance": 40,
+   "pass": true
+  }
+ ],
+ "tech": [
+  {
+   "label": "Origin on the design waterline",
+   "pass": true,
+   "detail": "hull from -0.61 to 1.55 m"
+  },
+  {
+   "label": "Bow points to +Z",
+   "pass": true,
+   "detail": "half-breadth 0.15 m forward, 1.96 m aft"
+  },
+  {
+   "label": "Centred left to right",
+   "pass": true,
+   "detail": "0 mm off centre"
+  },
+  {
+   "label": "Every rig pivot exists",
+   "pass": true,
+   "detail": "13 pivots"
+  },
+  {
+   "label": "Hull mesh is unique in the fleet",
+   "pass": true,
+   "detail": "e454092fe052de72"
+  },
+  {
+   "label": "Collision pieces are closed convex sets",
+   "pass": true,
+   "detail": "8 pieces"
+  },
+  {
+   "label": "Engine and propulsion are modelled",
+   "pass": true,
+   "detail": "17 engine parts, 10 propulsion parts"
+  },
+  {
+   "label": "Interior is furnished",
+   "pass": true,
+   "detail": "70 parts"
+  },
+  {
+   "label": "Every mesh is named",
+   "pass": true,
+   "detail": "225 meshes"
+  },
+  {
+   "label": "No Khronos validator errors at any detail level",
+   "pass": true,
+   "detail": "3 files"
+  }
+ ],
+ "evidence": {
+  "hullHash": "e454092fe052de72",
+  "interior": 70,
+  "engine": 17,
+  "propulsion": 10,
+  "pivots": 13,
+  "joints": 6
+ }
+}

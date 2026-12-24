@@ -4,8 +4,9 @@ import { HorizontalBlurShader } from 'three/examples/jsm/shaders/HorizontalBlurS
 import { VerticalBlurShader } from 'three/examples/jsm/shaders/VerticalBlurShader.js';
 import parkingUrl from '../assets/env/parking.hdr.gz?url';
 import { unpack } from '../data/catalog';
+import { Sea } from './sea';
 
-export type EnvId = 'studio' | 'lot' | 'dark';
+export type EnvId = 'sea' | 'studio' | 'lot' | 'dark';
 
 export interface EnvPreset {
   id: EnvId;
@@ -23,6 +24,7 @@ export interface EnvPreset {
 }
 
 export const ENVS: EnvPreset[] = [
+  { id: 'sea', label: 'Harbour', top: '#9db9d3', horizon: '#dfe8ee', floor: '#8fa3ad', key: 3.1, keyColor: '#fff0da', keyDir: [-0.287, 0.545, 0.788], env: 0.95, shadow: 0, contact: 0, exposure: 0.92 },
   { id: 'studio', label: 'Studio', top: '#dce0e1', horizon: '#eceeee', floor: '#e3e6e6', key: 1.5, keyColor: '#ffffff', keyDir: [-1.3, 3, 1.5], env: 1, shadow: 0.2, contact: 0.85, exposure: 1 },
   { id: 'lot', label: 'Parking lot', top: '#cfd8df', horizon: '#d9d8d2', floor: '#b9b8b3', key: 1.3, keyColor: '#ffe3c0', keyDir: [2.2, 1.9, -1.4], env: 1.35, shadow: 0.3, contact: 0.9, exposure: 1.15 },
   { id: 'dark', label: 'Dark bay', top: '#2b3033', horizon: '#4a5255', floor: '#434b4e', key: 1.5, keyColor: '#eef3ff', keyDir: [-1.6, 2.4, 1.2], env: 1.7, shadow: 0.45, contact: 1, exposure: 1.1 },
@@ -66,12 +68,23 @@ export class EnvironmentSet {
   private pmrem: THREE.PMREMGenerator;
   private cache = new Map<EnvId, THREE.Texture>();
   private equirect: THREE.Texture | null = null;
+  sea: Sea | null = null;
 
-  constructor(renderer: THREE.WebGLRenderer) {
+  constructor(private renderer: THREE.WebGLRenderer) {
     this.pmrem = new THREE.PMREMGenerator(renderer);
   }
 
+  /** Loads the harbour sky and water once. */
+  async openSea(mirror: boolean): Promise<Sea> {
+    if (!this.sea) {
+      this.sea = await Sea.create(this.renderer, mirror);
+      this.cache.set('sea', this.sea.light(this.pmrem));
+    }
+    return this.sea;
+  }
+
   async get(id: EnvId): Promise<{ env: THREE.Texture; backdrop: THREE.Texture | null }> {
+    if (id === 'sea') await this.openSea(true);
     if (!this.cache.has(id)) {
       if (id === 'lot') {
         const hdr = new HDRLoader().setDataType(THREE.HalfFloatType).parse(await unpack(parkingUrl));
@@ -96,6 +109,7 @@ export class EnvironmentSet {
   }
 
   dispose() {
+    this.sea?.dispose();
     this.cache.forEach((t) => t.dispose());
     this.equirect?.dispose();
     this.pmrem.dispose();
@@ -182,6 +196,12 @@ export class ContactShadow {
       blendDst: THREE.OneFactor,
     });
     this.h.depthTest = this.v.depthTest = false;
+  }
+
+  /** Height of the ground the shadow lies on. */
+  setLevel(y: number) {
+    this.cam.position.y = y;
+    this.plane.position.y = y + 0.0012;
   }
 
   set opacity(o: number) {

@@ -1,0 +1,105 @@
+{
+ "pass": true,
+ "rows": [
+  {
+   "label": "Hull length with platform",
+   "published": "19.10 m",
+   "value": 19100,
+   "unit": "mm",
+   "model": 19100,
+   "deviation": 0,
+   "tolerance": 60,
+   "pass": true
+  },
+  {
+   "label": "Length overall with pulpit",
+   "published": "19.60 m",
+   "value": 19600,
+   "unit": "mm",
+   "model": 19486,
+   "deviation": -114,
+   "tolerance": 150,
+   "pass": true
+  },
+  {
+   "label": "Beam",
+   "published": "5.00 m",
+   "value": 5000,
+   "unit": "mm",
+   "model": 5030.6,
+   "deviation": 30.6,
+   "tolerance": 40,
+   "pass": true
+  },
+  {
+   "label": "Draft including stern gear",
+   "published": "1.54 m",
+   "value": 1540,
+   "unit": "mm",
+   "model": 1530,
+   "deviation": -10,
+   "tolerance": 25,
+   "pass": true
+  }
+ ],
+ "tech": [
+  {
+   "label": "Origin on the design waterline",
+   "pass": true,
+   "detail": "hull from -0.86 to 1.76 m"
+  },
+  {
+   "label": "Bow points to +Z",
+   "pass": true,
+   "detail": "half-breadth 0.18 m forward, 2.26 m aft"
+  },
+  {
+   "label": "Centred left to right",
+   "pass": true,
+   "detail": "0 mm off centre"
+  },
+  {
+   "label": "Every rig pivot exists",
+   "pass": true,
+   "detail": "15 pivots"
+  },
+  {
+   "label": "Hull mesh is unique in the fleet",
+   "pass": true,
+   "detail": "e12a6ae748092fd7"
+  },
+  {
+   "label": "Collision pieces are closed convex sets",
+   "pass": true,
+   "detail": "8 pieces"
+  },
+  {
+   "label": "Engine and propulsion are modelled",
+   "pass": true,
+   "detail": "48 engine parts, 14 propulsion parts"
+  },
+  {
+   "label": "Interior is furnished",
+   "pass": true,
+   "detail": "94 parts"
+  },
+  {
+   "label": "Every mesh is named",
+   "pass": true,
+   "detail": "300 meshes"
+  },
+  {
+   "label": "No Khronos validator errors at any detail level",
+   "pass": true,
+   "detail": "3 files"
+  }
+ ],
+ "evidence": {
+  "hullHash": "e12a6ae748092fd7",
+  "interior": 94,
+  "engine": 48,
+  "propulsion": 14,
+  "pivots": 15,
+  "joints": 5
+ }
+}

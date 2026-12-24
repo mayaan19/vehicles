@@ -3,6 +3,7 @@ import { Check, Download, Eye, EyeOff, RotateCcw, X } from 'lucide-react';
 import { builds, dossiers, photoUrl, reports, saveModel, type Entry } from '../data/catalog';
 import type { Snapshot, Stage } from '../studio/Stage';
 import { cn } from '../utils/cn';
+import { BoatRows, BoatTab } from './BoatPanel';
 
 export type Tab = 'vehicles' | 'rig' | 'parts' | 'spec' | 'check';
 export const TABS: { id: Tab; label: string }[] = [
@@ -12,7 +13,7 @@ export const TABS: { id: Tab; label: string }[] = [
   { id: 'check', label: 'Checks' },
 ];
 
-const Section = ({ title, aside, children }: { title: string; aside?: ReactNode; children: ReactNode }) => (
+export const Section = ({ title, aside, children }: { title: string; aside?: ReactNode; children: ReactNode }) => (
   <section className="border-b border-line px-4 py-4 last:border-0">
     <div className="mb-2 flex items-baseline justify-between gap-3">
       <h3 className="font-semibold">{title}</h3>
@@ -22,14 +23,14 @@ const Section = ({ title, aside, children }: { title: string; aside?: ReactNode;
   </section>
 );
 
-const Row = ({ k, children }: { k: string; children: ReactNode }) => (
+export const Row = ({ k, children }: { k: string; children: ReactNode }) => (
   <div className="flex justify-between gap-4 py-1">
     <dt className="text-soft">{k}</dt>
     <dd className="num text-right font-medium">{children}</dd>
   </div>
 );
 
-function Slider({ label, value, min, max, step, unit, onChange }: { label: string; value: number; min: number; max: number; step: number; unit: string; onChange: (v: number) => void }) {
+export function Slider({ label, value, min, max, step, unit, onChange }: { label: string; value: number; min: number; max: number; step: number; unit: string; onChange: (v: number) => void }) {
   const digits = step < 1 ? 1 : 0;
   return (
     <label className="block py-1.5">
@@ -45,15 +46,16 @@ function Slider({ label, value, min, max, step, unit, onChange }: { label: strin
   );
 }
 
-const Button = ({ children, onClick, solid }: { children: ReactNode; onClick: () => void; solid?: boolean }) => (
+export const Button = ({ children, onClick, solid }: { children: ReactNode; onClick: () => void; solid?: boolean }) => (
   <button onClick={onClick} className={cn('inline-flex min-h-10 items-center gap-2 rounded-[3px] border px-3 font-medium', solid ? 'border-ink bg-ink text-white hover:bg-[#2b3235]' : 'border-[#a9b2b5] hover:border-ink hover:bg-well')}>
     {children}
   </button>
 );
 
 function RigTab({ snap, stage }: { snap: Snapshot; stage: Stage }) {
+  if (snap.meta?.rig.type !== 'bicycle') return <BoatTab snap={snap} stage={stage} />;
   const riding = snap.controls.find((c) => c.id === 'speed')?.value ?? 0;
-  const fixed = snap.meta?.rig.crank.fixed;
+  const fixed = snap.meta.rig.crank.fixed;
   return (
     <>
       <Section title="Motion">
@@ -161,9 +163,10 @@ function SpecTab({ snap, entry }: { snap: Snapshot; entry: Entry }) {
           <Row k="Width">{mm(m.dimensions.width)}</Row>
           <Row k="Height">{mm(m.dimensions.height)}</Row>
           {m.dimensions.wheelbase && <Row k="Wheelbase">{mm(m.dimensions.wheelbase)}</Row>}
-          {m.mass && <Row k="Mass">{m.mass} kg</Row>}
-          <Row k="Gear ratio">{m.rig.crank.ratio.toFixed(2)} : 1</Row>
+          {m.mass && <Row k="Mass">{m.mass.toLocaleString('en-GB')} kg</Row>}
+          {m.rig.type === 'bicycle' && <Row k="Gear ratio">{m.rig.crank.ratio.toFixed(2)} : 1</Row>}
           <Row k="Steering lock">±{m.rig.steer.limit}°</Row>
+          <BoatRows meta={m} />
           <Row k="Collision shapes">{m.physics.colliders.length}</Row>
         </dl>
       </Section>

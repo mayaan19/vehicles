@@ -1,39 +1,54 @@
 import * as THREE from 'three';
+import { BoatRig, type BoatRigMeta } from './boatRig';
 
 export interface Joint {
   id: string;
   label: string;
   node: string;
   axis: [number, number, number];
-  kind: 'rotate' | 'slide';
+  kind: 'rotate' | 'slide' | 'scale';
+  /** Resting input when it is not zero (a furled sail, a raised drive). */
+  start?: number;
   min: number;
   max: number;
   unit: string;
   /** Sampled input to output for the joint's own node. Without it the input is used directly (degrees or millimetres). */
   curve?: [number, number][];
   /** Other nodes driven from the same input, with a ratio or a sampled curve [input, output][]. */
-  drives?: { node: string; axis: [number, number, number]; kind: 'rotate' | 'slide'; ratio?: number; curve?: [number, number][] }[];
+  drives?: { node: string; axis: [number, number, number]; kind: 'rotate' | 'slide' | 'scale'; ratio?: number; curve?: [number, number][] }[];
 }
 
-export interface VehicleMeta {
+export interface BicycleRigMeta {
+  type: 'bicycle';
+  wheels: { node: string; radius: number; driven: boolean }[];
+  steer: { node: string; limit: number };
+  crank: { node: string; ratio: number; pedals: string[]; coaster?: boolean; fixed?: boolean };
+  chain?: { node: string; teeth: number; spin?: { node: string; teeth: number; dir: number }[] };
+  joints?: Joint[];
+  /** True when wheels move relative to the frame: enables ground contact solving and live chain tension. */
+  suspension?: boolean;
+}
+
+export interface Figure {
+  value: number;
+  unit?: string;
+  source?: string;
+  note?: string;
+  approx?: boolean;
+}
+
+export interface VehicleMeta<R = BicycleRigMeta | BoatRigMeta> {
   slug: string;
   name: string;
   category: string;
   index: number;
-  dimensions: { length: number; width: number; height: number; wheelbase?: number };
+  dimensions: { length: number; width: number; height: number; wheelbase?: number; draft?: number };
   mass?: number;
-  views?: { id: string; label: string; eye: [number, number, number]; target: [number, number, number]; fov: number }[];
-  rig: {
-    type: 'bicycle';
-    wheels: { node: string; radius: number; driven: boolean }[];
-    steer: { node: string; limit: number };
-    crank: { node: string; ratio: number; pedals: string[]; coaster?: boolean; fixed?: boolean };
-    chain?: { node: string; teeth: number; spin?: { node: string; teeth: number; dir: number }[] };
-    joints?: Joint[];
-    /** True when wheels move relative to the frame: enables ground contact solving and live chain tension. */
-    suspension?: boolean;
-  };
-  physics: { com: [number, number, number]; colliders: unknown[] };
+  /** Waterplane outline of a boat, metres, x to port and z forward. */
+  waterline?: [number, number][];
+  views?: { id: string; label: string; eye: [number, number, number]; target: [number, number, number]; fov: number; inside?: number }[];
+  rig: R;
+  physics: { com: [number, number, number]; colliders: unknown[]; propulsion?: { type: string; engines: string }; maxSpeed?: Figure; acceleration?: Figure; turnRate?: Figure; passengers?: Figure; buoyancy?: [number, number, number][] };
 }
 
 export interface RigControl {
@@ -223,7 +238,7 @@ export class BicycleRig {
   private q = new THREE.Quaternion();
   private v = new THREE.Vector3();
 
-  constructor(private root: THREE.Object3D, readonly meta: VehicleMeta) {
+  constructor(private root: THREE.Object3D, readonly meta: VehicleMeta<BicycleRigMeta>) {
     const r = meta.rig;
     const names = [r.steer.node, r.crank.node, ...r.crank.pedals, ...r.wheels.map((w) => w.node), ...(r.chain?.spin ?? []).map((s) => s.node)];
     for (const j of r.joints ?? []) names.push(j.node, ...(j.drives ?? []).map((d) => d.node));
@@ -332,11 +347,8 @@ export class BicycleRig {
 }
 
 /** Controller registry. A vehicle family gets its controller when its first asset is built, so none ships untested. */
-export function createRig(root: THREE.Object3D, meta: VehicleMeta) {
-  switch (meta.rig.type) {
-    case 'bicycle':
-      return new BicycleRig(root, meta);
-    default:
-      throw new Error(`No controller for rig type ${(meta.rig as { type: string }).type}`);
-  }
+export function createRig(root: THREE.Object3D, meta: VehicleMeta): BicycleRig | BoatRig {
+  if (meta.rig.type === 'bicycle') return new BicycleRig(root, meta as VehicleMeta<BicycleRigMeta>);
+  if (meta.rig.type === 'boat') return new BoatRig(root, meta as VehicleMeta<BoatRigMeta>);
+  throw new Error(`No controller for rig type ${(meta.rig as { type: string }).type}`);
 }

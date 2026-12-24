@@ -1,0 +1,130 @@
+{
+ "slug": "sunseeker_predator_62_speedboat",
+ "reference": "Sunseeker Predator 62, 2008, twin MAN V10-1100 with V-drives",
+ "why": "The inventory names the exact model. The builder's brochure gives the general arrangement drawing and the principal dimensions, and one boat was photographed broadside at rest.",
+ "images": 55,
+ "rigTested": false,
+ "visualReview": "",
+ "sources": [
+  {
+   "title": "Sunseeker Predator 62 brochure (PDF)",
+   "url": "https://skippertrasferimentobarche.squarespace.com/s/Brochure-Predator-62-Sunseeker-Skipper-Trasferimento-Barche.pdf",
+   "licence": "Manufacturer brochure, viewed for research only",
+   "angles": [
+    "main deck plan",
+    "lower deck plan",
+    "aerial three-quarter",
+    "principal dimensions",
+    "equipment list"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Denison Yachting, 62 Sunseeker 2008 listing",
+   "url": "https://www.denisonyachtsales.com/yachts-for-sale/62-sunseeker",
+   "licence": "Listing photographs, viewed for research only",
+   "angles": [
+    "port broadside at rest",
+    "bow deck",
+    "windscreen from ahead",
+    "stern and platform",
+    "open garage",
+    "cockpit",
+    "wet bar",
+    "saloon",
+    "helm",
+    "sliding roof from below",
+    "switch panels"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Navis Yacht Charter, Predator 62",
+   "url": "https://navisyachtcharter.com/sunseeker-predator-62-croatia-charter-yacht",
+   "licence": "Charter photographs, viewed for research only",
+   "angles": [
+    "port and starboard running",
+    "helm",
+    "saloon",
+    "lower dinette",
+    "galley and stairs",
+    "master cabin",
+    "bathroom"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "RightBoat listing, Predator 62",
+   "url": "https://www.rightboat.com/boats-for-sale/sunseeker/predator-62-31af241e-2a00-462e-b32a-cc664902f770/rb413878",
+   "licence": "Text only",
+   "angles": [
+    "engine-room inventory",
+    "V-drive transmissions"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "published": [
+  {
+   "label": "Hull length with platform",
+   "published": "19.10 m",
+   "value": 19100,
+   "tol": 60,
+   "measure": {
+    "type": "size",
+    "match": "^(hull_|swim_platform$)",
+    "k": 2
+   }
+  },
+  {
+   "label": "Length overall with pulpit",
+   "published": "19.60 m",
+   "value": 19600,
+   "tol": 150,
+   "measure": {
+    "type": "size",
+    "match": "^(hull_|swim_platform$|anchor$)",
+    "k": 2
+   }
+  },
+  {
+   "label": "Beam",
+   "published": "5.00 m",
+   "value": 5000,
+   "tol": 40,
+   "measure": {
+    "type": "size",
+    "match": "^(hull_|rub_rail)",
+    "k": 0
+   }
+  },
+  {
+   "label": "Draft including stern gear",
+   "published": "1.54 m",
+   "value": 1540,
+   "tol": 25,
+   "measure": {
+    "type": "low",
+    "match": "^(rudder|propeller|hull)"
+   }
+  }
+ ],
+ "assumptions": [
+  "Deadrise is not published. 22 degrees at the transom follows from the photographed chine and the published draft.",
+  "The master cabin head, guest bunk cabin and crew cabin are closed off and not furnished.",
+  "Engine photographs of this boat were not obtained. The MAN V10 follows the published engine type, bank angle and common practice.",
+  "The propeller tunnels are not cut into the hull.",
+  "Yacht name and maker's marks are replaced by plain model lettering.",
+  "Acceleration, turn rate, passenger number and centre of mass are estimates for the game and are marked as such."
+ ],
+ "unavailable": [
+  "Engine room photographs at usable size",
+  "Hull out of the water",
+  "VIP cabin"
+ ],
+ "evidence": {
+  "interior": "^(saloon_|sofa|sideboard|helm_seat|helm_chair|companion|master_|vip_|galley|fridge|microwave|head_|toilet|vanity|dinette|stair_|bulkhead|cabin_)",
+  "engine": "^(engine_|generator|fuel_tanks|batter|raw_water|stringers)",
+  "propulsion": "^(shaft|strut|propeller|rudder|bow_thruster)"
+ }
+}

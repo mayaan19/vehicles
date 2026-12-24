@@ -1,0 +1,130 @@
+{
+ "slug": "beneteau_oceanis_sailing_yacht",
+ "reference": "Beneteau Oceanis 40.1, deep keel, classic mast, three cabins",
+ "why": "Oceanis is a range. The 40.1 has a factory profile render that shows the whole underbody, a deck plan, an accommodation plan and a full specification.",
+ "images": 18,
+ "rigTested": false,
+ "visualReview": "",
+ "sources": [
+  {
+   "title": "Beneteau, Oceanis 40.1",
+   "url": "https://www.beneteau.com/oceanis/oceanis-401",
+   "licence": "Manufacturer photographs, viewed for research only",
+   "angles": [
+    "port and starboard sailing",
+    "aerial from astern",
+    "cockpit",
+    "bow and hull port",
+    "aft cabin",
+    "saloon looking aft and forward",
+    "navigation station"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Sailing Magazine, Oceanis 40.1 drawings and comment",
+   "url": "https://sailingmagazine.net/article-permalink-2248.html",
+   "licence": "Factory renders, viewed for research only",
+   "angles": [
+    "profile with keel and rudders",
+    "deck plan",
+    "accommodation plan"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Beneteau general specification, Oceanis 40.1 (PDF)",
+   "url": "https://www.marinagosselin.com/DATA/TEXTEDOC/OCEANIS-40-1-FICHE-TECHNIQUE-EN.pdf",
+   "licence": "Text only",
+   "angles": [
+    "principal dimensions",
+    "construction",
+    "equipment"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Oceanis 40.1 specification and options (PDF)",
+   "url": "https://www.bjmarine.net/files/Oceanis_40.1_Spec_and_Options.pdf",
+   "licence": "Text only",
+   "angles": [
+    "spar dimensions P and E",
+    "sail areas"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "published": [
+  {
+   "label": "Hull length",
+   "published": "11.99 m",
+   "value": 11990,
+   "tol": 25,
+   "measure": {
+    "type": "size",
+    "match": "^hull_",
+    "k": 2
+   }
+  },
+  {
+   "label": "Length overall",
+   "published": "12.87 m",
+   "value": 12870,
+   "tol": 30,
+   "measure": {
+    "type": "size",
+    "match": "^(hull_|bowsprit)",
+    "k": 2
+   }
+  },
+  {
+   "label": "Beam",
+   "published": "4.18 m",
+   "value": 4180,
+   "tol": 30,
+   "measure": {
+    "type": "size",
+    "match": "^hull_",
+    "k": 0
+   }
+  },
+  {
+   "label": "Draft, deep keel",
+   "published": "2.17 m",
+   "value": 2170,
+   "tol": 15,
+   "measure": {
+    "type": "low",
+    "match": "^keel_"
+   }
+  },
+  {
+   "label": "Air draft with aerial",
+   "published": "18.33 m",
+   "value": 18330,
+   "tol": 40,
+   "measure": {
+    "type": "top",
+    "match": "^masthead_unit"
+   }
+  }
+ ],
+ "assumptions": [
+  "The bilge shape between keel and chine is inferred from the profile and the deck plan. No section drawing was found.",
+  "Rigging sizes, sail camber and twist are typical values for the published sail areas.",
+  "No photograph of the engine was found. The four-cylinder Yanmar with sail-drive follows the specification sheet.",
+  "Builder’s emblem is left out. The model name is set in plain type.",
+  "Passenger number and top speed are estimates.",
+  "Acceleration, turn rate and centre of mass are estimates for the game and are marked as such."
+ ],
+ "unavailable": [
+  "Engine compartment",
+  "Both bathrooms",
+  "Boat out of the water"
+ ],
+ "evidence": {
+  "interior": "^(cabin_|bulkhead|aft_|companion_steps|engine_box|saloon_|nav_|galley|head_|toilet|vanity|forward_|compression_post|scatter)",
+  "engine": "^(engine_|fuel_tank|batter)",
+  "propulsion": "^(saildrive|propeller|rudder|bow_thruster)"
+ }
+}

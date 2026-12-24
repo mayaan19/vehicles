@@ -7,7 +7,10 @@ import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 import { ContactShadow, ENVS, EnvironmentSet, floorTexture, gradientTexture, type EnvId } from './environment';
+import { ConvexGeometry } from 'three/examples/jsm/geometries/ConvexGeometry.js';
+import { BoatRig, type RigSwitch } from './boatRig';
 import { createRig, type BicycleRig, type RigControl, type VehicleMeta } from './rig';
+import { glaze, shelter } from './sea';
 
 export type Mode = 'beauty' | 'clay' | 'wire' | 'normals' | 'uv' | 'ao';
 export const MODES: { id: Mode; label: string }[] = [
@@ -26,6 +29,8 @@ export interface ViewDef {
   eye?: [number, number, number];
   target?: [number, number, number];
   fov: number;
+  /** Camera stands inside the vessel. */
+  inside?: number;
 }
 export const VIEWS: ViewDef[] = [
   { id: 'hero', label: 'Front ¾', dir: [-0.8, 0.27, 0.62], fov: 24 },
@@ -37,6 +42,19 @@ export const VIEWS: ViewDef[] = [
   { id: 'top', label: 'Top', dir: [-0.002, 1, 0], fov: 14 },
   { id: 'under', label: 'Underside', dir: [-0.002, -1, 0], fov: 14 },
 ];
+
+export const BOAT_VIEWS: ViewDef[] = [
+  { id: 'hero', label: 'Bow ¾', dir: [-0.8, 0.27, 0.62], fov: 24 },
+  { id: 'starboard', label: 'Starboard', dir: [-1, 0.05, 0], fov: 14 },
+  { id: 'port', label: 'Port', dir: [1, 0.05, 0], fov: 14 },
+  { id: 'bow', label: 'Bow', dir: [0, 0.12, 1], fov: 16 },
+  { id: 'stern', label: 'Stern', dir: [0, 0.14, -1], fov: 16 },
+  { id: 'stern34', label: 'Stern ¾', dir: [-0.62, 0.34, -0.78], fov: 24 },
+  { id: 'deck', label: 'Deck', dir: [-0.002, 1, 0], fov: 16 },
+  { id: 'hull', label: 'Underwater hull', dir: [-0.62, -0.42, -0.5], fov: 24 },
+];
+
+export type CutAxis = 'off' | 'length' | 'deck' | 'beam';
 
 /** Long lens, straight from the right: as close to orthographic as a studio side shot. */
 const PHOTO_VIEW: ViewDef = { id: 'photo', label: 'Photo match', dir: [-1, 0, 0], fov: 5 };
@@ -79,6 +97,11 @@ export interface Snapshot {
   pedalling: boolean;
   meta: VehicleMeta | null;
   match: number;
+  switches: RigSwitch[];
+  cut: CutAxis;
+  cutAt: number;
+  hulls: boolean;
+  meshes: number;
 }
 
 export interface PhotoMatch {
@@ -89,9 +112,24 @@ export interface PhotoMatch {
   front: [number, number];
 }
 
-const EMPTY: Snapshot = { slug: null, loading: false, error: null, lod: 0, tris: 0, parts: [], materials: [], controls: [], selected: null, isolated: false, mode: 'beauty', env: 'studio', view: 'hero', views: VIEWS, explode: 0, dims: false, pedalling: true, meta: null, match: 0 };
+const EMPTY: Snapshot = { slug: null, loading: false, error: null, lod: 0, tris: 0, parts: [], materials: [], controls: [], selected: null, isolated: false, mode: 'beauty', env: 'studio', view: 'hero', views: VIEWS, explode: 0, dims: false, pedalling: true, meta: null, match: 0, switches: [], cut: 'off', cutAt: 0.5, hulls: false, meshes: 0 };
 const MARK = new THREE.Color('#c8281e');
 const GROUPS: Record<string, string> = { frame: 'Frame', steer: 'Front end', wheel_front: 'Front wheel', wheel_rear: 'Rear wheel', crank: 'Cranks', chain: 'Chain' };
+
+const BOAT_GROUPS: [RegExp, string][] = [
+  [/^(engine|merc|generator|fuel_|batter|coolant|exting|stringers|trim_pumps|hatch_ram|gearbox|shaft_log|exhaust|sea_chest|raw_water|water_heater)/, 'Engine room'],
+  [/^(drive|prop|rudder|saildrive|outboard|jet_|strut|shaft|impeller|nozzle|reverse|intake_grate|ride_plate|trim_tabs|bow_thruster)/, 'Propulsion'],
+  [/^(mast|boom|main_?sail|jib|genoa|shroud|stay|winch|halyard|sheet|vang|spreader|furler|backstay|clutch|sail)/, 'Rig and sails'],
+  [/^(helm|dash|mfd|throttle|joystick|switch|compass|gauge|pod_|binnacle|handlebar|console|display)/, 'Helm'],
+  [/^(galley|fridge|microwave|oven|hob)/, 'Galley'],
+  [/^(head_|toilet|vanity|shower|wc_|basin)/, 'Head'],
+  [/^(cabin|dinette|salon|aft_|mid_|berth|master|vip|guest|crew|companion_(treads|steps|stringers)|nightstand|scatter|television|bulkhead|window_curtain|settee|nav_table|wardrobe|stair)/, 'Accommodation'],
+  [/^(tube|collar|handle|lifeline)/, 'Tubes'],
+  [/^(hull|transom$|boot|spray|rub|keel|thru|portlight|skeg|underwater)/, 'Hull'],
+];
+
+/** Parts that live inside a closed hull or cabin. */
+const INDOORS = /^(cabin_|galley|fridge|microwave|oven|hob|head_|toilet|vanity|day_head|dinette|salon|saloon_(?!window|door)|sofa|sideboard|coffee_table|aft_(berth|cabin|pillow|scatter|headboard|locker)|mid_|master_(?!opening)|vip_|guest_|forward_(berth|pillows|throw|head|toilet|lockers)|bulkhead|television|entertainment|nightstand|scatter|companion_(treads|steps|stringers|risers)|stair_|nav_(table|panel)|compression_post|window_curtain|engine|generator|fuel_tank|batter|stringers|coolant|exting|trim_pumps|raw_water|water_heater|saildrive_gear)/;
 
 interface Part {
   mesh: THREE.Mesh;
@@ -116,7 +154,13 @@ export class Stage {
   private catcher: THREE.Mesh;
   private contact: ContactShadow;
   private root: THREE.Object3D | null = null;
-  private rig: BicycleRig | null = null;
+  private rig: BicycleRig | BoatRig | null = null;
+  private level = 0;
+  private inside = false;
+  private swell = 0;
+  private clock = 0;
+  private hulls = new THREE.Group();
+  private room = { fill: { value: new THREE.Color(0.40, 0.375, 0.34) }, sky: { value: 0.16 } };
   private parts: Part[] = [];
   private box = new THREE.Box3();
   private cloud: THREE.Vector3[] = [];
@@ -173,7 +217,7 @@ export class Stage {
     this.catcher.receiveShadow = true;
     this.catcher.renderOrder = 1;
     this.contact = new ContactShadow(3, 1);
-    this.scene.add(this.floor, this.catcher, this.contact.plane, this.dimGroup);
+    this.scene.add(this.floor, this.catcher, this.contact.plane, this.dimGroup, this.hulls);
 
     const rt = new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4 });
     this.composer = new EffectComposer(this.renderer, rt);
@@ -237,15 +281,21 @@ export class Stage {
       this.root = root;
       this.scene.add(root);
       root.updateMatrixWorld(true);
+      const boat = meta.category === 'BOAT';
+      const want: EnvId = boat ? (same ? this.snap.env : 'sea') : this.snap.env === 'sea' ? 'studio' : this.snap.env;
+      if (want !== this.snap.env) await this.setEnv(want);
+      if (token !== this.token) return;
       this.rig = createRig(root, meta);
       this.collect(root);
       this.box.setFromObject(root, true);
       this.sample();
       this.layoutLights();
       this.buildDims(meta);
-      const views = [...VIEWS, ...(meta.views ?? [])];
+      const views = [...(boat ? BOAT_VIEWS : VIEWS), ...(meta.views ?? [])];
+      this.envs.sea?.seal(root, meta.waterline, [meta.dimensions.width / 2, meta.dimensions.length / 2]);
+      this.buildHulls(meta);
       this.snap = { ...this.snap, views, meta };
-      this.patch({ slug, lod, loading: false, match: 0, controls: [...this.rig.controls], parts: this.partInfo(), materials: this.matInfo(), tris: this.countTris(), selected: null, isolated: false, pedalling: true, ...keep });
+      this.patch({ slug, lod, loading: false, match: 0, controls: [...this.rig.controls], parts: this.partInfo(), materials: this.matInfo(), tris: this.countTris(), selected: null, isolated: false, pedalling: true, switches: this.rig instanceof BoatRig ? this.rig.switches.map((s) => ({ ...s })) : [], cut: 'off', cutAt: 0.5, hulls: false, meshes: this.parts.length, ...keep });
       this.applyMode();
       this.applyExplode();
       this.refreshLabels();
@@ -271,6 +321,8 @@ export class Stage {
         m.dispose();
       });
     }
+    this.envs.sea?.unseal();
+    this.hulls.clear();
     this.root = null;
     this.rig = null;
     this.parts = [];
@@ -289,12 +341,26 @@ export class Stage {
     const vc = new THREE.Box3().setFromObject(root, true).getCenter(new THREE.Vector3());
     const rank: Record<string, number> = {};
     const order = ['tyre', 'sidewall', 'rim', 'nipples', 'valve', 'spokes', 'driver', 'cassette', 'rotor', 'hub'];
+    const rooms = new Map<THREE.Material, THREE.MeshPhysicalMaterial>();
     for (const mesh of all) {
-      const mat = mesh.material as THREE.MeshPhysicalMaterial;
+      let mat = mesh.material as THREE.MeshPhysicalMaterial;
+      if (this.isBoat && !/^(glass|light|screen|decal)/.test(mat.name) && (INDOORS.test(mesh.name) || INDOORS.test(mesh.parent?.name ?? ''))) {
+        if (!rooms.has(mat)) {
+          const c = mat.clone();
+          shelter(c, this.room);
+          rooms.set(mat, c);
+        }
+        mesh.material = mat = rooms.get(mat)!;
+      }
+      const glass = mat.name.startsWith('glass');
       const decal = mat.transparent && !mat.transmission;
       mesh.castShadow = !decal;
       mesh.receiveShadow = true;
-      if (decal) {
+      if (glass) {
+        glaze(mat);
+        mesh.receiveShadow = false;
+        mesh.renderOrder = 5;
+      } else if (decal) {
         mat.polygonOffset = true;
         mat.polygonOffsetFactor = -2;
         mat.polygonOffsetUnits = -2;
@@ -353,13 +419,13 @@ export class Stage {
       const raw = p.mesh.userData.label || !p.mesh.parent?.userData.label ? p.mesh.name : p.mesh.parent!.name;
       const g = this.groupOf(p.mesh);
       const nice = raw.replace(/^decal_(.+?)(_[LR])?$/, 'lettering, $1$2').replace(/_/g, ' ').replace(/\b(L|R)\b/, (s) => (s === 'L' ? 'left' : 'right'));
-      return { id, name: raw, label: u ?? nice.charAt(0).toUpperCase() + nice.slice(1), group: GROUPS[g] ?? g.replace(/_/g, ' ').replace(/^./, (s) => s.toUpperCase()), material: p.material.name, tris: Math.round(this.triOf(p.mesh)), hidden: !p.mesh.visible };
+      return { id, name: raw, label: u ?? nice.charAt(0).toUpperCase() + nice.slice(1), group: this.isBoat ? (BOAT_GROUPS.find(([re]) => re.test(raw) || re.test(g))?.[1] ?? 'Deck and cockpit') : GROUPS[g] ?? g.replace(/_/g, ' ').replace(/^./, (s) => s.toUpperCase()), material: p.material.name, tris: Math.round(this.triOf(p.mesh)), hidden: !p.mesh.visible };
     });
   }
   private matInfo(): MatInfo[] {
-    const m = new Map<THREE.Material, number>();
-    this.parts.forEach((p) => m.set(p.material, (m.get(p.material) ?? 0) + 1));
-    return [...m].map(([mat, parts]) => {
+    const m = new Map<string, { mat: THREE.Material; parts: number }>();
+    this.parts.forEach((p) => m.set(p.material.name, { mat: p.material, parts: (m.get(p.material.name)?.parts ?? 0) + 1 }));
+    return [...m.values()].map(({ mat, parts }) => {
       const s = mat as THREE.MeshPhysicalMaterial;
       const maps = [s.map && 'base colour', s.normalMap && 'normal', s.roughnessMap && 'roughness', s.metalnessMap && 'metallic', s.sheen > 0 && 'sheen', s.transmission > 0 && 'transmission', s.anisotropy > 0 && 'anisotropy'].filter(Boolean) as string[];
       return { name: s.name, color: `#${s.color.getHexString()}`, metal: s.metalness, rough: s.roughness, coat: s.clearcoat ?? 0, maps, parts };
@@ -373,7 +439,16 @@ export class Stage {
     this.scene.environment = env;
     this.scene.environmentIntensity = e.env;
     if (this.scene.background instanceof THREE.CanvasTexture) this.scene.background.dispose();
-    this.scene.background = backdrop ?? gradientTexture(e.top, e.horizon);
+    const sea = this.envs.sea;
+    if (sea) {
+      if (id === 'sea') {
+        this.scene.add(sea.group);
+        sea.sunDir = new THREE.Vector3(...e.keyDir);
+        const m = this.snap.meta ?? this.pendingMeta;
+        if (this.root && m && !this.sealed(this.root)) sea.seal(this.root, m.waterline, [m.dimensions.width / 2, m.dimensions.length / 2]);
+      } else this.scene.remove(sea.group);
+    }
+    this.scene.background = id === 'sea' ? null : (backdrop ?? gradientTexture(e.top, e.horizon));
     this.scene.backgroundBlurriness = backdrop ? 0.12 : 0;
     this.key.color.set(e.keyColor);
     this.key.intensity = e.key;
@@ -404,6 +479,11 @@ export class Stage {
     cam.near = r;
     cam.far = r * 7;
     cam.updateProjectionMatrix();
+    this.level = this.isBoat ? this.box.min.y : 0;
+    this.key.shadow.normalBias = this.isBoat ? 0.0028 * r : 0.004;
+    this.key.shadow.bias = this.isBoat ? -0.0005 : -0.0002;
+    this.floor.position.y = this.level - 0.002;
+    this.catcher.position.y = this.level;
     this.floor.scale.setScalar(r * 7);
     this.catcher.scale.setScalar(r * 9);
     const want = Math.max(s.x, s.z) * 1.7;
@@ -415,6 +495,7 @@ export class Stage {
       this.contact.opacity = o;
       this.scene.add(this.contact.plane);
     }
+    this.contact.setLevel(this.level);
     this.shadowDirty = true;
   }
 
@@ -520,6 +601,7 @@ export class Stage {
     while (to.theta - from.theta < -Math.PI) from.theta -= 2 * Math.PI;
     this.controls.minDistance = 0.06;
     this.controls.maxDistance = to.radius * 3 + 2;
+    this.inside = !!v.inside;
     this.patch({ view: id });
     if (instant || this.still) {
       this.tween = null;
@@ -588,8 +670,82 @@ export class Stage {
     this.patch({ pedalling: on });
   }
   resetRig() {
-    this.snap.controls.forEach((c) => this.setRig(c.id, 0));
+    const joints = this.snap.meta?.rig.joints ?? [];
+    this.snap.controls.forEach((c) => this.setRig(c.id, joints.find((j) => j.id === c.id)?.start ?? 0));
+    this.snap.switches.forEach((s) => s.on && this.setSwitch(s.id, false));
+    if (this.snap.cut !== 'off') this.setCut('off', 0.5);
+    if (this.snap.hulls) this.setHulls(false);
     this.setExplode(0);
+  }
+
+  // ---------------------------------------------------------------- boats
+  private pendingMeta: VehicleMeta | null = null;
+  private get isBoat() {
+    return this.root?.userData.meta ? this.rig instanceof BoatRig || (JSON.parse(this.root.userData.meta as string) as VehicleMeta).category === 'BOAT' : false;
+  }
+  private sealed(root: THREE.Object3D) {
+    return !!root.getObjectByName('waterline_mask');
+  }
+  /** Gentle display motion on the harbour surface. Presentation only, not hydrodynamics. */
+  private marine(dt: number) {
+    const sea = this.snap.env === 'sea' ? this.envs.sea : null;
+    if (!this.root || !(this.rig instanceof BoatRig)) return;
+    const calm = !sea || this.still || this.inside || this.snap.cut !== 'off' || this.snap.dims;
+    this.swell += ((calm ? 0 : 1) - this.swell) * Math.min(1, dt * 2.5);
+    if (sea && !this.still) {
+      this.clock += dt;
+      sea.tick(this.clock);
+      this.touch(1);
+    }
+    const a = this.swell < 0.001 ? 0 : this.swell;
+    const t = this.clock;
+    this.root.position.y = a * (Math.sin(t * 0.9) * 0.016 + Math.sin(t * 0.53 + 1) * 0.011);
+    this.root.rotation.set(a * Math.sin(t * 0.57 + 0.6) * 0.0045, 0, a * (Math.sin(t * 0.71) * 0.008 + ((this.rig.meta.rig.heel ?? 0) * this.rig.canvas * Math.PI) / 180));
+  }
+  setSwitch(id: string, on: boolean) {
+    if (!(this.rig instanceof BoatRig)) return;
+    this.rig.toggle(id, on);
+    if (id === 'cabin') this.room.fill.value.set(on ? 0xcfb891 : 0xaaa59d);
+    this.patch({ switches: this.rig.switches.map((s) => ({ ...s })) });
+    this.touch(4);
+  }
+  /** Section view: hides everything on one side of a plane so the interior can be read from outside. */
+  setCut(axis: CutAxis, at = this.snap.cutAt) {
+    const b = this.box;
+    const l = THREE.MathUtils.lerp;
+    const planes =
+      axis === 'off'
+        ? []
+        : [axis === 'length' ? new THREE.Plane(new THREE.Vector3(1, 0, 0), -l(b.min.x, b.max.x, at)) : axis === 'deck' ? new THREE.Plane(new THREE.Vector3(0, -1, 0), l(b.min.y, b.max.y, at)) : new THREE.Plane(new THREE.Vector3(0, 0, -1), l(b.min.z, b.max.z, at))];
+    for (const m of new Set(this.parts.map((p) => p.material))) {
+      m.userData.side ??= m.side;
+      m.clippingPlanes = planes;
+      m.clipShadows = true;
+      m.side = planes.length ? THREE.DoubleSide : (m.userData.side as THREE.Side);
+      m.needsUpdate = true;
+    }
+    this.patch({ cut: axis, cutAt: at });
+    this.applyMode();
+    this.shadowDirty = true;
+    this.touch(4);
+  }
+  private buildHulls(meta: VehicleMeta) {
+    this.hulls.clear();
+    this.hulls.visible = false;
+    const line = new THREE.LineBasicMaterial({ color: MARK, toneMapped: false });
+    const skin = new THREE.MeshBasicMaterial({ color: MARK, transparent: true, opacity: 0.1, depthWrite: false, side: THREE.DoubleSide });
+    for (const c of meta.physics.colliders as { shape: string; points?: [number, number, number][] }[]) {
+      if (c.shape !== 'convex' || !c.points) continue;
+      const g = new ConvexGeometry(c.points.map((p) => new THREE.Vector3(...p)));
+      const m = new THREE.Mesh(g, skin);
+      m.renderOrder = 8;
+      this.hulls.add(m, new THREE.LineSegments(new THREE.EdgesGeometry(g, 4), line));
+    }
+  }
+  setHulls(on: boolean) {
+    this.hulls.visible = on;
+    this.patch({ hulls: on });
+    this.touch(3);
   }
 
   // ---------------------------------------------------------------- photograph wipe
@@ -601,7 +757,7 @@ export class Stage {
   }
   /** Lays the reference photograph over the model, registered on both axles. k = share of the width covered by the photo. */
   async setMatch(spec: PhotoMatch | undefined, k: number) {
-    if (!spec || !this.snap.meta || !this.root) return;
+    if (!spec || !this.snap.meta || !this.root || this.snap.meta.rig.type !== 'bicycle') return;
     if (k <= 0) {
       this.dropPhoto();
       this.patch({ match: 0 });
@@ -639,7 +795,7 @@ export class Stage {
   // ---------------------------------------------------------------- dimensions
   /** True while the camera shows a standard whole-vehicle view, which should keep framing everything. */
   private isWhole() {
-    return VIEWS.some((v) => v.id === this.snap.view);
+    return this.snap.views.some((v) => v.dir && v.id === this.snap.view);
   }
   setDims(on: boolean) {
     this.patch({ dims: on });
@@ -669,8 +825,9 @@ export class Stage {
     };
     const g = 0.004;
     add(`Length ${mm(b.max.z - b.min.z)}`, V(x - off * 1.7, g, b.min.z), V(x - off * 1.7, g, b.max.z), V(1, 0, 0), 0.2);
-    const w = meta.rig.wheels.map((k) => this.root!.getObjectByName(k.node)!.getWorldPosition(new THREE.Vector3()));
-    add(`Wheelbase ${mm(Math.abs(w[0].z - w[1].z))}`, V(x - off * 0.75, g, w[1].z), V(x - off * 0.75, g, w[0].z), V(1, 0, 0));
+    const w = meta.rig.type === 'bicycle' ? meta.rig.wheels.map((k) => this.root!.getObjectByName(k.node)!.getWorldPosition(new THREE.Vector3())) : [];
+    if (meta.rig.type === 'boat') add(`Draft ${mm(-b.min.y)}`, V(x - off * 0.5, b.min.y, b.min.z), V(x - off * 0.5, 0, b.min.z), V(0, 0, 1));
+    else add(`Wheelbase ${mm(Math.abs(w[0].z - w[1].z))}`, V(x - off * 0.75, g, w[1].z), V(x - off * 0.75, g, w[0].z), V(1, 0, 0));
     add(`Height ${mm(b.max.y - b.min.y)}`, V(0, b.min.y, b.min.z - off), V(0, b.max.y, b.min.z - off), V(0, 0, 1));
     const wide = this.parts.reduce((m, p) => (Math.abs(p.center.x) > Math.abs(m.center.x) ? p : m), this.parts[0]);
     add(`Width ${mm(b.max.x - b.min.x)}`, V(b.min.x, b.max.y + off * 0.6, wide.center.z), V(b.max.x, b.max.y + off * 0.6, wide.center.z), V(0, 1, 0));
@@ -732,6 +889,7 @@ export class Stage {
     this.raf = requestAnimationFrame(this.frame);
     const dt = Math.min(0.05, (now - this.last) / 1000 || 0.016);
     this.last = now;
+    this.marine(dt);
     if (this.tween) {
       const k = this.tween;
       k.t = Math.min(1, k.t + dt / k.dur);
@@ -764,14 +922,24 @@ export class Stage {
   };
 
   draw() {
+    const sea = this.snap.env === 'sea' ? this.envs.sea : null;
+    if (this.isBoat) {
+      this.camera.near = THREE.MathUtils.clamp(this.camera.position.distanceTo(this.controls.target) * 0.012, 0.03, 0.35);
+      this.camera.far = sea ? 6000 : 400;
+    } else {
+      this.camera.near = 0.02;
+      this.camera.far = 80;
+    }
+    this.camera.updateProjectionMatrix();
     this.camera.updateMatrixWorld();
     if (this.shadowDirty) {
       this.shadowDirty = false;
-      this.contact.update(this.renderer, this.scene, [this.floor, this.catcher, this.dimGroup]);
+      if (!sea) this.contact.update(this.renderer, this.scene, [this.floor, this.catcher, this.dimGroup]);
     }
-    const below = this.camera.position.y < 0;
-    this.floor.visible = this.catcher.visible = !below;
-    this.contact.plane.visible = !below;
+    const below = this.camera.position.y < this.level;
+    this.floor.visible = this.catcher.visible = !below && !sea;
+    this.contact.plane.visible = !below && !sea;
+    sea?.reflect(this.renderer, this.scene, this.camera);
     this.composer.render();
     this.placeLabels();
   }

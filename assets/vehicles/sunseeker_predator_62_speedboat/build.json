@@ -1,0 +1,50 @@
+{
+ "slug": "sunseeker_predator_62_speedboat",
+ "validator": {
+  "errors": 0,
+  "warnings": 9,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/0/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/1/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/6/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/11/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/12/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/15/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3023896,
+   "errors": 0,
+   "triangles": 306848,
+   "uniqueTriangles": 269486,
+   "vertices": 209528,
+   "primitives": 300,
+   "materials": 57,
+   "textures": 24
+  },
+  {
+   "level": 1,
+   "bytes": 1227364,
+   "errors": 0,
+   "triangles": 91250,
+   "uniqueTriangles": 80426,
+   "vertices": 74077,
+   "primitives": 113,
+   "materials": 57,
+   "textures": 24
+  },
+  {
+   "level": 2,
+   "bytes": 752088,
+   "errors": 0,
+   "triangles": 35154,
+   "uniqueTriangles": 31010,
+   "vertices": 36645,
+   "primitives": 113,
+   "materials": 57,
+   "textures": 24
+  }
+ ]
+}

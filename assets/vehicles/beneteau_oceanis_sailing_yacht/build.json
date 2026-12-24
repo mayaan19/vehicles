@@ -1,0 +1,50 @@
+{
+ "slug": "beneteau_oceanis_sailing_yacht",
+ "validator": {
+  "errors": 0,
+  "warnings": 9,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/2/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/3/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/4/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/7/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/8/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/9/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 2000852,
+   "errors": 0,
+   "triangles": 176718,
+   "uniqueTriangles": 176718,
+   "vertices": 135467,
+   "primitives": 225,
+   "materials": 51,
+   "textures": 20
+  },
+  {
+   "level": 1,
+   "bytes": 820936,
+   "errors": 0,
+   "triangles": 52260,
+   "uniqueTriangles": 52260,
+   "vertices": 47984,
+   "primitives": 76,
+   "materials": 51,
+   "textures": 20
+  },
+  {
+   "level": 2,
+   "bytes": 496984,
+   "errors": 0,
+   "triangles": 19991,
+   "uniqueTriangles": 19991,
+   "vertices": 23409,
+   "primitives": 76,
+   "materials": 51,
+   "textures": 20
+  }
+ ]
+}

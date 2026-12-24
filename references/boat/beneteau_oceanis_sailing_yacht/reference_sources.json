@@ -1,0 +1,66 @@
+{
+ "vehicle": "Beneteau Oceanis Sailing Yacht",
+ "reference": "Beneteau Oceanis 40.1, deep keel, classic mast, three cabins",
+ "sources": [
+  {
+   "title": "Beneteau, Oceanis 40.1",
+   "url": "https://www.beneteau.com/oceanis/oceanis-401",
+   "licence": "Manufacturer photographs, viewed for research only",
+   "angles": [
+    "port and starboard sailing",
+    "aerial from astern",
+    "cockpit",
+    "bow and hull port",
+    "aft cabin",
+    "saloon looking aft and forward",
+    "navigation station"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Sailing Magazine, Oceanis 40.1 drawings and comment",
+   "url": "https://sailingmagazine.net/article-permalink-2248.html",
+   "licence": "Factory renders, viewed for research only",
+   "angles": [
+    "profile with keel and rudders",
+    "deck plan",
+    "accommodation plan"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Beneteau general specification, Oceanis 40.1 (PDF)",
+   "url": "https://www.marinagosselin.com/DATA/TEXTEDOC/OCEANIS-40-1-FICHE-TECHNIQUE-EN.pdf",
+   "licence": "Text only",
+   "angles": [
+    "principal dimensions",
+    "construction",
+    "equipment"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Oceanis 40.1 specification and options (PDF)",
+   "url": "https://www.bjmarine.net/files/Oceanis_40.1_Spec_and_Options.pdf",
+   "licence": "Text only",
+   "angles": [
+    "spar dimensions P and E",
+    "sail areas"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "unavailable": [
+  "Engine compartment",
+  "Both bathrooms",
+  "Boat out of the water"
+ ],
+ "assumptions": [
+  "The bilge shape between keel and chine is inferred from the profile and the deck plan. No section drawing was found.",
+  "Rigging sizes, sail camber and twist are typical values for the published sail areas.",
+  "No photograph of the engine was found. The four-cylinder Yanmar with sail-drive follows the specification sheet.",
+  "Builder’s emblem is left out. The model name is set in plain type.",
+  "Passenger number and top speed are estimates.",
+  "Acceleration, turn rate and centre of mass are estimates for the game and are marked as such."
+ ]
+}

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { Minus, Plus } from 'lucide-react';
 import { builds, entries, loadModel } from './data/catalog';
-import { MODES, Stage, VIEWS, type Mode, type Snapshot } from './studio/Stage';
+import { MODES, Stage, type Mode, type Snapshot } from './studio/Stage';
 import { ENVS, type EnvId } from './studio/environment';
 import { Inventory } from './ui/Inventory';
 import { Sheet, TABS, type Tab } from './ui/Sheet';
@@ -9,7 +9,7 @@ import { cn } from './utils/cn';
 
 const params = new URLSearchParams(window.location.search);
 const bare = params.get('ui') === '0';
-const first = entries.find((e) => e.slug === params.get('v')) ?? entries.find((e) => e.slug === 'mountain_bicycle' && e.state !== 'queued') ?? entries.find((e) => e.state !== 'queued') ?? entries[0];
+const first = entries.find((e) => e.slug === params.get('v')) ?? entries.find((e) => e.category === 'BOAT' && e.state !== 'queued') ?? entries.find((e) => e.slug === 'mountain_bicycle' && e.state !== 'queued') ?? entries.find((e) => e.state !== 'queued') ?? entries[0];
 const none = () => () => undefined;
 
 function Picker<T extends string>({ label, value, options, onChange }: { label: string; value: T; options: { id: T; label: string }[]; onChange: (v: T) => void }) {
@@ -38,7 +38,7 @@ export default function App() {
   const entry = entries.find((e) => e.slug === slug)!;
   const built = entry.state !== 'queued';
   // the big title only sits directly on the stage where there is clear, light space behind it
-  const open = !built || (snap?.env !== 'dark' && VIEWS.some((v) => v.id === snap?.view));
+  const open = !built || (snap?.env !== 'dark' && !!snap?.views.some((v) => v.dir && v.id === snap.view));
   const desk: Tab = tab === 'vehicles' ? 'rig' : tab;
 
   useEffect(() => {
@@ -98,9 +98,9 @@ export default function App() {
               <>
                 <div className="absolute right-3 top-3 hidden flex-col items-end gap-1.5 text-[14px] sm:flex lg:right-5 lg:top-5">
                   <Picker<Mode> label="Render" value={snap.mode} options={MODES} onChange={(m) => stage.setMode(m)} />
-                  <Picker<EnvId> label="Light" value={snap.env} options={ENVS} onChange={(e) => void stage.setEnv(e)} />
+                  <Picker<EnvId> label="Light" value={snap.env} options={ENVS.filter((e) => e.id !== 'sea' || entry.category === 'BOAT')} onChange={(e) => void stage.setEnv(e)} />
                   <Picker<string> label="Detail" value={String(snap.lod)} options={[0, 1, 2].map((l) => ({ id: String(l), label: `LOD ${l}` }))} onChange={(l) => void stage.load(slug, +l)} />
-                  <p className="num rounded-[3px] bg-panel px-3 py-1.5 text-soft">{snap.tris.toLocaleString('en-GB')} triangles</p>
+                  <p className="num rounded-[3px] bg-panel px-3 py-1.5 text-soft">{snap.tris.toLocaleString('en-GB')} triangles, {snap.meshes} draw calls</p>
                 </div>
                 <div className="absolute bottom-16 right-3 hidden flex-col gap-px lg:right-5 lg:flex">
                   <button aria-label="Zoom in" onClick={() => stage.zoom(0.8)} className="grid size-10 place-items-center rounded-t-[3px] bg-panel hover:bg-well">
