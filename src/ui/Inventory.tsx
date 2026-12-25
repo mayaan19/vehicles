@@ -44,7 +44,7 @@ export function Inventory({ current, onPick }: { current: string; onPick: (slug:
         <label className="mt-3 flex items-center gap-2 border-b border-[#a9b2b5] focus-within:border-ink">
           <Search aria-hidden className="size-4 text-faint" />
           <span className="sr-only">Search the inventory</span>
-          <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Search 202 vehicles" className="h-10 w-full bg-transparent outline-none placeholder:text-faint" />
+          <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder={`Search ${entries.length} vehicles`} className="h-10 w-full bg-transparent outline-none placeholder:text-faint" />
         </label>
         <div role="group" aria-label="Filter by state" className="mt-2 flex gap-4 text-[14px]">
           {(
