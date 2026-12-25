@@ -1,0 +1,92 @@
+{
+ "vehicle": "Aston Martin Vanquish",
+ "reference": "Aston Martin V12 Vanquish, first generation (2001-2007), right-hand drive, 5.9 litre V12",
+ "sources": [
+  {
+   "title": "Aston Martin Club: Vanquish I specification",
+   "url": "https://en.aston-martin-club.com/model/aston-martin-vanquish-i-11",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "Cars Addiction: 2000 Aston Martin V12 Vanquish",
+   "url": "https://www.carsaddiction.com/en/specs/aston-martin/2000-aston-martin-v12-vanquish",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Wikipedia: Aston Martin Vanquish",
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_Vanquish",
+   "licence": "CC BY-SA 4.0",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "2005 Aston Martin Vanquish S 3.jpg (Calreyn88)",
+   "url": "https://commons.wikimedia.org/wiki/File:2005_Aston_Martin_Vanquish_S_3.jpg",
+   "licence": "CC BY 4.0",
+   "angles": [
+    "front right three-quarter, used for the camera solve"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Aston Martin Vanquish S (2005) (53765408987).jpg (Charles from Port Chester, New York)",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Vanquish_S_(2005)_(53765408987).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "rear left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Aston-martin-v12-vanquish-2005.jpg (The original uploader was Hansjorn at Danish Wikipedia.)",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston-martin-v12-vanquish-2005.jpg",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "front"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "2005 Aston Martin Vanquish S 2.jpg (Calreyn88)",
+   "url": "https://commons.wikimedia.org/wiki/File:2005_Aston_Martin_Vanquish_S_2.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Aston Martin Vanquish S (2005) (52227521483).jpg (Charles from Port Chester, New York)",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Vanquish_S_(2005)_(52227521483).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "rear right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Aston Martin, Techno-Classica 2018, Essen (IMG 9402).jpg (Matti Blume)",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston_Martin,_Techno-Classica_2018,_Essen_(IMG_9402).jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "interior"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "unavailable": [
+  "No side elevation with a redistributable licence was found.",
+  "Engine bay and underside: no licensed photograph found; layout follows the written specification."
+ ],
+ "assumptions": [
+  "Rear track was not found in a published source and is modelled at 1570 mm.",
+  "Overhangs are not published; the 4665 mm length is split from photographs.",
+  "Tyre diameters are computed from the published sizes 255/40 ZR19 and 285/40 ZR19.",
+  "The front chin follows the standard car, but most photographs show the Vanquish S.",
+  "The registration is invented."
+ ]
+}

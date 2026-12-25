@@ -10,7 +10,7 @@ Progress lives in `data/manifest.json`. A vehicle only counts as complete when i
 | `assets/vehicles/<slug>/` | `lod0-2.glb`, `vehicle.json` (rig, physics, collision), `build.json`, `qa.json` |
 | `data/dossiers/<slug>.json` | Reference vehicle, sources, published figures, assumptions, missing views |
 | `references/<category>/<slug>/` | Source list, plus the photographs whose licence allows redistribution |
-| `pipeline/kernel.py` | Shared tooling: lofts, sweeps, welds, lacing, chain, fusing, AO, export. No vehicle geometry |
+| `pipeline/kernel.py` | Shared tooling: lofts, sweeps, welds, lacing, chain, fusing, AO, export, body-panel surfaces (`cage`, `Skin`), wheels, lamps, photo overlay. No vehicle geometry |
 | `pipeline/vehicles/<category>/<slug>.py` | One modelling file per vehicle |
 | `src/studio/` | Three.js stage, lighting and rig controllers |
 
@@ -27,6 +27,8 @@ Run `pipeline/setup.sh` once on a new machine. Names that fit several real vehic
 5. `npm run build`, then `node pipeline/shoot.mjs <slug> out.jpg hero right ...` renders it in the real viewer. Look at the result, then record the review in the dossier.
 6. `node pipeline/manifest.mjs` updates the manifest.
 
-A new vehicle family also needs a controller in `src/studio/rig.ts`. Only the bicycle controller exists so far.
+A new vehicle family also needs a controller in `src/studio/`. Bicycles (`rig.ts`), boats (`boatRig.ts`) and road vehicles (`roadRig.ts`) have one. Emergency vehicles, pickups, SUVs, vans and trucks can use the road controller. Motorcycles, helicopters and planes still need theirs, plus a budget in `FAMILY` in `pipeline/pack.mjs`.
+
+`over3` in `kernel.py` solves the camera of a three-quarter photograph from a few known points and stacks photo, render and blend. Use it when no true side view exists.
 
 Reference photographs are credited in each dossier. The parking-lot HDRI is by Jacopo Voltolina (Poly Haven, CC0).

@@ -1,0 +1,175 @@
+{
+ "reference": "1969 Chevrolet Corvette Stingray sport coupe, 350 V8, four-speed, Riverside Gold",
+ "why": "The inventory names the C3 without a year. The 1969 car has the chrome-bumper body that defines the shape, and its factory specification manual is transcribed online.",
+ "visualReview": "Reviewed in the studio viewer, with the headlamps raised and lowered, against front, rear and three-quarter photographs. Corrected after review: a fan shroud that hung below the nose, uneven T-top joints and a gearbox bell that showed in the cabin. Remaining differences: proportions were judged by eye because the only side photograph is 388 px wide, the hood dome is softer than on the car, and the underside is open around the bumpers.",
+ "sources": [
+  {
+   "title": "corvette-c3.com: 1969 Corvette specifications, read from the factory specification manual",
+   "url": "https://corvette-c3.com/specs-1969.htm",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "69corvette.com: 1969 Corvette Specifications",
+   "url": "http://www.69corvette.com/69specs.html",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Autotrader Classics: 1969 Corvette",
+   "url": "https://classics.autotrader.com/articles/1969-corvette",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Chevrolet C3 Corvette Stingray (23052110290).jpg (先従隗始)",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_C3_Corvette_Stingray_(23052110290).jpg",
+   "licence": "CC0",
+   "angles": [
+    "front left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Chevrolet C3 Corvette Stingray (23052110291).jpg (先従隗始)",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_C3_Corvette_Stingray_(23052110291).jpg",
+   "licence": "CC0",
+   "angles": [
+    "rear right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Chevrolet C3 Corvette Stingray (23052111285).jpg (先従隗始)",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_C3_Corvette_Stingray_(23052111285).jpg",
+   "licence": "CC0",
+   "angles": [
+    "front left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Chevrolet C3 Corvette Stingray coupe (8451945996).jpg (sv1ambo)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_C3_Corvette_Stingray_coupe_(8451945996).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "rear left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Chevrolet C3 Corvette Stingray coupe (8451944236).jpg (sv1ambo)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_C3_Corvette_Stingray_coupe_(8451944236).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "front"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "69 Corvette Stingray.jpg (Chevrolet pre-1978)",
+   "url": "https://commons.wikimedia.org/wiki/File:69_Corvette_Stingray.jpg",
+   "licence": "Public domain",
+   "angles": [
+    "left side, 388 px wide"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "assumptions": [
+  "Sources disagree: the factory manual gives 182.1 x 69.2 in and tracks 58.3 / 59.0 in, others 182.5 x 69.0 in and 58.7 / 59.4 in. The manual is used.",
+  "F70-15 tyre diameter is not published in the sources; 670 mm is used and is not checked.",
+  "Overhangs are read from a small side photograph.",
+  "The registration is invented."
+ ],
+ "unavailable": [
+  "The only side photograph found is 388 px wide, too small for a camera solve; proportions were compared by eye.",
+  "No licensed interior, engine-bay or underside photograph was retrieved."
+ ],
+ "published": [
+  {
+   "label": "Overall length",
+   "published": "4625 mm",
+   "value": 4625,
+   "tol": 15,
+   "measure": {
+    "type": "size",
+    "match": ".",
+    "k": 2
+   }
+  },
+  {
+   "label": "Overall width",
+   "published": "1758 mm",
+   "value": 1758,
+   "tol": 12,
+   "measure": {
+    "type": "size",
+    "match": "^(body|door_skin)",
+    "k": 0
+   }
+  },
+  {
+   "label": "Overall height",
+   "published": "1214 mm",
+   "value": 1214,
+   "tol": 12,
+   "measure": {
+    "type": "top",
+    "match": "^body"
+   }
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2489 mm",
+   "value": 2489,
+   "tol": 4,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_RL"
+   }
+  },
+  {
+   "label": "Front track",
+   "published": "1481 mm",
+   "value": 1481,
+   "tol": 5,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_FR"
+   }
+  },
+  {
+   "label": "Rear track",
+   "published": "1499 mm",
+   "value": 1499,
+   "tol": 5,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_RL",
+    "b": "wheel_RR"
+   }
+  },
+  {
+   "label": "Front brake disc",
+   "published": "298.5 mm",
+   "value": 298.5,
+   "tol": 3,
+   "measure": {
+    "type": "diameter",
+    "match": "^front_disc_L"
+   }
+  }
+ ],
+ "images": 6,
+ "rigTested": true,
+ "evidence": {
+  "interior": "^(seat_|rear_seat|dash_|cabin_|steering_|gear_|pedals|door_card|door_pull|mirror_interior|handbrake|console)",
+  "engine": "^engine_"
+ }
+}

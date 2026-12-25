@@ -1,0 +1,83 @@
+{
+ "vehicle": "Ford Mustang Boss 302 1970",
+ "reference": "1970 Ford Mustang Boss 302 SportsRoof, Grabber Blue, with sport slats, aerofoil and front spoiler",
+ "sources": [
+  {
+   "title": "Muscle Car Reunion: 1970 Boss 302 Specs",
+   "url": "https://www.musclecarreunion.com/ford-mustang-articles/1970-boss-302-specs.html",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "FastestLaps: Ford Mustang BOSS 302 (1970)",
+   "url": "https://fastestlaps.com/models/ford-mustang-boss-302-1970",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "low"
+  },
+  {
+   "title": "1970 Ford Mustang Boss 302 1.jpg (Calreyn88)",
+   "url": "https://commons.wikimedia.org/wiki/File:1970_Ford_Mustang_Boss_302_1.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "front right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1970 Ford Mustang Boss 302 (16314488451).jpg (Jeremy from Sydney, Australia)",
+   "url": "https://commons.wikimedia.org/wiki/File:1970_Ford_Mustang_Boss_302_(16314488451).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "front"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Ford Mustang Boss 302 1970 (11242166156).jpg (nakhon100)",
+   "url": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Boss_302_1970_(11242166156).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "front right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1970 Ford Mustang Boss 302 (16290343986).jpg (Jeremy from Sydney, Australia)",
+   "url": "https://commons.wikimedia.org/wiki/File:1970_Ford_Mustang_Boss_302_(16290343986).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "stripe detail"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1970 Ford Mustang Boss 302 2.jpg (Calreyn88)",
+   "url": "https://commons.wikimedia.org/wiki/File:1970_Ford_Mustang_Boss_302_2.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "stripe detail"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1970 Ford Mustang Boss 302 (17242062186).jpg (GPS 56 from New Zealand)",
+   "url": "https://commons.wikimedia.org/wiki/File:1970_Ford_Mustang_Boss_302_(17242062186).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "front right three-quarter"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "unavailable": [
+  "No side elevation was found with a redistributable licence, so proportions were compared by eye.",
+  "No licensed rear, interior, engine-bay or underside photograph was reviewed."
+ ],
+ "assumptions": [
+  "F60-15 tyre diameter is not published in the sources; 664 mm is used and not checked.",
+  "Overhangs are read from three-quarter photographs.",
+  "The registration is invented."
+ ]
+}

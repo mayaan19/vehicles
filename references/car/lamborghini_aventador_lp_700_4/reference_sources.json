@@ -1,0 +1,81 @@
+{
+ "vehicle": "Lamborghini Aventador LP 700-4",
+ "reference": "2011 Lamborghini Aventador LP 700-4 coupe, orange with black wheels",
+ "sources": [
+  {
+   "title": "Lamborghini Aventador LP 700-4 technical specifications (factory sheet)",
+   "url": "https://pdfcoffee.com/lamborghini-aventador-lp-700-4-technical-specifications-pdf-free.html",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "LamboCars: Aventador LP700-4 specifications",
+   "url": "https://www.lambocars.com/aventador-lp700-4-2/",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "auto-data.net: Aventador LP 700-4",
+   "url": "https://www.auto-data.net/en/lamborghini-aventador-lp-700-4-coupe-6.5-v12-700hp-4wd-17484",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Lamborghini Aventador LP 700-4 - Flickr - Alexandre Prévot (13).jpg (Alexandre Prévot from Nancy, France)",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP_700-4_-_Flickr_-_Alexandre_Pr%C3%A9vot_(13).jpg",
+   "licence": "CC BY-SA 2.0",
+   "angles": [
+    "front right three-quarter, doors open"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Lamborghini Aventador LP 700-4.jpg (Alexandre Prevot)",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP_700-4.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear, from above"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Lamborghini Aventador LP 700-4 (9223230797).jpg (Alexandre Prévot from Nancy, France)",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP_700-4_(9223230797).jpg",
+   "licence": "CC BY-SA 2.0",
+   "angles": [
+    "rear"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Lamborghini Aventador LP 700-4 (9226013176).jpg (Alexandre Prévot from Nancy, France)",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP_700-4_(9226013176).jpg",
+   "licence": "CC BY-SA 2.0",
+   "angles": [
+    "front right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Lamborghini Aventador LP 700-4 (3).jpg (Alexandre Prevot)",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP_700-4_(3).jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "unavailable": [
+  "No side elevation with a redistributable licence was found, so proportions were compared by eye.",
+  "No licensed interior, engine or underside photograph was retrieved."
+ ],
+ "assumptions": [
+  "Tyre diameters are computed from 255/35 ZR19 and 335/30 ZR20. The rear carcass is drawn 330 mm wide so it stays inside the published body width.",
+  "Overhangs are read from three-quarter photographs.",
+  "The registration is invented. Badges are plain shapes without the marque emblem."
+ ]
+}

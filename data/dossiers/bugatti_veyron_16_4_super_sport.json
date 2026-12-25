@@ -1,0 +1,166 @@
+{
+ "reference": "2010 Bugatti Veyron 16.4 Super Sport, black carbon with aluminium side line",
+ "why": "The Super Sport named in the inventory differs from the standard Veyron in nose, engine cover and tail, and those are modelled here.",
+ "visualReview": "Reviewed in the studio viewer against front, side and rear photographs. Corrected after review: overall length (20 mm over), a dashboard that pushed through the cowl, a wing that hovered above the tail at rest, and spoke count. Remaining differences: the C-shaped side intake is a little wider than on the car, the bonnet lacks the two NACA ducts' exact outline, cabin and engine layouts were made without a licensed photograph, and the number plate is slightly wider than the recess.",
+ "sources": [
+  {
+   "title": "Bugatti: Veyron 16.4 Super Sport Technical Specifications, October 2010 (PDF)",
+   "url": "https://www.ausmotive.com/downloads/Bugatti/Super-Sport-Tech-Specs-Oct2010.pdf",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "Carfolio: 2010 Bugatti Veyron 16.4 Super Sport",
+   "url": "https://www.carfolio.com/bugatti-veyron-16.4-super-sport-218999",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "Motor Authority: Veyron Super Sport specs released",
+   "url": "https://www.motorauthority.com/news/1048415_bugatti-veyron-super-sport-specs-released-limited-to-10-mph-below-record-speed",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Bugatti Veyron Super Sport side view.jpg (Daytonaman955)",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_Super_Sport_side_view.jpg",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "left side, near field, used for the camera solve"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Bugatti Veyron Super Sport (5491917622).jpg (Autoviva)",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_Super_Sport_(5491917622).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "rear left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Bugatti Veyron Super Sport front view.jpg (Daytonaman955)",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_Super_Sport_front_view.jpg",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "front"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "BugattiVeyronSuperSport.jpg (Autoviva)",
+   "url": "https://commons.wikimedia.org/wiki/File:BugattiVeyronSuperSport.jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "front left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Bugatti Veyron Super Sport (14519).jpg (Calreyn88)",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_Super_Sport_(14519).jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "front right three-quarter"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "assumptions": [
+  "Track widths were not found in a published source. They are set so the published tyres sit inside the published width.",
+  "Height is the normal ride position, 1190 mm. Wikipedia gives 1204 mm for the standard car.",
+  "Overhangs are read from a near-field side photograph with a 14 px fit error in 1280.",
+  "The W16 charge coolers, turbochargers and ducting follow the written layout; positions are not dimensioned in any source found.",
+  "The cabin and dashboard follow the general Veyron layout from memory, without a photograph.",
+  "The registration is invented."
+ ],
+ "unavailable": [
+  "No side elevation from a distance was found with a redistributable licence.",
+  "No licensed photograph of the interior, engine or underside was retrieved."
+ ],
+ "published": [
+  {
+   "label": "Overall length",
+   "published": "4462 mm",
+   "value": 4462,
+   "tol": 15,
+   "measure": {
+    "type": "size",
+    "match": ".",
+    "k": 2
+   }
+  },
+  {
+   "label": "Overall width",
+   "published": "1998 mm",
+   "value": 1998,
+   "tol": 12,
+   "measure": {
+    "type": "size",
+    "match": "^(body|door_skin)",
+    "k": 0
+   }
+  },
+  {
+   "label": "Overall height",
+   "published": "1190 mm",
+   "value": 1190,
+   "tol": 12,
+   "measure": {
+    "type": "top",
+    "match": "^body"
+   }
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2710 mm",
+   "value": 2710,
+   "tol": 4,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_RL"
+   }
+  },
+  {
+   "label": "Tyre diameter",
+   "published": "680 mm",
+   "value": 680,
+   "tol": 8,
+   "measure": {
+    "type": "diameter",
+    "match": "^tyre_tread_FL"
+   }
+  },
+  {
+   "label": "Rear tyre diameter",
+   "published": "710 mm",
+   "value": 710,
+   "tol": 8,
+   "measure": {
+    "type": "diameter",
+    "match": "^tyre_tread_RL"
+   }
+  },
+  {
+   "label": "Front brake disc",
+   "published": "400 mm",
+   "value": 400,
+   "tol": 3,
+   "measure": {
+    "type": "diameter",
+    "match": "^front_disc_L"
+   }
+  }
+ ],
+ "images": 5,
+ "rigTested": true,
+ "evidence": {
+  "interior": "^(seat_|rear_seat|dash_|cabin_|steering_|gear_|pedals|door_card|door_pull|mirror_interior|handbrake|console)",
+  "engine": "^engine_"
+ }
+}

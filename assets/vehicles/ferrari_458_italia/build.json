@@ -1,0 +1,49 @@
+{
+ "slug": "ferrari_458_italia",
+ "validator": {
+  "errors": 0,
+  "warnings": 5,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/5/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/8/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/12/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/13/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/23/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3139472,
+   "errors": 0,
+   "triangles": 424674,
+   "uniqueTriangles": 424674,
+   "vertices": 288626,
+   "primitives": 172,
+   "materials": 39,
+   "textures": 9
+  },
+  {
+   "level": 1,
+   "bytes": 1124356,
+   "errors": 0,
+   "triangles": 106654,
+   "uniqueTriangles": 106654,
+   "vertices": 89022,
+   "primitives": 80,
+   "materials": 39,
+   "textures": 9
+  },
+  {
+   "level": 2,
+   "bytes": 549740,
+   "errors": 0,
+   "triangles": 32637,
+   "uniqueTriangles": 32637,
+   "vertices": 34862,
+   "primitives": 80,
+   "materials": 39,
+   "textures": 9
+  }
+ ]
+}

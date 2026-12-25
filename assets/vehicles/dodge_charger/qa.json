@@ -1,0 +1,93 @@
+{
+ "pass": true,
+ "rows": [
+  {
+   "label": "Overall length",
+   "published": "5283 mm",
+   "value": 5283,
+   "unit": "mm",
+   "model": 5288.4,
+   "deviation": 5.4,
+   "tolerance": 15,
+   "pass": true
+  },
+  {
+   "label": "Overall width",
+   "published": "1948 mm",
+   "value": 1948,
+   "unit": "mm",
+   "model": 1947.1,
+   "deviation": -0.9,
+   "tolerance": 12,
+   "pass": true
+  },
+  {
+   "label": "Overall height",
+   "published": "1351 mm",
+   "value": 1351,
+   "unit": "mm",
+   "model": 1351,
+   "deviation": 0,
+   "tolerance": 12,
+   "pass": true
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2972 mm",
+   "value": 2972,
+   "unit": "mm",
+   "model": 2971.8,
+   "deviation": -0.2,
+   "tolerance": 4,
+   "pass": true
+  }
+ ],
+ "tech": [
+  {
+   "label": "Every rig pivot exists",
+   "pass": true,
+   "detail": "13 pivots"
+  },
+  {
+   "label": "Body mesh is unique in the library",
+   "pass": true,
+   "detail": "9eb628219200a3e1"
+  },
+  {
+   "label": "Engine is modelled",
+   "pass": true,
+   "detail": "18 parts"
+  },
+  {
+   "label": "Interior is furnished",
+   "pass": true,
+   "detail": "48 parts"
+  },
+  {
+   "label": "Tyres rest on the ground plane",
+   "pass": true,
+   "detail": "lowest point 0.0 mm"
+  },
+  {
+   "label": "Centred left to right",
+   "pass": true,
+   "detail": "0 mm off centre"
+  },
+  {
+   "label": "Every mesh is named",
+   "pass": true,
+   "detail": "231 meshes"
+  },
+  {
+   "label": "No Khronos validator errors at any detail level",
+   "pass": true,
+   "detail": "3 files"
+  }
+ ],
+ "evidence": {
+  "interior": 48,
+  "engine": 18,
+  "pivots": 13,
+  "bodyHash": "9eb628219200a3e1"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "slug": "bugatti_veyron_16_4_super_sport",
+ "validator": {
+  "errors": 0,
+  "warnings": 7,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/2/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/3/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/4/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/5/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/8/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/14/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3735236,
+   "errors": 0,
+   "triangles": 438146,
+   "uniqueTriangles": 438146,
+   "vertices": 313577,
+   "primitives": 207,
+   "materials": 40,
+   "textures": 11
+  },
+  {
+   "level": 1,
+   "bytes": 1305780,
+   "errors": 0,
+   "triangles": 113135,
+   "uniqueTriangles": 113135,
+   "vertices": 100516,
+   "primitives": 80,
+   "materials": 40,
+   "textures": 11
+  },
+  {
+   "level": 2,
+   "bytes": 655420,
+   "errors": 0,
+   "triangles": 37211,
+   "uniqueTriangles": 37211,
+   "vertices": 43014,
+   "primitives": 80,
+   "materials": 40,
+   "textures": 11
+  }
+ ]
+}

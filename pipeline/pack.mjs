@@ -38,6 +38,13 @@ const BOAT_LODS = [
   { ratio: 0.12, error: 0.0035, normal: 0.16, shade: 0.2, tex: 512, q: 72, merge: true },
   { ratio: 0.03, error: 0.016, normal: 0.45, shade: 0.5, tex: 256, q: 68, merge: true },
 ];
+// Cars: smooth reflective skins, so LOD 0 keeps a tight error. LOD 1 and 2 merge parts that share a pivot and a material.
+const ROAD_LODS = [
+  { ratio: 0.8, error: 0.00006, normal: 0.012, shade: 0.03, tex: 1024, q: 80 },
+  { ratio: 0.16, error: 0.0014, normal: 0.12, shade: 0.2, tex: 512, q: 74, merge: true },
+  { ratio: 0.035, error: 0.008, normal: 0.4, shade: 0.5, tex: 256, q: 68, merge: true },
+];
+const FAMILY = { BICYCLE: LODS, BOAT: BOAT_LODS, CAR: ROAD_LODS, EMERGENCY: ROAD_LODS };
 function reduceShaded(doc, L) {
   for (const mesh of doc.getRoot().listMeshes()) for (const p of mesh.listPrimitives()) {
     const P = p.getAttribute('POSITION'), N = p.getAttribute('NORMAL'), C = p.getAttribute('COLOR_0'), I = p.getIndices(); if (!N || !I || I.getCount() < 60) continue;
@@ -80,8 +87,8 @@ for (const slug of process.argv.slice(2)) {
   fs.mkdirSync(out, { recursive: true });
   const rawReport = await validator.validateBytes(new Uint8Array(fs.readFileSync(src)), { maxIssues: 20 });
   const info = { slug, validator: { errors: rawReport.issues.numErrors, warnings: rawReport.issues.numWarnings, messages: rawReport.issues.messages.filter((m) => m.severity < 2).slice(0, 6).map((m) => `${m.code} ${m.pointer ?? ''}`) }, lods: [] };
-  const boat = JSON.parse((await io.read(src)).getRoot().listNodes().find((n) => n.getName() === slug)?.getExtras().meta ?? '{}').category === 'BOAT';
-  for (const [i, L] of (boat ? BOAT_LODS : LODS).entries()) {
+  const category = JSON.parse((await io.read(src)).getRoot().listNodes().find((n) => n.getName() === slug)?.getExtras().meta ?? '{}').category;
+  for (const [i, L] of (FAMILY[category] ?? LODS).entries()) {
     const doc = await io.read(src);
     await doc.transform(dedup(), weld(), unpartition());
     if (L.normal) reduceShaded(doc, L);

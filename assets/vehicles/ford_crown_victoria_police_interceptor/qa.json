@@ -1,0 +1,133 @@
+{
+ "pass": false,
+ "rows": [
+  {
+   "label": "Overall length",
+   "published": "5385 mm",
+   "value": 5385,
+   "unit": "mm",
+   "model": 5445.8,
+   "deviation": 60.8,
+   "tolerance": 15,
+   "pass": false
+  },
+  {
+   "label": "Overall width",
+   "published": "1989 mm",
+   "value": 1989,
+   "unit": "mm",
+   "model": 1993.9,
+   "deviation": 4.9,
+   "tolerance": 12,
+   "pass": true
+  },
+  {
+   "label": "Overall height",
+   "published": "1481 mm",
+   "value": 1481,
+   "unit": "mm",
+   "model": 1480.8,
+   "deviation": -0.2,
+   "tolerance": 12,
+   "pass": true
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2913 mm",
+   "value": 2913,
+   "unit": "mm",
+   "model": 2913.6,
+   "deviation": 0.6,
+   "tolerance": 4,
+   "pass": true
+  },
+  {
+   "label": "Front track",
+   "published": "1595 mm",
+   "value": 1595,
+   "unit": "mm",
+   "model": 1595.1,
+   "deviation": 0.1,
+   "tolerance": 5,
+   "pass": true
+  },
+  {
+   "label": "Rear track",
+   "published": "1666 mm",
+   "value": 1666,
+   "unit": "mm",
+   "model": 1666.2,
+   "deviation": 0.2,
+   "tolerance": 5,
+   "pass": true
+  },
+  {
+   "label": "Front brake disc",
+   "published": "315 mm",
+   "value": 315,
+   "unit": "mm",
+   "model": 315,
+   "deviation": 0,
+   "tolerance": 3,
+   "pass": true
+  },
+  {
+   "label": "Tyre diameter",
+   "published": "690.3 mm",
+   "value": 690.3,
+   "unit": "mm",
+   "model": 690.4,
+   "deviation": 0.1,
+   "tolerance": 8,
+   "pass": true
+  }
+ ],
+ "tech": [
+  {
+   "label": "Every rig pivot exists",
+   "pass": true,
+   "detail": "13 pivots"
+  },
+  {
+   "label": "Body mesh is unique in the library",
+   "pass": true,
+   "detail": "a3d0a190d2d10d66"
+  },
+  {
+   "label": "Engine is modelled",
+   "pass": true,
+   "detail": "14 parts"
+  },
+  {
+   "label": "Interior is furnished",
+   "pass": true,
+   "detail": "54 parts"
+  },
+  {
+   "label": "Tyres rest on the ground plane",
+   "pass": true,
+   "detail": "lowest point -0.0 mm"
+  },
+  {
+   "label": "Centred left to right",
+   "pass": true,
+   "detail": "0 mm off centre"
+  },
+  {
+   "label": "Every mesh is named",
+   "pass": true,
+   "detail": "205 meshes"
+  },
+  {
+   "label": "No Khronos validator errors at any detail level",
+   "pass": true,
+   "detail": "3 files"
+  }
+ ],
+ "evidence": {
+  "interior": 54,
+  "engine": 14,
+  "pivots": 13,
+  "bodyHash": "a3d0a190d2d10d66"
+ }
+}

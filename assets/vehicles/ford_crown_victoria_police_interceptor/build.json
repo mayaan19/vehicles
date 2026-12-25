@@ -1,0 +1,45 @@
+{
+ "slug": "ford_crown_victoria_police_interceptor",
+ "validator": {
+  "errors": 0,
+  "warnings": 1,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/13/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3543624,
+   "errors": 0,
+   "triangles": 459139,
+   "uniqueTriangles": 459139,
+   "vertices": 319808,
+   "primitives": 205,
+   "materials": 50,
+   "textures": 16
+  },
+  {
+   "level": 1,
+   "bytes": 1296984,
+   "errors": 0,
+   "triangles": 114448,
+   "uniqueTriangles": 114448,
+   "vertices": 96441,
+   "primitives": 100,
+   "materials": 50,
+   "textures": 16
+  },
+  {
+   "level": 2,
+   "bytes": 649664,
+   "errors": 0,
+   "triangles": 35760,
+   "uniqueTriangles": 35760,
+   "vertices": 37976,
+   "primitives": 100,
+   "materials": 50,
+   "textures": 16
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "pass": true,
+ "rows": [
+  {
+   "label": "Overall length",
+   "published": "4462 mm",
+   "value": 4462,
+   "unit": "mm",
+   "model": 4467.6,
+   "deviation": 5.6,
+   "tolerance": 15,
+   "pass": true
+  },
+  {
+   "label": "Overall width",
+   "published": "1998 mm",
+   "value": 1998,
+   "unit": "mm",
+   "model": 1988.9,
+   "deviation": -9.1,
+   "tolerance": 12,
+   "pass": true
+  },
+  {
+   "label": "Overall height",
+   "published": "1190 mm",
+   "value": 1190,
+   "unit": "mm",
+   "model": 1190,
+   "deviation": 0,
+   "tolerance": 12,
+   "pass": true
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2710 mm",
+   "value": 2710,
+   "unit": "mm",
+   "model": 2710.2,
+   "deviation": 0.2,
+   "tolerance": 4,
+   "pass": true
+  },
+  {
+   "label": "Tyre diameter",
+   "published": "680 mm",
+   "value": 680,
+   "unit": "mm",
+   "model": 680,
+   "deviation": 0,
+   "tolerance": 8,
+   "pass": true
+  },
+  {
+   "label": "Rear tyre diameter",
+   "published": "710 mm",
+   "value": 710,
+   "unit": "mm",
+   "model": 710,
+   "deviation": 0,
+   "tolerance": 8,
+   "pass": true
+  },
+  {
+   "label": "Front brake disc",
+   "published": "400 mm",
+   "value": 400,
+   "unit": "mm",
+   "model": 400,
+   "deviation": 0,
+   "tolerance": 3,
+   "pass": true
+  }
+ ],
+ "tech": [
+  {
+   "label": "Every rig pivot exists",
+   "pass": true,
+   "detail": "11 pivots"
+  },
+  {
+   "label": "Body mesh is unique in the library",
+   "pass": true,
+   "detail": "2e5dfc943ab3e254"
+  },
+  {
+   "label": "Engine is modelled",
+   "pass": true,
+   "detail": "17 parts"
+  },
+  {
+   "label": "Interior is furnished",
+   "pass": true,
+   "detail": "40 parts"
+  },
+  {
+   "label": "Tyres rest on the ground plane",
+   "pass": true,
+   "detail": "lowest point -0.0 mm"
+  },
+  {
+   "label": "Centred left to right",
+   "pass": true,
+   "detail": "-1 mm off centre"
+  },
+  {
+   "label": "Every mesh is named",
+   "pass": true,
+   "detail": "207 meshes"
+  },
+  {
+   "label": "No Khronos validator errors at any detail level",
+   "pass": true,
+   "detail": "3 files"
+  }
+ ],
+ "evidence": {
+  "interior": 40,
+  "engine": 17,
+  "pivots": 11,
+  "bodyHash": "2e5dfc943ab3e254"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "vehicle": "Porsche 911 Carrera 997",
+ "reference": "2004 Porsche 911 Carrera coupe (997.1), left-hand drive, 3.6 litre flat six, silver",
+ "sources": [
+  {
+   "title": "Carfolio: 2004 Porsche 911 Carrera 997",
+   "url": "https://www.carfolio.com/porsche-911-carrera-120230",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "carrerafever.net: 911 Carrera Coupe (997.1) technical data",
+   "url": "https://www.carrerafever.net/2007-porsche-911-carrera-coupe-997-1-specs/",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "RedBook: 2005 Porsche 911 Carrera 997",
+   "url": "https://www.redbook.com.au/cars/details/2005-porsche-911-carrera-997/spot-itm-267838",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "2007 Porsche 911 Carrera S rear.jpg (TTTNIS)",
+   "url": "https://commons.wikimedia.org/wiki/File:2007_Porsche_911_Carrera_S_rear.jpg",
+   "licence": "CC0",
+   "angles": [
+    "rear right three-quarter (Carrera S)"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "title": "2011 Porsche 911 Carrera S coupe, rear right, 06-07-2025.jpg (MercurySable99)",
+   "url": "https://commons.wikimedia.org/wiki/File:2011_Porsche_911_Carrera_S_coupe,_rear_right,_06-07-2025.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear right three-quarter"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "title": "2011 Porsche 911 (997.2) Carrera 4S Rear.jpg (MrWalkr)",
+   "url": "https://commons.wikimedia.org/wiki/File:2011_Porsche_911_(997.2)_Carrera_4S_Rear.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear left three-quarter (997.2)"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "title": "Porsche 911 Carrera S (997, 2008) (52574909770).jpg (Charles from Port Chester, New York)",
+   "url": "https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_S_(997,_2008)_(52574909770).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "front three-quarter (modified car)"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "unavailable": [
+  "No side elevation, interior, engine or underside photograph with a redistributable licence was used for measurement."
+ ],
+ "assumptions": [
+  "Rear track differs between sources (1534 and 1529 mm); 1534 mm is used.",
+  "Tyre diameters are computed from 235/40 ZR18 and 265/40 ZR18.",
+  "Overhangs are estimated by eye.",
+  "The registration is invented. The badge is a plain shape without the marque emblem."
+ ]
+}

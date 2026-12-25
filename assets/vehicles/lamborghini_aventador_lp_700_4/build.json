@@ -1,0 +1,49 @@
+{
+ "slug": "lamborghini_aventador_lp_700_4",
+ "validator": {
+  "errors": 0,
+  "warnings": 5,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/4/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/7/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/11/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/12/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/20/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3399800,
+   "errors": 0,
+   "triangles": 464960,
+   "uniqueTriangles": 464960,
+   "vertices": 310598,
+   "primitives": 168,
+   "materials": 40,
+   "textures": 10
+  },
+  {
+   "level": 1,
+   "bytes": 1176468,
+   "errors": 0,
+   "triangles": 110010,
+   "uniqueTriangles": 110010,
+   "vertices": 91987,
+   "primitives": 83,
+   "materials": 40,
+   "textures": 10
+  },
+  {
+   "level": 2,
+   "bytes": 579112,
+   "errors": 0,
+   "triangles": 33325,
+   "uniqueTriangles": 33325,
+   "vertices": 36223,
+   "primitives": 83,
+   "materials": 40,
+   "textures": 10
+  }
+ ]
+}

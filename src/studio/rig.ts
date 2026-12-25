@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { BoatRig, type BoatRigMeta } from './boatRig';
+import { RoadRig, type RoadRigMeta } from './roadRig';
 
 export interface Joint {
   id: string;
@@ -37,7 +38,7 @@ export interface Figure {
   approx?: boolean;
 }
 
-export interface VehicleMeta<R = BicycleRigMeta | BoatRigMeta> {
+export interface VehicleMeta<R = BicycleRigMeta | BoatRigMeta | RoadRigMeta> {
   slug: string;
   name: string;
   category: string;
@@ -65,7 +66,7 @@ const X = new THREE.Vector3(1, 0, 0);
 const Y = new THREE.Vector3(0, 1, 0);
 const D2R = Math.PI / 180;
 
-function sample(v: number, c?: [number, number][]) {
+export function sample(v: number, c?: [number, number][]) {
   if (!c) return v;
   const k = Math.max(1, c.findIndex((p) => p[0] >= v));
   const [x0, y0] = c[k - 1];
@@ -347,8 +348,9 @@ export class BicycleRig {
 }
 
 /** Controller registry. A vehicle family gets its controller when its first asset is built, so none ships untested. */
-export function createRig(root: THREE.Object3D, meta: VehicleMeta): BicycleRig | BoatRig {
+export function createRig(root: THREE.Object3D, meta: VehicleMeta): BicycleRig | BoatRig | RoadRig {
   if (meta.rig.type === 'bicycle') return new BicycleRig(root, meta as VehicleMeta<BicycleRigMeta>);
   if (meta.rig.type === 'boat') return new BoatRig(root, meta as VehicleMeta<BoatRigMeta>);
+  if (meta.rig.type === 'road') return new RoadRig(root, meta as VehicleMeta<RoadRigMeta>);
   throw new Error(`No controller for rig type ${(meta.rig as { type: string }).type}`);
 }

@@ -1,0 +1,46 @@
+{
+ "slug": "aston_martin_vanquish",
+ "validator": {
+  "errors": 0,
+  "warnings": 2,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/15/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/16/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3049708,
+   "errors": 0,
+   "triangles": 380433,
+   "uniqueTriangles": 380433,
+   "vertices": 272195,
+   "primitives": 209,
+   "materials": 44,
+   "textures": 9
+  },
+  {
+   "level": 1,
+   "bytes": 1103436,
+   "errors": 0,
+   "triangles": 99357,
+   "uniqueTriangles": 99357,
+   "vertices": 85628,
+   "primitives": 90,
+   "materials": 44,
+   "textures": 9
+  },
+  {
+   "level": 2,
+   "bytes": 564224,
+   "errors": 0,
+   "triangles": 31920,
+   "uniqueTriangles": 31920,
+   "vertices": 34436,
+   "primitives": 90,
+   "materials": 44,
+   "textures": 9
+  }
+ ]
+}

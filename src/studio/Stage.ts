@@ -9,6 +9,7 @@ import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 import { ContactShadow, ENVS, EnvironmentSet, floorTexture, gradientTexture, type EnvId } from './environment';
 import { ConvexGeometry } from 'three/examples/jsm/geometries/ConvexGeometry.js';
 import { BoatRig, type RigSwitch } from './boatRig';
+import type { RoadRig } from './roadRig';
 import { createRig, type BicycleRig, type RigControl, type VehicleMeta } from './rig';
 import { glaze, shelter } from './sea';
 
@@ -154,7 +155,7 @@ export class Stage {
   private catcher: THREE.Mesh;
   private contact: ContactShadow;
   private root: THREE.Object3D | null = null;
-  private rig: BicycleRig | BoatRig | null = null;
+  private rig: BicycleRig | BoatRig | RoadRig | null = null;
   private level = 0;
   private inside = false;
   private swell = 0;
@@ -825,9 +826,9 @@ export class Stage {
     };
     const g = 0.004;
     add(`Length ${mm(b.max.z - b.min.z)}`, V(x - off * 1.7, g, b.min.z), V(x - off * 1.7, g, b.max.z), V(1, 0, 0), 0.2);
-    const w = meta.rig.type === 'bicycle' ? meta.rig.wheels.map((k) => this.root!.getObjectByName(k.node)!.getWorldPosition(new THREE.Vector3())) : [];
+    const w = meta.rig.type === 'bicycle' || meta.rig.type === 'road' ? meta.rig.wheels.map((k) => this.root!.getObjectByName(k.node)!.getWorldPosition(new THREE.Vector3())) : [];
     if (meta.rig.type === 'boat') add(`Draft ${mm(-b.min.y)}`, V(x - off * 0.5, b.min.y, b.min.z), V(x - off * 0.5, 0, b.min.z), V(0, 0, 1));
-    else add(`Wheelbase ${mm(Math.abs(w[0].z - w[1].z))}`, V(x - off * 0.75, g, w[1].z), V(x - off * 0.75, g, w[0].z), V(1, 0, 0));
+    else add(`Wheelbase ${mm(Math.abs(w[0].z - w[w.length - 1].z))}`, V(x - off * 0.75, g, w[w.length - 1].z), V(x - off * 0.75, g, w[0].z), V(1, 0, 0));
     add(`Height ${mm(b.max.y - b.min.y)}`, V(0, b.min.y, b.min.z - off), V(0, b.max.y, b.min.z - off), V(0, 0, 1));
     const wide = this.parts.reduce((m, p) => (Math.abs(p.center.x) > Math.abs(m.center.x) ? p : m), this.parts[0]);
     add(`Width ${mm(b.max.x - b.min.x)}`, V(b.min.x, b.max.y + off * 0.6, wide.center.z), V(b.max.x, b.max.y + off * 0.6, wide.center.z), V(0, 1, 0));

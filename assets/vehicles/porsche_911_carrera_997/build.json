@@ -1,0 +1,46 @@
+{
+ "slug": "porsche_911_carrera_997",
+ "validator": {
+  "errors": 0,
+  "warnings": 2,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/16/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/17/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3158580,
+   "errors": 0,
+   "triangles": 405254,
+   "uniqueTriangles": 405254,
+   "vertices": 272047,
+   "primitives": 180,
+   "materials": 41,
+   "textures": 13
+  },
+  {
+   "level": 1,
+   "bytes": 1096612,
+   "errors": 0,
+   "triangles": 98978,
+   "uniqueTriangles": 98978,
+   "vertices": 80203,
+   "primitives": 77,
+   "materials": 41,
+   "textures": 13
+  },
+  {
+   "level": 2,
+   "bytes": 536320,
+   "errors": 0,
+   "triangles": 29062,
+   "uniqueTriangles": 29062,
+   "vertices": 29888,
+   "primitives": 77,
+   "materials": 41,
+   "textures": 13
+  }
+ ]
+}

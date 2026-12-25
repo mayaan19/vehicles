@@ -1,0 +1,82 @@
+{
+ "vehicle": "Ferrari 458 Italia",
+ "reference": "2009 Ferrari 458 Italia, left-hand drive, Rosso Corsa, five-spoke forged wheels",
+ "sources": [
+  {
+   "title": "Ferrari.com: Ferrari 458 Italia (2009)",
+   "url": "https://www.ferrari.com/en-EN/auto/458-italia",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "CarsUK: Ferrari 458 Italia press data (tracks, brakes)",
+   "url": "https://www.carsuk.net/ferrari-458-italia-launches-at-frankfurt/",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "Rosso Automobili: 458 Italia specifications",
+   "url": "https://rossoautomobili.com/blogs/ferrari-models/ferrari-458-italia",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "low"
+  },
+  {
+   "title": "Ferrari 458 Italia berlinetta - port profile.jpg (Bill Abbott)",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_458_Italia_berlinetta_-_port_profile.jpg",
+   "licence": "CC BY-SA 2.0",
+   "angles": [
+    "left side, used for the camera solve"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "MZ200 DSC0921.JPG (Wistula)",
+   "url": "https://commons.wikimedia.org/wiki/File:MZ200_DSC0921.JPG",
+   "licence": "CC BY 3.0",
+   "angles": [
+    "left side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "' 10 - ITALY - Ferrari 458 Italia rossa a Milano 03-V2.jpg (Andrea Pavanello)",
+   "url": "https://commons.wikimedia.org/wiki/File:%27_10_-_ITALY_-_Ferrari_458_Italia_rossa_a_Milano_03-V2.jpg",
+   "licence": "CC BY-SA 3.0 it",
+   "angles": [
+    "right side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Ferrari 458 Italia in London dealership.jpg (Daytonaman955)",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_458_Italia_in_London_dealership.jpg",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "front right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Ferrari Italia - Flickr - Supermac1961.jpg (Supermac1961 from CHAFFORD HUNDRED, England)",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_Italia_-_Flickr_-_Supermac1961.jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "left side"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "unavailable": [
+  "No licensed interior, engine or underside photograph was retrieved."
+ ],
+ "assumptions": [
+  "Tyre diameters are computed from the published sizes 235/35 ZR20 and 295/35 ZR20.",
+  "Tracks differ between sources (1672/1606 and 1680/1610 mm); the press-release figures are used.",
+  "Overhangs are read from the side photograph with a 14 px fit error in 1280.",
+  "Engine, cabin and underside layouts follow the written specification and are not dimensioned in any source found.",
+  "The registration is invented. Badges are plain shapes without the marque emblem."
+ ]
+}

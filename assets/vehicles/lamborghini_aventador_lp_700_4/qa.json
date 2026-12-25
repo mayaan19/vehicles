@@ -1,0 +1,143 @@
+{
+ "pass": true,
+ "rows": [
+  {
+   "label": "Overall length",
+   "published": "4780 mm",
+   "value": 4780,
+   "unit": "mm",
+   "model": 4771.1,
+   "deviation": -8.9,
+   "tolerance": 15,
+   "pass": true
+  },
+  {
+   "label": "Overall width",
+   "published": "2030 mm",
+   "value": 2030,
+   "unit": "mm",
+   "model": 2026.8,
+   "deviation": -3.2,
+   "tolerance": 12,
+   "pass": true
+  },
+  {
+   "label": "Overall height",
+   "published": "1136 mm",
+   "value": 1136,
+   "unit": "mm",
+   "model": 1136,
+   "deviation": 0,
+   "tolerance": 12,
+   "pass": true
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2700 mm",
+   "value": 2700,
+   "unit": "mm",
+   "model": 2700.1,
+   "deviation": 0.1,
+   "tolerance": 4,
+   "pass": true
+  },
+  {
+   "label": "Front track",
+   "published": "1720 mm",
+   "value": 1720,
+   "unit": "mm",
+   "model": 1720,
+   "deviation": 0,
+   "tolerance": 5,
+   "pass": true
+  },
+  {
+   "label": "Rear track",
+   "published": "1700 mm",
+   "value": 1700,
+   "unit": "mm",
+   "model": 1700,
+   "deviation": 0,
+   "tolerance": 5,
+   "pass": true
+  },
+  {
+   "label": "Front brake disc",
+   "published": "400 mm",
+   "value": 400,
+   "unit": "mm",
+   "model": 400,
+   "deviation": 0,
+   "tolerance": 3,
+   "pass": true
+  },
+  {
+   "label": "Tyre diameter",
+   "published": "661.1 mm",
+   "value": 661.1,
+   "unit": "mm",
+   "model": 661.1,
+   "deviation": 0,
+   "tolerance": 8,
+   "pass": true
+  },
+  {
+   "label": "Rear tyre diameter",
+   "published": "709 mm",
+   "value": 709,
+   "unit": "mm",
+   "model": 709,
+   "deviation": 0,
+   "tolerance": 8,
+   "pass": true
+  }
+ ],
+ "tech": [
+  {
+   "label": "Every rig pivot exists",
+   "pass": true,
+   "detail": "11 pivots"
+  },
+  {
+   "label": "Body mesh is unique in the library",
+   "pass": true,
+   "detail": "127d1635988c064a"
+  },
+  {
+   "label": "Engine is modelled",
+   "pass": true,
+   "detail": "14 parts"
+  },
+  {
+   "label": "Interior is furnished",
+   "pass": true,
+   "detail": "34 parts"
+  },
+  {
+   "label": "Tyres rest on the ground plane",
+   "pass": true,
+   "detail": "lowest point 0.0 mm"
+  },
+  {
+   "label": "Centred left to right",
+   "pass": true,
+   "detail": "4 mm off centre"
+  },
+  {
+   "label": "Every mesh is named",
+   "pass": true,
+   "detail": "168 meshes"
+  },
+  {
+   "label": "No Khronos validator errors at any detail level",
+   "pass": true,
+   "detail": "3 files"
+  }
+ ],
+ "evidence": {
+  "interior": 34,
+  "engine": 14,
+  "pivots": 11,
+  "bodyHash": "127d1635988c064a"
+ }
+}

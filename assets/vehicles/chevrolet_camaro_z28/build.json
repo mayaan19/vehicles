@@ -1,0 +1,46 @@
+{
+ "slug": "chevrolet_camaro_z28",
+ "validator": {
+  "errors": 0,
+  "warnings": 2,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/14/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/18/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3366968,
+   "errors": 0,
+   "triangles": 408686,
+   "uniqueTriangles": 408686,
+   "vertices": 289951,
+   "primitives": 217,
+   "materials": 49,
+   "textures": 17
+  },
+  {
+   "level": 1,
+   "bytes": 1177728,
+   "errors": 0,
+   "triangles": 100968,
+   "uniqueTriangles": 100968,
+   "vertices": 84730,
+   "primitives": 85,
+   "materials": 49,
+   "textures": 17
+  },
+  {
+   "level": 2,
+   "bytes": 599276,
+   "errors": 0,
+   "triangles": 32144,
+   "uniqueTriangles": 32144,
+   "vertices": 33572,
+   "primitives": 85,
+   "materials": 49,
+   "textures": 17
+  }
+ ]
+}

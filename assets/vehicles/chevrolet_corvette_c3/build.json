@@ -1,0 +1,43 @@
+{
+ "slug": "chevrolet_corvette_c3",
+ "validator": {
+  "errors": 0,
+  "warnings": 0,
+  "messages": []
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 2806392,
+   "errors": 0,
+   "triangles": 340149,
+   "uniqueTriangles": 340149,
+   "vertices": 244539,
+   "primitives": 210,
+   "materials": 46,
+   "textures": 14
+  },
+  {
+   "level": 1,
+   "bytes": 1062796,
+   "errors": 0,
+   "triangles": 89271,
+   "uniqueTriangles": 89271,
+   "vertices": 77389,
+   "primitives": 89,
+   "materials": 46,
+   "textures": 14
+  },
+  {
+   "level": 2,
+   "bytes": 569040,
+   "errors": 0,
+   "triangles": 30080,
+   "uniqueTriangles": 30080,
+   "vertices": 32047,
+   "primitives": 89,
+   "materials": 46,
+   "textures": 14
+  }
+ ]
+}

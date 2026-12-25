@@ -1,0 +1,185 @@
+{
+ "reference": "2011 Lamborghini Aventador LP 700-4 coupe, orange with black wheels",
+ "why": "The inventory names the exact version. The orange launch-colour car is shown with its doors open in a licensed photograph.",
+ "visualReview": "",
+ "sources": [
+  {
+   "title": "Lamborghini Aventador LP 700-4 technical specifications (factory sheet)",
+   "url": "https://pdfcoffee.com/lamborghini-aventador-lp-700-4-technical-specifications-pdf-free.html",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "LamboCars: Aventador LP700-4 specifications",
+   "url": "https://www.lambocars.com/aventador-lp700-4-2/",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "auto-data.net: Aventador LP 700-4",
+   "url": "https://www.auto-data.net/en/lamborghini-aventador-lp-700-4-coupe-6.5-v12-700hp-4wd-17484",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Lamborghini Aventador LP 700-4 - Flickr - Alexandre Prévot (13).jpg (Alexandre Prévot from Nancy, France)",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP_700-4_-_Flickr_-_Alexandre_Pr%C3%A9vot_(13).jpg",
+   "licence": "CC BY-SA 2.0",
+   "angles": [
+    "front right three-quarter, doors open"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Lamborghini Aventador LP 700-4.jpg (Alexandre Prevot)",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP_700-4.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear, from above"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Lamborghini Aventador LP 700-4 (9223230797).jpg (Alexandre Prévot from Nancy, France)",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP_700-4_(9223230797).jpg",
+   "licence": "CC BY-SA 2.0",
+   "angles": [
+    "rear"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Lamborghini Aventador LP 700-4 (9226013176).jpg (Alexandre Prévot from Nancy, France)",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP_700-4_(9226013176).jpg",
+   "licence": "CC BY-SA 2.0",
+   "angles": [
+    "front right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Lamborghini Aventador LP 700-4 (3).jpg (Alexandre Prevot)",
+   "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_LP_700-4_(3).jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "assumptions": [
+  "Tyre diameters are computed from 255/35 ZR19 and 335/30 ZR20. The rear carcass is drawn 330 mm wide so it stays inside the published body width.",
+  "Overhangs are read from three-quarter photographs.",
+  "The registration is invented. Badges are plain shapes without the marque emblem."
+ ],
+ "unavailable": [
+  "No side elevation with a redistributable licence was found, so proportions were compared by eye.",
+  "No licensed interior, engine or underside photograph was retrieved."
+ ],
+ "published": [
+  {
+   "label": "Overall length",
+   "published": "4780 mm",
+   "value": 4780,
+   "tol": 15,
+   "measure": {
+    "type": "size",
+    "match": ".",
+    "k": 2
+   }
+  },
+  {
+   "label": "Overall width",
+   "published": "2030 mm",
+   "value": 2030,
+   "tol": 12,
+   "measure": {
+    "type": "size",
+    "match": "^(body|door_skin)",
+    "k": 0
+   }
+  },
+  {
+   "label": "Overall height",
+   "published": "1136 mm",
+   "value": 1136,
+   "tol": 12,
+   "measure": {
+    "type": "top",
+    "match": "^body"
+   }
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2700 mm",
+   "value": 2700,
+   "tol": 4,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_RL"
+   }
+  },
+  {
+   "label": "Front track",
+   "published": "1720 mm",
+   "value": 1720,
+   "tol": 5,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_FR"
+   }
+  },
+  {
+   "label": "Rear track",
+   "published": "1700 mm",
+   "value": 1700,
+   "tol": 5,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_RL",
+    "b": "wheel_RR"
+   }
+  },
+  {
+   "label": "Front brake disc",
+   "published": "400 mm",
+   "value": 400,
+   "tol": 3,
+   "measure": {
+    "type": "diameter",
+    "match": "^front_disc_L"
+   }
+  },
+  {
+   "label": "Tyre diameter",
+   "published": "661.1 mm",
+   "value": 661.1,
+   "tol": 8,
+   "measure": {
+    "type": "diameter",
+    "match": "^tyre_tread_FL"
+   }
+  },
+  {
+   "label": "Rear tyre diameter",
+   "published": "709 mm",
+   "value": 709,
+   "tol": 8,
+   "measure": {
+    "type": "diameter",
+    "match": "^tyre_tread_RL"
+   }
+  }
+ ],
+ "images": 5,
+ "rigTested": true,
+ "evidence": {
+  "interior": "^(seat_|rear_seat|dash_|cabin_|steering_|gear_|pedals|door_card|door_pull|mirror_interior|handbrake|console)",
+  "engine": "^engine_"
+ }
+}

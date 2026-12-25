@@ -1,0 +1,188 @@
+{
+ "reference": "1964 Aston Martin DB5 saloon, right-hand drive, 4.0 litre triple-SU engine, Silver Birch",
+ "why": "The standard steel-platform Superleggera saloon is the car the name means, and Silver Birch is its best documented colour.",
+ "visualReview": "Reviewed in the studio viewer (front, rear, side, both three-quarter views, open panels, cabin, engine bay, underside) against the licensed photographs. The first draft had a soft tail, a protruding headlamp recess and floor corners outside the body; all three were corrected, as were LOD streaks on the rear quarter, floating wipers and wheel housings that showed past the front wings. Remaining differences: the shut line of the bonnet is less visible than on the car, the underside is open between the floor and both bumpers, and section heights carry the 20 to 30 mm uncertainty of the photo fit.",
+ "sources": [
+  {
+   "title": "Carfolio: 1963 Aston Martin DB5 specification",
+   "url": "https://www.carfolio.com/aston-martin-db5-33594",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "carspector.com: Aston Martin DB5 (1963) technical specifications",
+   "url": "https://carspector.com/car/aston_martin/020409/",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Wikipedia: Aston Martin DB5",
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_DB5",
+   "licence": "CC BY-SA 4.0",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Aston Martin DB5 1965 side view Kip C. Cyprus.png (BOB.ALLEN.PHOTOGRAPHY)",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_1965_side_view_Kip_C._Cyprus.png",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "front left three-quarter, used for the camera solve"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Aston Martin, Techno-Classica 2018, Essen (IMG 9411).jpg (Matti Blume)",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston_Martin,_Techno-Classica_2018,_Essen_(IMG_9411).jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Aston Martin DB5 LC25.jpg (MrWalkr)",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_LC25.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "front left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1963 Aston Martin DB5 Sports 1.jpg (Calreyn88)",
+   "url": "https://commons.wikimedia.org/wiki/File:1963_Aston_Martin_DB5_Sports_1.jpg",
+   "licence": "CC0",
+   "angles": [
+    "rear right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1965 Aston Martin DB5 dash-2.jpg (Herranderssvensson)",
+   "url": "https://commons.wikimedia.org/wiki/File:1965_Aston_Martin_DB5_dash-2.jpg",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "dashboard"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1965 Aston Martin DB5 dash.jpg (Herranderssvensson)",
+   "url": "https://commons.wikimedia.org/wiki/File:1965_Aston_Martin_DB5_dash.jpg",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "dashboard"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "assumptions": [
+  "Published height varies between sources (1321, 1340 and 1346 mm); 1346 mm is used.",
+  "Front and rear overhang are not published. The 4572 mm length is split 820 mm front and 1263 mm rear from the solved photograph.",
+  "Tyre diameter of 686 mm is the nominal size of a 6.70-15 crossply; the source gives only the size code.",
+  "Body section heights are read from photographs with a fit error of 14 px in 1280, roughly 20 to 30 mm on the car.",
+  "Engine ancillaries follow the published specification (three SU HD8 carburettors). Their exact positions are not dimensioned in any source found.",
+  "The registration is invented."
+ ],
+ "unavailable": [
+  "No factory body drawing or true side elevation with a redistributable licence was found.",
+  "Underside: no photograph found; the platform, axle and exhaust follow the written specification.",
+  "Engine bay: no licensed photograph found."
+ ],
+ "published": [
+  {
+   "label": "Overall length",
+   "published": "4572 mm",
+   "value": 4572,
+   "tol": 15,
+   "measure": {
+    "type": "size",
+    "match": ".",
+    "k": 2
+   }
+  },
+  {
+   "label": "Overall width",
+   "published": "1676 mm",
+   "value": 1676,
+   "tol": 12,
+   "measure": {
+    "type": "size",
+    "match": "^(body|door_skin|bumper)",
+    "k": 0
+   }
+  },
+  {
+   "label": "Overall height",
+   "published": "1346 mm",
+   "value": 1346,
+   "tol": 12,
+   "measure": {
+    "type": "top",
+    "match": "^body"
+   }
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2489 mm",
+   "value": 2489,
+   "tol": 4,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_RL"
+   }
+  },
+  {
+   "label": "Front track",
+   "published": "1372 mm",
+   "value": 1372,
+   "tol": 5,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_FR"
+   }
+  },
+  {
+   "label": "Rear track",
+   "published": "1359 mm",
+   "value": 1359,
+   "tol": 5,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_RL",
+    "b": "wheel_RR"
+   }
+  },
+  {
+   "label": "Tyre diameter",
+   "published": "686 mm",
+   "value": 686,
+   "tol": 8,
+   "measure": {
+    "type": "diameter",
+    "match": "^tyre_tread_FL"
+   }
+  },
+  {
+   "label": "Front brake disc",
+   "published": "292 mm",
+   "value": 292,
+   "tol": 3,
+   "measure": {
+    "type": "diameter",
+    "match": "^front_disc_L"
+   }
+  }
+ ],
+ "images": 6,
+ "rigTested": true,
+ "evidence": {
+  "interior": "^(seat_|rear_seat|dash_|cabin_|steering_|gear_|pedals|door_card|door_pull|mirror_interior|handbrake|console)",
+  "engine": "^engine_"
+ }
+}

@@ -62,14 +62,30 @@ for (const slug of process.argv.slice(2)) {
       ...(dossier.evidence?.interior ? [{ label: 'Interior is furnished', pass: ev.interior >= 12, detail: `${ev.interior} parts` }] : []),
     ];
   }
+  // Road vehicles and aircraft: extra checks on top of the common ones. Counts come from named meshes in the export.
+  let roadTech = [];
+  if (!boat && dossier.evidence) {
+    const has = (re) => (re ? names.filter((n) => new RegExp(re).test(n)).length : 0), r = veh.rig, cabin = dossier.evidence.interior !== null;
+    ev.interior = has(dossier.evidence.interior); ev.engine = has(dossier.evidence.engine);
+    const pivots = [...(r.wheels ?? []).map((w) => w.node), ...(r.steer?.nodes ?? []), ...(r.steer?.wheel ? [r.steer.wheel] : []), ...(r.rotors ?? []).map((w) => w.node), ...(r.joints ?? []).flatMap((j) => [j.node, ...(j.drives ?? []).map((d) => d.node)])], missing = pivots.filter((n) => !nodes[n]); ev.pivots = pivots.length;
+    const hash = crypto.createHash('sha1'); for (const n of doc.getRoot().listNodes()) if (n.getMesh() && /^(body|fuselage)/.test(n.getName())) for (const p of n.getMesh().listPrimitives()) hash.update(Buffer.from(Int16Array.from(Array.from(p.getAttribute('POSITION').getArray()), (v) => Math.round(v * 500)).buffer)); ev.bodyHash = hash.digest('hex').slice(0, 16);
+    const twins = fs.readdirSync(path.join(root, 'assets/vehicles')).filter((s) => s !== slug && fs.existsSync(path.join(root, 'assets/vehicles', s, 'qa.json')) && JSON.parse(fs.readFileSync(path.join(root, 'assets/vehicles', s, 'qa.json'), 'utf8')).evidence?.bodyHash === ev.bodyHash);
+    roadTech = [
+      { label: 'Every rig pivot exists', pass: pivots.length > 0 && !missing.length, detail: missing.length ? `missing ${missing.join(', ')}` : `${pivots.length} pivots` },
+      { label: 'Body mesh is unique in the library', pass: !twins.length, detail: twins.length ? `same as ${twins.join(', ')}` : ev.bodyHash },
+      { label: 'Engine is modelled', pass: ev.engine >= 6, detail: `${ev.engine} parts` },
+      ...(cabin ? [{ label: 'Interior is furnished', pass: ev.interior >= 12, detail: `${ev.interior} parts` }] : []),
+    ];
+  }
   const tech = [
     ...boatTech,
+    ...roadTech,
     ...(boat ? [] : [{ label: 'Tyres rest on the ground plane', pass: touch < 2, detail: `lowest point ${(b.lo[1] * 1000).toFixed(1)} mm` },
     { label: 'Centred left to right', pass: Math.abs(b.lo[0] + b.hi[0]) < 0.06, detail: `${((b.lo[0] + b.hi[0]) * 500).toFixed(0)} mm off centre` }]),
     { label: 'Every mesh is named', pass: names.every(Boolean), detail: `${names.length} meshes` },
     { label: 'No Khronos validator errors at any detail level', pass: JSON.parse(fs.readFileSync(path.join(dir, 'build.json'), 'utf8')).lods.every((l) => l.errors === 0), detail: '3 files' },
   ];
   const pass = rows.every((r) => r.pass) && tech.every((t) => t.pass);
-  fs.writeFileSync(path.join(dir, 'qa.json'), JSON.stringify({ pass, rows, tech, ...(boat ? { evidence: ev } : {}) }, null, 1));
+  fs.writeFileSync(path.join(dir, 'qa.json'), JSON.stringify({ pass, rows, tech, ...(boat || roadTech.length ? { evidence: ev } : {}) }, null, 1));
   console.log(slug, pass ? 'PASS' : 'FAIL'); for (const r of rows) console.log(`  ${r.pass ? 'ok ' : 'BAD'} ${r.label.padEnd(26)} published ${String(r.value).padStart(7)}  model ${String(r.model).padStart(7)}  (${r.deviation > 0 ? '+' : ''}${r.deviation}) tol ${r.tolerance}`); for (const t of tech) console.log(`  ${t.pass ? 'ok ' : 'BAD'} ${t.label}: ${t.detail}`);
 }

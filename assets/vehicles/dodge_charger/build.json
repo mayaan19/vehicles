@@ -1,0 +1,46 @@
+{
+ "slug": "dodge_charger",
+ "validator": {
+  "errors": 0,
+  "warnings": 2,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/6/primitives/0/material",
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/17/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3595512,
+   "errors": 0,
+   "triangles": 439274,
+   "uniqueTriangles": 439274,
+   "vertices": 314863,
+   "primitives": 231,
+   "materials": 44,
+   "textures": 15
+  },
+  {
+   "level": 1,
+   "bytes": 1201340,
+   "errors": 0,
+   "triangles": 104118,
+   "uniqueTriangles": 104118,
+   "vertices": 87858,
+   "primitives": 87,
+   "materials": 44,
+   "textures": 15
+  },
+  {
+   "level": 2,
+   "bytes": 590292,
+   "errors": 0,
+   "triangles": 31912,
+   "uniqueTriangles": 31912,
+   "vertices": 33762,
+   "primitives": 87,
+   "materials": 44,
+   "textures": 15
+  }
+ ]
+}

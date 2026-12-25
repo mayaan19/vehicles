@@ -1,0 +1,43 @@
+{
+ "slug": "aston_martin_db5",
+ "validator": {
+  "errors": 0,
+  "warnings": 0,
+  "messages": []
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3614944,
+   "errors": 0,
+   "triangles": 432009,
+   "uniqueTriangles": 432009,
+   "vertices": 345944,
+   "primitives": 216,
+   "materials": 45,
+   "textures": 15
+  },
+  {
+   "level": 1,
+   "bytes": 1424508,
+   "errors": 0,
+   "triangles": 129790,
+   "uniqueTriangles": 129790,
+   "vertices": 130911,
+   "primitives": 80,
+   "materials": 45,
+   "textures": 15
+  },
+  {
+   "level": 2,
+   "bytes": 829728,
+   "errors": 0,
+   "triangles": 55698,
+   "uniqueTriangles": 55698,
+   "vertices": 74288,
+   "primitives": 80,
+   "materials": 45,
+   "textures": 15
+  }
+ ]
+}

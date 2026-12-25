@@ -1,0 +1,185 @@
+{
+ "reference": "Aston Martin V12 Vanquish, first generation (2001-2007), right-hand drive, 5.9 litre V12",
+ "why": "data/choices.json names the first-generation V12 Vanquish. Its Vanquish S photographs are used for shapes both versions share.",
+ "visualReview": "Reviewed in the studio viewer against front, rear and three-quarter photographs. Corrected after review: tail lamps that smeared along the flank, tailpipes and diffuser hanging below the bumper, floating wipers. Remaining differences: the camera solve for this car was weak (few usable points), so proportions were judged by eye; the tail is slightly squarer and the sill scallop shallower than on the car; the underside is open ahead of the front axle.",
+ "sources": [
+  {
+   "title": "Aston Martin Club: Vanquish I specification",
+   "url": "https://en.aston-martin-club.com/model/aston-martin-vanquish-i-11",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "Cars Addiction: 2000 Aston Martin V12 Vanquish",
+   "url": "https://www.carsaddiction.com/en/specs/aston-martin/2000-aston-martin-v12-vanquish",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Wikipedia: Aston Martin Vanquish",
+   "url": "https://en.wikipedia.org/wiki/Aston_Martin_Vanquish",
+   "licence": "CC BY-SA 4.0",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "2005 Aston Martin Vanquish S 3.jpg (Calreyn88)",
+   "url": "https://commons.wikimedia.org/wiki/File:2005_Aston_Martin_Vanquish_S_3.jpg",
+   "licence": "CC BY 4.0",
+   "angles": [
+    "front right three-quarter, used for the camera solve"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Aston Martin Vanquish S (2005) (53765408987).jpg (Charles from Port Chester, New York)",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Vanquish_S_(2005)_(53765408987).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "rear left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Aston-martin-v12-vanquish-2005.jpg (The original uploader was Hansjorn at Danish Wikipedia.)",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston-martin-v12-vanquish-2005.jpg",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "front"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "2005 Aston Martin Vanquish S 2.jpg (Calreyn88)",
+   "url": "https://commons.wikimedia.org/wiki/File:2005_Aston_Martin_Vanquish_S_2.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Aston Martin Vanquish S (2005) (52227521483).jpg (Charles from Port Chester, New York)",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston_Martin_Vanquish_S_(2005)_(52227521483).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "rear right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Aston Martin, Techno-Classica 2018, Essen (IMG 9402).jpg (Matti Blume)",
+   "url": "https://commons.wikimedia.org/wiki/File:Aston_Martin,_Techno-Classica_2018,_Essen_(IMG_9402).jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "interior"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "assumptions": [
+  "Rear track was not found in a published source and is modelled at 1570 mm.",
+  "Overhangs are not published; the 4665 mm length is split from photographs.",
+  "Tyre diameters are computed from the published sizes 255/40 ZR19 and 285/40 ZR19.",
+  "The front chin follows the standard car, but most photographs show the Vanquish S.",
+  "The registration is invented."
+ ],
+ "unavailable": [
+  "No side elevation with a redistributable licence was found.",
+  "Engine bay and underside: no licensed photograph found; layout follows the written specification."
+ ],
+ "published": [
+  {
+   "label": "Overall length",
+   "published": "4665 mm",
+   "value": 4665,
+   "tol": 15,
+   "measure": {
+    "type": "size",
+    "match": ".",
+    "k": 2
+   }
+  },
+  {
+   "label": "Overall width",
+   "published": "1923 mm",
+   "value": 1923,
+   "tol": 12,
+   "measure": {
+    "type": "size",
+    "match": "^(body|door_skin|bumper)",
+    "k": 0
+   }
+  },
+  {
+   "label": "Overall height",
+   "published": "1318 mm",
+   "value": 1318,
+   "tol": 12,
+   "measure": {
+    "type": "top",
+    "match": "^body"
+   }
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2690 mm",
+   "value": 2690,
+   "tol": 4,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_RL"
+   }
+  },
+  {
+   "label": "Front track",
+   "published": "1572 mm",
+   "value": 1572,
+   "tol": 5,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_FR"
+   }
+  },
+  {
+   "label": "Front brake disc",
+   "published": "355 mm",
+   "value": 355,
+   "tol": 3,
+   "measure": {
+    "type": "diameter",
+    "match": "^front_disc_L"
+   }
+  },
+  {
+   "label": "Tyre diameter",
+   "published": "686.6 mm",
+   "value": 686.6,
+   "tol": 8,
+   "measure": {
+    "type": "diameter",
+    "match": "^tyre_tread_FL"
+   }
+  },
+  {
+   "label": "Rear tyre diameter",
+   "published": "710.6 mm",
+   "value": 710.6,
+   "tol": 8,
+   "measure": {
+    "type": "diameter",
+    "match": "^tyre_tread_RL"
+   }
+  }
+ ],
+ "images": 6,
+ "rigTested": true,
+ "evidence": {
+  "interior": "^(seat_|rear_seat|dash_|cabin_|steering_|gear_|pedals|door_card|door_pull|mirror_interior|handbrake|console)",
+  "engine": "^engine_"
+ }
+}

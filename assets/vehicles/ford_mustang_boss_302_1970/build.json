@@ -1,0 +1,45 @@
+{
+ "slug": "ford_mustang_boss_302_1970",
+ "validator": {
+  "errors": 0,
+  "warnings": 1,
+  "messages": [
+   "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE /meshes/17/primitives/0/material"
+  ]
+ },
+ "lods": [
+  {
+   "level": 0,
+   "bytes": 3300088,
+   "errors": 0,
+   "triangles": 407190,
+   "uniqueTriangles": 407190,
+   "vertices": 286834,
+   "primitives": 219,
+   "materials": 42,
+   "textures": 13
+  },
+  {
+   "level": 1,
+   "bytes": 1105224,
+   "errors": 0,
+   "triangles": 98968,
+   "uniqueTriangles": 98968,
+   "vertices": 83272,
+   "primitives": 82,
+   "materials": 42,
+   "textures": 13
+  },
+  {
+   "level": 2,
+   "bytes": 558776,
+   "errors": 0,
+   "triangles": 30984,
+   "uniqueTriangles": 30984,
+   "vertices": 33226,
+   "primitives": 82,
+   "materials": 42,
+   "textures": 13
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "reference": "1969 Dodge Charger R/T, 440 Magnum, TorqueFlite, black with black vinyl roof and white tail stripe",
+ "why": "data/choices.json names the 1969 Charger R/T. Both main reference photographs show the same car.",
+ "visualReview": "Reviewed in the studio viewer against the front and rear three-quarter photographs of one car; the solved camera overlay fits to 8 px in 1280. Corrected after review: overall length (27 mm over), tailpipes that pointed at the road, a tail stripe that broke through the deck lid, and a gearbox bell that showed in the cabin. Remaining differences: the grille doors sit slightly proud of the fixed grille, the door scallops are painted shapes and not pressed recesses, and the underside is open around the bumpers.",
+ "sources": [
+  {
+   "title": "Wikipedia: Dodge Charger (1966), second generation table",
+   "url": "https://en.wikipedia.org/wiki/Dodge_Charger_(1966)",
+   "licence": "CC BY-SA 4.0",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "automobile-catalog.com: 1969 Dodge Charger R/T full range specs",
+   "url": "https://www.automobile-catalog.com/make/dodge/charger_2gen/charger_2gen_r_t/1969.html",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "Hemmings: 1969 Dodge Charger R/T",
+   "url": "https://www.hemmings.com/stories/1969-dodge-charger-r-t/",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "1969 Dodge Charger R-T, front right (2022 Ellwood City Fall Fest & Car Cruise).jpg (MercurySable99)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T,_front_right_(2022_Ellwood_City_Fall_Fest_%26_Car_Cruise).jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "front right three-quarter, used for the camera solve"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Dodge Charger R-T, rear left (2022 Ellwood City Fall Fest & Car Cruise).jpg (MercurySable99)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T,_rear_left_(2022_Ellwood_City_Fall_Fest_%26_Car_Cruise).jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Dodge Charger R-T 440 (16119776420).jpg (Jeremy from Sydney, Australia)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T_440_(16119776420).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "front grille detail"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Dodge Charger R-T (17008384175).jpg (Jeremy from Sydney, Australia)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T_(17008384175).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "rear right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Dodge Charger R-T (17086583778).jpg (Jeremy from Sydney, Australia)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T_(17086583778).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "front with engine bay"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Dodge Charger R-T (16820628788).jpg (Jeremy from Sydney, Australia)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T_(16820628788).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "buttress and fuel cap"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "assumptions": [
+  "Track widths were not found in the sources read. 1516 and 1504 mm are modelled and not checked.",
+  "F70-15 tyre diameter is not published in the sources; 670 mm is used and not checked.",
+  "Overhangs are read from the photographs.",
+  "The registration is invented."
+ ],
+ "unavailable": [
+  "No side elevation with a redistributable licence was found.",
+  "No licensed interior or underside photograph was retrieved."
+ ],
+ "published": [
+  {
+   "label": "Overall length",
+   "published": "5283 mm",
+   "value": 5283,
+   "tol": 15,
+   "measure": {
+    "type": "size",
+    "match": ".",
+    "k": 2
+   }
+  },
+  {
+   "label": "Overall width",
+   "published": "1948 mm",
+   "value": 1948,
+   "tol": 12,
+   "measure": {
+    "type": "size",
+    "match": "^(body|door_skin)",
+    "k": 0
+   }
+  },
+  {
+   "label": "Overall height",
+   "published": "1351 mm",
+   "value": 1351,
+   "tol": 12,
+   "measure": {
+    "type": "top",
+    "match": "^body"
+   }
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2972 mm",
+   "value": 2972,
+   "tol": 4,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_RL"
+   }
+  }
+ ],
+ "images": 6,
+ "rigTested": true,
+ "evidence": {
+  "interior": "^(seat_|rear_seat|dash_|cabin_|steering_|gear_|pedals|door_card|door_pull|mirror_interior|handbrake|console)",
+  "engine": "^engine_"
+ }
+}

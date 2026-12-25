@@ -4,6 +4,7 @@ import { builds, dossiers, photoUrl, reports, saveModel, type Entry } from '../d
 import type { Snapshot, Stage } from '../studio/Stage';
 import { cn } from '../utils/cn';
 import { BoatRows, BoatTab } from './BoatPanel';
+import { RoadTab } from './RoadPanel';
 
 export type Tab = 'vehicles' | 'rig' | 'parts' | 'spec' | 'check';
 export const TABS: { id: Tab; label: string }[] = [
@@ -53,6 +54,7 @@ export const Button = ({ children, onClick, solid }: { children: ReactNode; onCl
 );
 
 function RigTab({ snap, stage }: { snap: Snapshot; stage: Stage }) {
+  if (snap.meta?.rig.type === 'road') return <RoadTab snap={snap} stage={stage} />;
   if (snap.meta?.rig.type !== 'bicycle') return <BoatTab snap={snap} stage={stage} />;
   const riding = snap.controls.find((c) => c.id === 'speed')?.value ?? 0;
   const fixed = snap.meta.rig.crank.fixed;

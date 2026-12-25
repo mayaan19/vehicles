@@ -1,0 +1,187 @@
+{
+ "reference": "2011 Ford Crown Victoria Police Interceptor (P71), black-and-white patrol livery, light bar, push bumper and partition",
+ "why": "2011 is the last and best documented year. The livery and lettering are invented so no real agency is shown.",
+ "visualReview": "",
+ "sources": [
+  {
+   "title": "JD Power: 2011 Ford Crown Victoria Police Interceptor specifications",
+   "url": "https://www.jdpower.com/cars/2011/ford/crown-victoria-v8/sedan-4d-police-interceptor/specs",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "Andy Mohr dealer data sheet, 2011 Police Interceptor (rotor sizes)",
+   "url": "https://www.andymohr.com/used-Avon-2011-Ford-Crown+Victoria-Police+Interceptor-2FABP7BV8BX110696",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "1998 Ford Crown Victoria P71.jpg (Mohammed Hamad)",
+   "url": "https://commons.wikimedia.org/wiki/File:1998_Ford_Crown_Victoria_P71.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "front left three-quarter, black and white (1998 car)"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "title": "Ford Crown Vic P71 side front.jpg (Mohammed Hamad)",
+   "url": "https://commons.wikimedia.org/wiki/File:Ford_Crown_Vic_P71_side_front.jpg",
+   "licence": "CC0",
+   "angles": [
+    "left side, black and white"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "title": "Cambridge MA Police Cruiser (2009) new1.jpg (CaribDigita)",
+   "url": "https://commons.wikimedia.org/wiki/File:Cambridge_MA_Police_Cruiser_(2009)_new1.jpg",
+   "licence": "Public domain",
+   "angles": [
+    "left side"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "title": "Cambridge MA Police Cruiser (2009) new2.jpg (CaribDigita)",
+   "url": "https://commons.wikimedia.org/wiki/File:Cambridge_MA_Police_Cruiser_(2009)_new2.jpg",
+   "licence": "Public domain",
+   "angles": [
+    "front left three-quarter"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "title": "Willimantic police car side view.gk.jpg (Grendelkhan)",
+   "url": "https://commons.wikimedia.org/wiki/File:Willimantic_police_car_side_view.gk.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "left side and rear"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "title": "Inside of a Cop Car (3241206987).jpg (Jason Carter from Quebec, Quebec, Canada)",
+   "url": "https://commons.wikimedia.org/wiki/File:Inside_of_a_Cop_Car_(3241206987).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "interior"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "title": "LAPD West Valley Cruiser.jpg (888bailbond)",
+   "url": "https://commons.wikimedia.org/wiki/File:LAPD_West_Valley_Cruiser.jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "interior"
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "assumptions": [
+  "Published height is the car without the light bar; push bumper and light bar are excluded from the length and height checks.",
+  "Tyre diameter is computed from P235/55R17.",
+  "Overhangs are estimated by eye.",
+  "Police equipment is a generic set, not a specific product.",
+  "Livery, unit number and registration are invented."
+ ],
+ "unavailable": [
+  "No side elevation, engine or underside photograph with a redistributable licence was used for measurement."
+ ],
+ "published": [
+  {
+   "label": "Overall length",
+   "published": "5385 mm",
+   "value": 5385,
+   "tol": 15,
+   "measure": {
+    "type": "size",
+    "match": "^(body|bumper)",
+    "k": 2
+   }
+  },
+  {
+   "label": "Overall width",
+   "published": "1989 mm",
+   "value": 1989,
+   "tol": 12,
+   "measure": {
+    "type": "size",
+    "match": "^(body|door_skin)",
+    "k": 0
+   }
+  },
+  {
+   "label": "Overall height",
+   "published": "1481 mm",
+   "value": 1481,
+   "tol": 12,
+   "measure": {
+    "type": "top",
+    "match": "^body"
+   }
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2913 mm",
+   "value": 2913,
+   "tol": 4,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_RL"
+   }
+  },
+  {
+   "label": "Front track",
+   "published": "1595 mm",
+   "value": 1595,
+   "tol": 5,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_FR"
+   }
+  },
+  {
+   "label": "Rear track",
+   "published": "1666 mm",
+   "value": 1666,
+   "tol": 5,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_RL",
+    "b": "wheel_RR"
+   }
+  },
+  {
+   "label": "Front brake disc",
+   "published": "315 mm",
+   "value": 315,
+   "tol": 3,
+   "measure": {
+    "type": "diameter",
+    "match": "^front_disc_L"
+   }
+  },
+  {
+   "label": "Tyre diameter",
+   "published": "690.3 mm",
+   "value": 690.3,
+   "tol": 8,
+   "measure": {
+    "type": "diameter",
+    "match": "^tyre_tread_FL"
+   }
+  }
+ ],
+ "images": 7,
+ "rigTested": true,
+ "evidence": {
+  "interior": "^(seat_|rear_seat|dash_|cabin_|steering_|gear_|pedals|door_card|door_pull|mirror_interior|handbrake|console)",
+  "engine": "^engine_"
+ }
+}

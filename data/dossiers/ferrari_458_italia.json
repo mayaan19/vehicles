@@ -1,0 +1,186 @@
+{
+ "reference": "2009 Ferrari 458 Italia, left-hand drive, Rosso Corsa, five-spoke forged wheels",
+ "why": "The standard Italia is the car the name means, and Ferrari publishes its dimensions.",
+ "visualReview": "Reviewed in the studio viewer against side and front three-quarter photographs; the solved camera overlay fits to 14 px in 1280. Corrected after review: overall width (15 mm under), and sill blades that hung below the body. Remaining differences: a fine saw-tooth seam is visible in close-up where the roof skin meets the rear deck (reduced with a finer mesh, not removed), the side window is a little deeper than on the car, the diffuser fins are simplified, the rear was judged without a licensed rear photograph, and the cabin follows the general layout only.",
+ "sources": [
+  {
+   "title": "Ferrari.com: Ferrari 458 Italia (2009)",
+   "url": "https://www.ferrari.com/en-EN/auto/458-italia",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "CarsUK: Ferrari 458 Italia press data (tracks, brakes)",
+   "url": "https://www.carsuk.net/ferrari-458-italia-launches-at-frankfurt/",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "Rosso Automobili: 458 Italia specifications",
+   "url": "https://rossoautomobili.com/blogs/ferrari-models/ferrari-458-italia",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "low"
+  },
+  {
+   "title": "Ferrari 458 Italia berlinetta - port profile.jpg (Bill Abbott)",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_458_Italia_berlinetta_-_port_profile.jpg",
+   "licence": "CC BY-SA 2.0",
+   "angles": [
+    "left side, used for the camera solve"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "MZ200 DSC0921.JPG (Wistula)",
+   "url": "https://commons.wikimedia.org/wiki/File:MZ200_DSC0921.JPG",
+   "licence": "CC BY 3.0",
+   "angles": [
+    "left side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "' 10 - ITALY - Ferrari 458 Italia rossa a Milano 03-V2.jpg (Andrea Pavanello)",
+   "url": "https://commons.wikimedia.org/wiki/File:%27_10_-_ITALY_-_Ferrari_458_Italia_rossa_a_Milano_03-V2.jpg",
+   "licence": "CC BY-SA 3.0 it",
+   "angles": [
+    "right side"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Ferrari 458 Italia in London dealership.jpg (Daytonaman955)",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_458_Italia_in_London_dealership.jpg",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "front right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Ferrari Italia - Flickr - Supermac1961.jpg (Supermac1961 from CHAFFORD HUNDRED, England)",
+   "url": "https://commons.wikimedia.org/wiki/File:Ferrari_Italia_-_Flickr_-_Supermac1961.jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "left side"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "assumptions": [
+  "Tyre diameters are computed from the published sizes 235/35 ZR20 and 295/35 ZR20.",
+  "Tracks differ between sources (1672/1606 and 1680/1610 mm); the press-release figures are used.",
+  "Overhangs are read from the side photograph with a 14 px fit error in 1280.",
+  "Engine, cabin and underside layouts follow the written specification and are not dimensioned in any source found.",
+  "The registration is invented. Badges are plain shapes without the marque emblem."
+ ],
+ "unavailable": [
+  "No licensed interior, engine or underside photograph was retrieved."
+ ],
+ "published": [
+  {
+   "label": "Overall length",
+   "published": "4527 mm",
+   "value": 4527,
+   "tol": 15,
+   "measure": {
+    "type": "size",
+    "match": ".",
+    "k": 2
+   }
+  },
+  {
+   "label": "Overall width",
+   "published": "1937 mm",
+   "value": 1937,
+   "tol": 12,
+   "measure": {
+    "type": "size",
+    "match": "^(body|door_skin)",
+    "k": 0
+   }
+  },
+  {
+   "label": "Overall height",
+   "published": "1213 mm",
+   "value": 1213,
+   "tol": 12,
+   "measure": {
+    "type": "top",
+    "match": "^body"
+   }
+  },
+  {
+   "label": "Wheelbase",
+   "published": "2650 mm",
+   "value": 2650,
+   "tol": 4,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_RL"
+   }
+  },
+  {
+   "label": "Front track",
+   "published": "1672 mm",
+   "value": 1672,
+   "tol": 5,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_FL",
+    "b": "wheel_FR"
+   }
+  },
+  {
+   "label": "Rear track",
+   "published": "1606 mm",
+   "value": 1606,
+   "tol": 5,
+   "measure": {
+    "type": "dist",
+    "a": "wheel_RL",
+    "b": "wheel_RR"
+   }
+  },
+  {
+   "label": "Front brake disc",
+   "published": "398 mm",
+   "value": 398,
+   "tol": 3,
+   "measure": {
+    "type": "diameter",
+    "match": "^front_disc_L"
+   }
+  },
+  {
+   "label": "Tyre diameter",
+   "published": "672.5 mm",
+   "value": 672.5,
+   "tol": 8,
+   "measure": {
+    "type": "diameter",
+    "match": "^tyre_tread_FL"
+   }
+  },
+  {
+   "label": "Rear tyre diameter",
+   "published": "714.5 mm",
+   "value": 714.5,
+   "tol": 8,
+   "measure": {
+    "type": "diameter",
+    "match": "^tyre_tread_RL"
+   }
+  }
+ ],
+ "images": 5,
+ "rigTested": true,
+ "evidence": {
+  "interior": "^(seat_|rear_seat|dash_|cabin_|steering_|gear_|pedals|door_card|door_pull|mirror_interior|handbrake|console)",
+  "engine": "^engine_"
+ }
+}

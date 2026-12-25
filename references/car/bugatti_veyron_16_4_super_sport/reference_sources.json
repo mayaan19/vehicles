@@ -1,0 +1,84 @@
+{
+ "vehicle": "Bugatti Veyron 16.4 Super Sport",
+ "reference": "2010 Bugatti Veyron 16.4 Super Sport, black carbon with aluminium side line",
+ "sources": [
+  {
+   "title": "Bugatti: Veyron 16.4 Super Sport Technical Specifications, October 2010 (PDF)",
+   "url": "https://www.ausmotive.com/downloads/Bugatti/Super-Sport-Tech-Specs-Oct2010.pdf",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "Carfolio: 2010 Bugatti Veyron 16.4 Super Sport",
+   "url": "https://www.carfolio.com/bugatti-veyron-16.4-super-sport-218999",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "Motor Authority: Veyron Super Sport specs released",
+   "url": "https://www.motorauthority.com/news/1048415_bugatti-veyron-super-sport-specs-released-limited-to-10-mph-below-record-speed",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Bugatti Veyron Super Sport side view.jpg (Daytonaman955)",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_Super_Sport_side_view.jpg",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "left side, near field, used for the camera solve"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Bugatti Veyron Super Sport (5491917622).jpg (Autoviva)",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_Super_Sport_(5491917622).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "rear left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Bugatti Veyron Super Sport front view.jpg (Daytonaman955)",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_Super_Sport_front_view.jpg",
+   "licence": "CC BY-SA 3.0",
+   "angles": [
+    "front"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "BugattiVeyronSuperSport.jpg (Autoviva)",
+   "url": "https://commons.wikimedia.org/wiki/File:BugattiVeyronSuperSport.jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "front left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Bugatti Veyron Super Sport (14519).jpg (Calreyn88)",
+   "url": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_Super_Sport_(14519).jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "front right three-quarter"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "unavailable": [
+  "No side elevation from a distance was found with a redistributable licence.",
+  "No licensed photograph of the interior, engine or underside was retrieved."
+ ],
+ "assumptions": [
+  "Track widths were not found in a published source. They are set so the published tyres sit inside the published width.",
+  "Height is the normal ride position, 1190 mm. Wikipedia gives 1204 mm for the standard car.",
+  "Overhangs are read from a near-field side photograph with a 14 px fit error in 1280.",
+  "The W16 charge coolers, turbochargers and ducting follow the written layout; positions are not dimensioned in any source found.",
+  "The cabin and dashboard follow the general Veyron layout from memory, without a photograph.",
+  "The registration is invented."
+ ]
+}

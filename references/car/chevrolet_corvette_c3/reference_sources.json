@@ -1,0 +1,91 @@
+{
+ "vehicle": "Chevrolet Corvette C3",
+ "reference": "1969 Chevrolet Corvette Stingray sport coupe, 350 V8, four-speed, Riverside Gold",
+ "sources": [
+  {
+   "title": "corvette-c3.com: 1969 Corvette specifications, read from the factory specification manual",
+   "url": "https://corvette-c3.com/specs-1969.htm",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "69corvette.com: 1969 Corvette Specifications",
+   "url": "http://www.69corvette.com/69specs.html",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Autotrader Classics: 1969 Corvette",
+   "url": "https://classics.autotrader.com/articles/1969-corvette",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Chevrolet C3 Corvette Stingray (23052110290).jpg (先従隗始)",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_C3_Corvette_Stingray_(23052110290).jpg",
+   "licence": "CC0",
+   "angles": [
+    "front left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Chevrolet C3 Corvette Stingray (23052110291).jpg (先従隗始)",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_C3_Corvette_Stingray_(23052110291).jpg",
+   "licence": "CC0",
+   "angles": [
+    "rear right three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Chevrolet C3 Corvette Stingray (23052111285).jpg (先従隗始)",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_C3_Corvette_Stingray_(23052111285).jpg",
+   "licence": "CC0",
+   "angles": [
+    "front left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Chevrolet C3 Corvette Stingray coupe (8451945996).jpg (sv1ambo)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_C3_Corvette_Stingray_coupe_(8451945996).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "rear left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Chevrolet C3 Corvette Stingray coupe (8451944236).jpg (sv1ambo)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_C3_Corvette_Stingray_coupe_(8451944236).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "front"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "69 Corvette Stingray.jpg (Chevrolet pre-1978)",
+   "url": "https://commons.wikimedia.org/wiki/File:69_Corvette_Stingray.jpg",
+   "licence": "Public domain",
+   "angles": [
+    "left side, 388 px wide"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "unavailable": [
+  "The only side photograph found is 388 px wide, too small for a camera solve; proportions were compared by eye.",
+  "No licensed interior, engine-bay or underside photograph was retrieved."
+ ],
+ "assumptions": [
+  "Sources disagree: the factory manual gives 182.1 x 69.2 in and tracks 58.3 / 59.0 in, others 182.5 x 69.0 in and 58.7 / 59.4 in. The manual is used.",
+  "F70-15 tyre diameter is not published in the sources; 670 mm is used and is not checked.",
+  "Overhangs are read from a small side photograph.",
+  "The registration is invented."
+ ]
+}

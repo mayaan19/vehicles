@@ -1,0 +1,91 @@
+{
+ "vehicle": "Chevrolet Camaro Z28",
+ "reference": "1969 Chevrolet Camaro Z/28 sport coupe, 302 V8, four-speed, Daytona Yellow with black stripes",
+ "sources": [
+  {
+   "title": "z28.net: 1969 Z/28 Specifications (period road-test data)",
+   "url": "http://www.z28.net/1969-z28-specifications/",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "high"
+  },
+  {
+   "title": "Heacock Classic: 1969 Chevrolet Camaro Z/28",
+   "url": "https://heacockclassic.com/articles/1969-chevrolet-camaro-z28-the-other-pony-car/",
+   "licence": "facts only",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "Wikipedia: Chevrolet Camaro (first generation)",
+   "url": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(first_generation)",
+   "licence": "CC BY-SA 4.0",
+   "angles": [],
+   "confidence": "medium"
+  },
+  {
+   "title": "1969 Chevrolet Camaro RS 302 Z28, white, Golden Super Cruise 2026-07-04.jpg (Xnatedawgx)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_Camaro_RS_302_Z28,_white,_Golden_Super_Cruise_2026-07-04.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "right side, used for the camera solve (RS car)"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Chevrolet Camaro Z28 1969.jpg (Sicnag)",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Camaro_Z28_1969.jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "front left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "Chevrolet Camaro Z28 1969 in Daytona Yellow.jpg (BUTTON74)",
+   "url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Camaro_Z28_1969_in_Daytona_Yellow.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear left three-quarter"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Chevrolet Camaro RS 302 Z28, white, rear, Golden Super Cruise 2026-07-04.jpg (Xnatedawgx)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_Camaro_RS_302_Z28,_white,_rear,_Golden_Super_Cruise_2026-07-04.jpg",
+   "licence": "CC BY-SA 4.0",
+   "angles": [
+    "rear"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Chevrolet Camaro Z28 (4936125858).jpg (dave_7 from Lethbridge, Canada)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_Camaro_Z28_(4936125858).jpg",
+   "licence": "CC BY 2.0",
+   "angles": [
+    "engine bay"
+   ],
+   "confidence": "high"
+  },
+  {
+   "title": "1969 Chevrolet Camaro X77 Z28.jpg (Calreyn88)",
+   "url": "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_Camaro_X77_Z28.jpg",
+   "licence": "CC BY 4.0",
+   "angles": [
+    "front"
+   ],
+   "confidence": "high"
+  }
+ ],
+ "unavailable": [
+  "No licensed interior or underside photograph was retrieved; both follow the general 1969 Camaro layout."
+ ],
+ "assumptions": [
+  "Published height is 51.1 in in two sources and 51.6 in in a third; 51.1 in (1298 mm) is used.",
+  "The diameter of an E70-15 tyre is not published in the sources; 666 mm is used and is not checked against a figure.",
+  "Overhangs are read from the side photograph.",
+  "Curb weight is the 3455 lb figure from Heacock Classic; other sources give 3135 lb shipping and 3250 lb.",
+  "The registration is invented."
+ ]
+}

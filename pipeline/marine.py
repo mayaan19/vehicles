@@ -378,7 +378,7 @@ class Boat(Studio):
     def add(s, name, m, mat, node='root', d=None, sharp=35, wn=None, label=None, sym=False, **kw):
         """d: direction an open sheet must face. sym: mirror to starboard in the same mesh."""
         m = jn(*m) if isinstance(m, (list, tuple)) else m
-        if d is not None: m = face(m, d)
+        if d is not None and not isinstance(d, str): m = face(m, d)  # d='keep': the surface tools already wound the faces
         if sym: m = jn(m, mir(m))
         s.m(mat)
         if mat.startswith(('glass', 'light', 'screen')): kw.setdefault('noao', 2 if mat.startswith('glass') else 1)
